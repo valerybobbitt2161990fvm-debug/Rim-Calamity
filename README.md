@@ -76,8 +76,8 @@ LoadFolders.xml                RimWorld 1.7 加载规则
 ## 声明与致谢
 
 - 本项目是完全由个人制作的**第三方非官方 Mod**，与 Terraria、Calamity Mod 官方制作组及相关人员无隶属、合作、授权或认可关系；相关权利归各自权利人所有。
-- 贴图几乎全部由 AI 生成，约 50% 的代码由 AI 辅助完成（Codex、Claude、Gemini）。作者对此不隐瞒、不道歉。完整声明见 [DISCLAIMER.md](DISCLAIMER.md)。
-- 感谢 Re-Logic、Calamity Mod 团队、Ludeon Studios、Harmony 作者，以及所有反馈与测试的玩家。
+- 贴图几乎全部由 AI 生成，约 50% 的代码由 AI 辅助完成（Codex、Claude、Gemini）。完整声明见 [DISCLAIMER.md](DISCLAIMER.md)。
+- 感谢 Re-Logic、Calamity Mod 团队、Ludeon Studios
 
 ## 许可证
 
