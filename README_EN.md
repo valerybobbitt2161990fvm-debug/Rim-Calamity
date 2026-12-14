@@ -10,33 +10,13 @@ An unofficial fan port of *Terraria*'s Calamity Mod into RimWorld — 13 pre-har
 
 ## Features
 
-### Bosses & Difficulty
+Version 0.1 covers the full **Pre-Hardmode** progression:
 
-- 13 pre-hardmode bosses: King Slime, Desert Scourge, Eye of Cthulhu, Crabulon, Hive Mind, Perforators, Queen Bee, Skeletron, Slime God, Giant Clam, Brain of Cthulhu, Eater of Worlds, and Wall of Flesh
-- Every boss has **Normal / Revengeance / Death** difficulty AIs. Global multipliers: Revengeance (HP ×1.35, DMG ×1.25), Death (HP ×1.50, DMG ×1.50), with boss-specific behavior changes on top
-- Boss relics drop only on Revengeance / Death; difficulty switching is locked during a boss fight
-- Boss health bars, entrance/death sequences, and a battle buff
-- Boss music is provided by the separate [Music Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3855613592) (not included in this repository)
-
-### Classes, Weapons & Equipment
-
-- Rogue system: stealth framework, stealth strikes, three tiers of pre-hardmode Rogue armor, and 4 pre-hardmode Rogue weapons
-- Three Draedon weapons: **P-LSR: tracking disk**, **P-PMA: aqueous hunter drone**, and **P-PLS: pulse pistol**, all with 1.7 GLSL shaders
-- Summoner & sentries: whips, staves, minion and independent sentry frameworks, Nuclear Toad sentry and Caustic Croaker Staff, coastal sentries, and more
-- 9 pre-hardmode armor sets with insulation tiers; relics can be deconstructed for materials
-- Expanded accessory slots (4), accessory chains, equipment set bonuses, and more
-
-### World & Creatures
-
-- Biomes and structures: Sulphurous Sea, Abyss, Sunken Sea, Dungeon, Corruption & Crimson caverns, Glowing Mushroom biome, Underground Jungle lab & temple, Sky Islands, Underworld and Brimstone Crag
-- Expanded pre-hardmode creatures: 14 slime variants, Underworld monsters (imps, demons, voodoo demons, bats, bone serpents, devourers, etc.), and Brimstone Crag monsters
-- Pylon teleportation with 24-hour cooldowns, direct terrain selection in mod settings, research-based progression unlocks, and readable lore/tales
-
-### Visuals & UI
-
-- 1.7 GLSL shader projectiles, boss textures, and animations
-- Floating difficulty badge with three-tier petal expansion and hover tooltips
-- Simplified Chinese and English text (English translation currently covers part of the content)
+- **13 Pre-Hardmode Bosses**: King Slime, Desert Scourge, Eye of Cthulhu, Crabulon, Brain of Cthulhu, Eater of Worlds, Queen Bee, Hive Mind, The Perforators, Giant Clam, Skeletron, Slime God, and Wall of Flesh
+- **Three Difficulty Modes**: Switch between **Normal / Revengeance / Death** (locked during boss fights), with both stat scaling and distinct boss AI patterns; Boss Relics drop only in Revengeance and Death
+- **Classes & Gear**: Full **Summoner** (whips, minions, sentries) and **Rogue** (stealth buildup and stealth strikes) playstyles, along with pre-hardmode armor sets, accessories (4 accessory slots), weapons, and Draedon's Arsenal gear
+- **World & Exploration**: Dedicated sub-maps and biomes including the Sulphurous Sea, Abyss, Sunken Sea, Dungeon, Corruption & Crimson Caverns, Glowing Mushroom biome, Underground Jungle & Temple, Sky Islands, Underworld, and Brimstone Crag, complete with native enemies, Pylons, events, and Lore items
+- **Boss Music**: Provided separately via the [Music Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3855613592) (audio files are not included in this repository)
 
 ## Installation
 
