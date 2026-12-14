@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_Skeletron</defName>
+    <label>skeletron</label>
+    <description>A memory of the Old Man and the cult that cursed him. Select this item and click Read to open the tale it and learn how to sew a mysterious voodoo doll and build alchemy tables and bewitching tables.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Tales/Skeletron</texPath>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>RC_SkeletronTaleResearch</research>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_SkeletronRelic</defName>
+    <label>skeletron relic</label>
+    <description>A gilded likeness of the guardian who once barred the Dungeon gate. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/SkeletronRelic</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_BoneGlove</defName>
+    <label>bone glove</label>
+    <description>A leather glove plated with bones from Skeletron's hand. A melee swing or shot sends a spinning pair of crossbones toward the target. The bones ricochet off walls and can strike a second enemy. Uses one accessory slot.</description>
+    <thingClass>RimCalamity.Apparel_BoneGlove</thingClass>
+    <graphicData><texPath>RimCalamity/Dungeon/BoneGlove</texPath><drawSize>0.50</drawSize></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Hands</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <DamageDef ParentName="BluntBase">
+    <defName>RC_CrossboneImpact</defName>
+    <label>crossbone impact</label>
+    <deathMessage>{0} was struck down by a flying bone.</deathMessage>
+    <isRanged>true</isRanged>
+  </DamageDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BoneGloveProjectile</defName>
+    <label>crossbones</label>
+    <thingClass>RimCalamity.BoneGloveProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/BoneGloveProjectile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.55</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>RC_CrossboneImpact</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>30</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.BoneGloveSettings">
+        <cooldownTicks>90</cooldownTicks>
+        <maxBounces>3</maxBounces>
+        <maxTargets>2</maxTargets>
+        <maxDistance>24</maxDistance>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

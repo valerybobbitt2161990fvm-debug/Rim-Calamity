@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>RC_NuclearToadSentry</defName><label>nuclear toad sentry</label>
+    <description>A white, stationary toad sustained by its summoner. Every two seconds it can burst into nine irradiating chunks without consuming itself. Uses one independent sentry slot.</description>
+    <thingClass>RimCalamity.NuclearToadSentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>true</rotatable>
+    <graphicData><texPath>RimCalamity/Summoner/Companions/NuclearToad</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>0.85</drawSize></graphicData>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_NuclearToadSentryDefinition</defName><label>nuclear toad</label><thingDef>RC_NuclearToadSentry</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks>
+    <deploymentRange>12</deploymentRange><attackRange>7</attackRange><requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_CausticCroakerStaff</defName><label>caustic croaker staff</label>
+    <description>Deploy a white nuclear toad for ten minutes. It charges every two seconds and sprays nine short-range chunks at nearby enemies, causing irradiation for twelve seconds. Uses one sentry slot; a new deployment replaces the oldest at capacity. Summon damage is reduced by 75% while the owner has no whip equipped. Rarely dropped by nuclear toads on rainy Sulphurous Sea shores; cannot be crafted.</description>
+    <techLevel>Neolithic</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable>
+    <recipeMaker IsNull="True" />
+    <graphicData><texPath>RimCalamity/Summoner/Weapons/CausticCroakerStaff</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.9</drawSize></graphicData>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.8</Mass><MarketValue>180</MarketValue></statBases>
+    <tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_NuclearToadSentryDefinition</sentry></li></modExtensions>
+  </ThingDef>
+  <ThingDef Name="RC_NuclearToadGlobBase" ParentName="BaseBullet" Abstract="True">
+    <thingClass>RimCalamity.NuclearToadGlob</thingClass>
+    <graphicData><texPath>RimCalamity/SulphurousSea/ToadGlob</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.24</drawSize></graphicData>
+    <projectile><damageDef>Burn</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0.03</armorPenetrationBase><speed>11</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="RC_NuclearToadGlobBase"><defName>RC_NuclearToadSentryGlob</defName><label>irradiating toad chunk</label></ThingDef>
+  <ThingDef ParentName="RC_NuclearToadGlobBase"><defName>RC_NuclearToadWildGlob</defName><label>irradiating toad bubble</label></ThingDef>
+  <HediffDef>
+    <defName>RC_NuclearToadIrradiation</defName><label>irradiated</label>
+    <description>Irradiating slime burns the skin for twelve seconds. Refreshes rather than stacking; toxic resistance reduces the damage.</description>
+    <hediffClass>RimCalamity.Hediff_NuclearToadIrradiation</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <ThinkTreeDef><defName>RC_NuclearToadAI</defName><thinkRoot Class="RimCalamity.JobGiver_NuclearToad"/></ThinkTreeDef>
+  <ThingDef ParentName="RC_EvilCreatureBase">
+    <defName>RC_NuclearToad</defName><label>nuclear toad</label>
+    <description>A motionless, swollen toad found on rainy Sulphurous Sea shores. It remains neutral when approached. After being attacked, it warns for two seconds and bursts into seven irradiating bubbles that can harm only its attacker. Kill it during the warning or retreat. Has a 5% chance to drop a caustic croaker staff.</description>
+    <thingClass>RimCalamity.NuclearToad</thingClass>
+    <statBases><MoveSpeed>0.1</MoveSpeed><Mass>7</Mass><ToxicResistance>1</ToxicResistance><PainShockThreshold>999</PainShockThreshold></statBases>
+    <race><thinkTreeMain>RC_NuclearToadAI</thinkTreeMain><baseBodySize>0.4</baseBodySize><baseHealthScale>0.6</baseHealthScale><isImmuneToInfections>true</isImmuneToInfections></race>
+    <tools Inherit="False"/>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_NuclearToadKind</defName><label>nuclear toad</label><race>RC_NuclearToad</race><combatPower>30</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/NuclearToad</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/NuclearToad</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

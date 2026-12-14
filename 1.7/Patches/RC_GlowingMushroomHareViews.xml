@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only the hare switches to directional native animal graphics.
+       The grazer retains its separate overhead render tree. -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="RC_MushroomHare"]/race/renderTree</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RC_MushroomHare"]/race/renderTree</xpath>
+          <value><renderTree>Animal</renderTree></value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="RC_MushroomHare"]/race</xpath>
+          <value><renderTree>Animal</renderTree></value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="RC_MushroomHareKind"]/lifeStages/li/bodyGraphicData/graphicClass | Defs/PawnKindDef[defName="RC_MushroomHareKind"]/lifeStages/li/dessicatedBodyGraphicData/graphicClass</xpath>
+        <value><graphicClass>Graphic_Multi</graphicClass></value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

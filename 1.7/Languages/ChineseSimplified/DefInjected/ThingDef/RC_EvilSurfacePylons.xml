@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_CrimsonPylon.label>猩红晶塔</RC_CrimsonPylon.label>
+  <RC_CrimsonPylon.description>将殖民地连接到猩红之地的地表</RC_CrimsonPylon.description>
+  <RC_CrimsonPylon.portal.enteredLetterLabel>抵达猩红之地</RC_CrimsonPylon.portal.enteredLetterLabel>
+  <RC_CrimsonPylon.portal.enteredLetterText>晶塔已连通猩红之地，地表的天然入口可以通往猩红地穴</RC_CrimsonPylon.portal.enteredLetterText>
+  <RC_CorruptionPylon.label>腐化晶塔</RC_CorruptionPylon.label>
+  <RC_CorruptionPylon.description>将殖民地连接到腐化之地的地表</RC_CorruptionPylon.description>
+  <RC_CorruptionPylon.portal.enteredLetterLabel>抵达腐化之地</RC_CorruptionPylon.portal.enteredLetterLabel>
+  <RC_CorruptionPylon.portal.enteredLetterText>晶塔已连通腐化之地</RC_CorruptionPylon.portal.enteredLetterText>
+  <RC_CrimsonPylonExit.label>猩红返程晶塔</RC_CrimsonPylonExit.label>
+  <RC_CrimsonPylonExit.description>返回后仍保留连接</RC_CrimsonPylonExit.description>
+  <RC_CorruptionPylonExit.label>腐化返程晶塔</RC_CorruptionPylonExit.label>
+  <RC_CorruptionPylonExit.description>可返回殖民地，返回后仍保留连接</RC_CorruptionPylonExit.description>
+  <RC_EvilCavernExit.description>离开仍会保留地穴</RC_EvilCavernExit.description>
+</LanguageData>

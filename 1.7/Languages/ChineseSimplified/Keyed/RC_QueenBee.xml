@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_QueenBee_StatusDormant>蜂王还未现身，打破蜂卵即可引出蜂王</RC_QueenBee_StatusDormant>
+  <RC_QueenBee_StatusActive>蜂王正在守卫这座蜂巢</RC_QueenBee_StatusActive>
+  <RC_QueenBee_StatusDefeated>这座蜂巢的蜂王已经被击败</RC_QueenBee_StatusDefeated>
+  <RC_QueenBee_StatusDash>冲锋</RC_QueenBee_StatusDash>
+  <RC_QueenBee_StatusStingers>发射毒刺</RC_QueenBee_StatusStingers>
+  <RC_QueenBee_StatusBrood>呼唤工蜂</RC_QueenBee_StatusBrood>
+  <RC_QueenBee_NeedHive>需要殖民者在巨型蜂巢的蜂卵旁操作</RC_QueenBee_NeedHive>
+  <RC_QueenBee_NeedViolent>这名殖民者无法执行暴力行为</RC_QueenBee_NeedViolent>
+  <RC_QueenBee_NoArrival>请先在蜂卵旁清出一片能走到的干地</RC_QueenBee_NoArrival>
+  <RC_QueenBee_AwakenedTitle>蜂王苏醒</RC_QueenBee_AwakenedTitle>
+  <RC_QueenBee_AwakenedText>蜂卵破裂，半透明的蜡壳落在地上，低沉的嗡鸣响彻主厅，蜂王已经起飞，准备守卫蜂巢</RC_QueenBee_AwakenedText>
+  <RC_QueenBee_VictoryTitle>蜂王已被击败</RC_QueenBee_VictoryTitle>
+  <RC_QueenBee_VictoryText>蜂王已经倒下，蜂房与蜡壁间的嗡鸣声渐渐平息</RC_QueenBee_VictoryText>
+</LanguageData>

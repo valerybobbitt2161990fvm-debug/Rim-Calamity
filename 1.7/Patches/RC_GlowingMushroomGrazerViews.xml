@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Native Animal already mirrors east on its west-facing mesh. Supply only
+       south, east and north textures to avoid mirroring west twice. -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="RC_MushroomGrazer"]/race/renderTree</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RC_MushroomGrazer"]/race/renderTree</xpath>
+          <value><renderTree>Animal</renderTree></value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="RC_MushroomGrazer"]/race</xpath>
+          <value><renderTree>Animal</renderTree></value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="RC_MushroomGrazerKind"]/lifeStages/li/bodyGraphicData/graphicClass | Defs/PawnKindDef[defName="RC_MushroomGrazerKind"]/lifeStages/li/dessicatedBodyGraphicData/graphicClass</xpath>
+        <value><graphicClass>Graphic_Multi</graphicClass></value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

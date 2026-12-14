@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssPylon.label>深渊晶塔</RC_AbyssPylon.label>
+  <RC_AbyssPylon.description>阅读《史莱姆之神》后可建造，选择曾已解锁的深渊层级即可直达</RC_AbyssPylon.description>
+  <RC_AbyssEntrance.label>深渊入口</RC_AbyssEntrance.label>
+  <RC_AbyssEntrance.description>硫磺海浅海中的海床裂口，通往深渊第一层，沿纵向水道向南探索第二层，抵达对应层级后可在深渊晶塔直接传送至对应层级</RC_AbyssEntrance.description>
+  <RC_AbyssReturn.label>深渊回程晶塔</RC_AbyssReturn.label>
+  <RC_AbyssReturn.description>与一处硫磺海入口或殖民地晶塔固定配对，即使出发晶塔切换目标层级，这座回程门也始终返回原处，原入口意外丢失时，可紧急返回殖民地</RC_AbyssReturn.description>
+  <RC_AbyssPylon.portal.enteredLetterLabel>深入深渊</RC_AbyssPylon.portal.enteredLetterLabel>
+  <RC_AbyssPylon.portal.enteredLetterText>队伍进入深渊，沿水道向南前进即可下潜；更深的海域视野更暗</RC_AbyssPylon.portal.enteredLetterText>
+  <RC_AbyssEntrance.portal.enteredLetterLabel>硫磺深海</RC_AbyssEntrance.portal.enteredLetterLabel>
+  <RC_AbyssEntrance.portal.enteredLetterText>破碎页岩与岩岛之间的水道向南延伸，通往浑浊海域，黑暗会在队伍身后重新合拢</RC_AbyssEntrance.portal.enteredLetterText>
+</LanguageData>

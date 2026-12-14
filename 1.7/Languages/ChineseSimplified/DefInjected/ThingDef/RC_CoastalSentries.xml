@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_PolypSentry.label>珊瑚堆</RC_PolypSentry.label>
+  <RC_PolypSentry.description>固定部署的珊瑚哨兵，发射命中后分裂为二至三片碎片的珊瑚块</RC_PolypSentry.description>
+  <RC_RustyDrone.label>锈蚀无人机</RC_RustyDrone.label>
+  <RC_RustyDrone.description>在部署位置悬停的锈蚀无人机，每两秒释放一次短距离辐射脉冲，脉冲无法穿墙</RC_RustyDrone.description>
+  <RC_PolypLauncher.label>珊瑚召唤杖</RC_PolypLauncher.label>
+  <RC_PolypLauncher.description>部署一个持续十分钟的珊瑚堆，每1.25秒向12格内的目标抛射珊瑚块，命中后分裂为二至三片碎片</RC_PolypLauncher.description>
+  <RC_RustyBeaconPrototype.label>锈蚀信标原型</RC_RustyBeaconPrototype.label>
+  <RC_RustyBeaconPrototype.description>部署一架持续十分钟的锈蚀无人机，每两秒向4.5格内释放一次辐射脉冲，造成少量伤害，并使目标受到两秒辐射，辐射只刷新持续时间，不重复叠加</RC_RustyBeaconPrototype.description>
+  <RC_CoralChunk.label>珊瑚块</RC_CoralChunk.label>
+  <RC_CoralFragment.label>珊瑚碎片</RC_CoralFragment.label>
+  <RC_SulphurousRustyChest.label>锈蚀宝箱</RC_SulphurousRustyChest.label>
+  <RC_SulphurousRustyChest.description>遗落在硫磺海沿岸的锈蚀宝箱，选中殖民者后右键打开，可取出一件锈蚀信标原型</RC_SulphurousRustyChest.description>
+</LanguageData>

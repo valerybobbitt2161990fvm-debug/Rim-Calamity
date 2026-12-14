@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>RC_WallOfFleshDeath</defName>
+    <label>wall of flesh shattering</label>
+    <thingClass>RimCalamity.WallOfFleshDeath</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+</Defs>

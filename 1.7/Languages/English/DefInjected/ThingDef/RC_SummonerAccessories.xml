@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_WulfrumBattery.label>wulfrum battery</RC_WulfrumBattery.label>
+  <RC_WulfrumBattery.description>A compact battery salvaged from a wulfrum robot. Increases whip and minion damage by 7% and lets minions cast a pale green light, which can be switched off. Kills by the wearer or their minions have a 50% chance to yield an extra wulfrum scrap when defeating a wulfrum robot. Its damage bonus stacks with the Jelly-Charged Battery. Wulfrum robots have a 7% chance to drop one.</RC_WulfrumBattery.description>
+  <RC_VoltaicJelly.label>voltaic jelly</RC_VoltaicJelly.label>
+  <RC_VoltaicJelly.description>A living jelly with a restless electric charge. Adds one minion slot. Minion hits have a 20% chance to electrify an enemy for 1 second: it takes 2.5 burn damage per second while still, or 10 while moving, before armor. Repeated shocks refresh the duration. The slot and discharge chance do not stack with the Jelly-Charged Battery. Adult Ghost Bells have a 20% chance to drop it after the Desert Scourge is defeated.</RC_VoltaicJelly.description>
+  <RC_JellyChargedBattery.label>jelly-charged battery</RC_JellyChargedBattery.label>
+  <RC_JellyChargedBattery.description>A wulfrum battery brought to life by charged jelly. Adds one minion slot and increases whip and minion damage by 7%. Minion hits have a 20% chance to electrify an enemy for 1 second: 2.5 burn damage per second while still, or 10 while moving, before armor. Once per second, a minion hit also launches a small energy ball from the wearer, dealing 15 base burn damage and electrifying its victim for 1.5 seconds. Repeated shocks refresh the duration. Its slot and discharge chance do not stack with Voltaic Jelly. It provides neither the Wulfrum Battery's light nor its extra scrap.</RC_JellyChargedBattery.description>
+  <RC_SpiritGlyph.label>spirit glyph</RC_SpiritGlyph.label>
+  <RC_SpiritGlyph.description>An engraved charm resonating with the attacks of summoned creatures. Each successful minion hit grants one random blessing for 2 seconds: 10% more whip and minion damage, 4 percentage points of sharp, blunt and heat armor, or healing 0.5 ordinary wound severity each second. Different blessings can coexist; repeating a blessing refreshes it. Removing the glyph ends its blessings.</RC_SpiritGlyph.description>
+</LanguageData>

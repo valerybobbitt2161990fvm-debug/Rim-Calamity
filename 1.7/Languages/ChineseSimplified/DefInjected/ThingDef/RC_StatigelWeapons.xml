@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_GunkShot.label>胶泥散弹枪</RC_GunkShot.label>
+  <RC_GunkShot.description>用柔韧凝胶制成弹膛的近程散弹枪，同时打出三到四发散弹</RC_GunkShot.description>
+  <RC_GunkShot.tools.0.label>枪托</RC_GunkShot.tools.0.label>
+  <RC_GelDart.label>凝胶飞镖</RC_GelDart.label>
+  <RC_GelDart.description>能从硬化凝胶核心中不断成形的投掷武器，飞镖遇墙反弹，并能穿过敌人，反弹与穿透合计最多三次，第四次撞击时碎裂，同一目标最多被击中一次</RC_GelDart.description>
+  <RC_GelDart.tools.0.label>镖尖</RC_GelDart.tools.0.label>
+  <RC_GunkPellet.label>胶泥散弹</RC_GunkPellet.label>
+  <RC_GelDartProjectile.label>投出的凝胶飞镖</RC_GelDartProjectile.label>
+</LanguageData>

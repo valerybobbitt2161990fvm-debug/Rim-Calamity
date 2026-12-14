@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_RottenBrain</defName>
+    <label>rotten brain</label>
+    <description>When a hostile attacker injures the wearer, a swamp eye appears near the attacker for 5 seconds. Its shadow rain deals 4 sharp damage each second to one hostile in reach. A damaging pulse inflicts Brain Rot. Cooldown: 12 seconds.</description>
+    <thingClass>RimCalamity.Apparel_RottenBrain</thingClass>
+    <graphicData><texPath>RimCalamity/EvilRewards/RottenBrain</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_RottenBrainSwampEye</defName>
+    <label>swamp eye</label>
+    <thingClass>RimCalamity.RottenBrainSwampEye</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <graphicData>
+      <texPath>RimCalamity/HiveMind/HiveMindEye</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(0.93,0.93)</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

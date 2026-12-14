@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Sibling records. Vanilla FinishProject recursively completes prerequisites, so the layout does not add any. -->
+  <ResearchProjectDef>
+    <defName>HORG_Research_BrainOfCthulhu</defName>
+    <label>brain of Cthulhu</label>
+    <description>The Crimson branch. Defeat the Brain of Cthulhu and read its lore item to complete this record and unlock Crimson armor crafting. The Corruption branch can be completed separately.</description>
+    <baseCost>1</baseCost><techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>0.50</researchViewX><researchViewY>2.80</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>HORG_Research_EaterOfWorlds</defName>
+    <label>eater of worlds</label>
+    <description>The Corruption branch. Defeat the Eater of Worlds and read its lore item to complete this record and unlock Shadow armor crafting. The Crimson branch can be completed separately.</description>
+    <baseCost>1</baseCost><techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.50</researchViewX><researchViewY>2.80</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+</Defs>

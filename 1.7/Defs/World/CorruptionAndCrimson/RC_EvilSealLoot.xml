@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_SealRangedBase" ParentName="BaseGun" Abstract="True">
+    <smeltable>false</smeltable>
+    <generateCommonality>0</generateCommonality>
+    <graphicData><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MaxHitPoints>110</MaxHitPoints></statBases>
+    <tools>
+      <li><label>stock</label><capacities><li>Blunt</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealRangedBase">
+    <defName>RC_Vilethorn</defName>
+    <label>Vilethorn</label>
+    <description>A crooked corruption wand that thrusts a long violet thorn through nearby enemies and walls. The thorn lingers briefly before fading.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData><texPath>RimCalamity/Weapons/Vilethorn</texPath></graphicData>
+    <statBases>
+      <Mass>1.1</Mass><MarketValue>170</MarketValue><RangedWeapon_Cooldown>1.60</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.92</AccuracyTouch><AccuracyShort>0.83</AccuracyShort>
+      <AccuracyMedium>0.60</AccuracyMedium><AccuracyLong>0.35</AccuracyLong>
+    </statBases>
+    <verbs><li>
+      <verbClass>RimCalamity.Verb_Vilethorn</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_VilethornBolt</defaultProjectile><range>10.9</range><warmupTime>0.72</warmupTime>
+      <requireLineOfSight>false</requireLineOfSight><muzzleFlashScale>0</muzzleFlashScale>
+      <soundCast>Bow_Small</soundCast><targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_VilethornBolt</defName>
+    <label>violet thorn</label>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath><graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize><color>(175,97,255)</color>
+    </graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>7</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>35</speed></projectile>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_VilethornGrowth</defName>
+    <label>violet thorn</label>
+    <thingClass>RimCalamity.VilethornGrowth</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealRangedBase">
+    <defName>RC_CrimsonRod</defName>
+    <label>crimson rod</label>
+    <description>Sends a red cloud to the target. Each cloud stays in place for 12 seconds and rains blood on enemies below. Multiple clouds can rain at once.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData><texPath>RimCalamity/Weapons/CrimsonRod</texPath></graphicData>
+    <statBases>
+      <Mass>1.1</Mass><MarketValue>185</MarketValue><RangedWeapon_Cooldown>2.8</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.85</AccuracyTouch><AccuracyShort>0.81</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium><AccuracyLong>0.42</AccuracyLong>
+    </statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_CrimsonRodCloudShot</defaultProjectile><range>21.9</range><warmupTime>1.1</warmupTime>
+      <canGoWild>false</canGoWild><muzzleFlashScale>0</muzzleFlashScale>
+      <soundCast>Bow_Small</soundCast><targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_CrimsonRodClot</defName>
+    <label>crimson clot</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath><graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.55</drawSize><color>(255,62,100)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Cut</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>27</speed><arcHeightFactor>0.16</arcHeightFactor><explosionRadius>1.45</explosionRadius>
+      <soundExplode>BulletImpact_Ground</soundExplode>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_CrimsonRodCloudShot</defName>
+    <label>moving blood cloud</label>
+    <thingClass>RimCalamity.CrimsonRodShot</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Weapons/CrimsonRodCloud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1.35,0.675)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Cut</damageDef><damageAmountBase>3</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase><speed>22</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef Name="RC_SealMeleeBase" ParentName="BaseWeapon" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <graphicData><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <thingCategories><li>WeaponsMelee</li></thingCategories>
+    <weaponClasses><li>Melee</li></weaponClasses>
+    <statBases><MaxHitPoints>120</MaxHitPoints></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealMeleeBase">
+    <defName>RC_BallOHurt</defName>
+    <label>Ball O' Hurt</label>
+    <description>A heavy corruption flail for close combat. Its blunt head strikes hard but takes time to swing again.</description>
+    <graphicData><texPath>Things/Item/Equipment/WeaponMelee/Mace</texPath><color>(170,145,208)</color></graphicData>
+    <equippedAngleOffset>-55</equippedAngleOffset>
+    <statBases><Mass>1.75</Mass><MarketValue>125</MarketValue></statBases>
+    <tools>
+      <li><label>flail head</label><capacities><li>Blunt</li></capacities><power>19</power><armorPenetration>0.31</armorPenetration><cooldownTime>2.45</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef Name="RC_SealAccessoryBase" ParentName="RC_BossAccessoryBase" Abstract="True">
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>115</MarketValue><Mass>0.18</Mass></statBases>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealAccessoryBase">
+    <defName>RC_BandOfStarpower</defName>
+    <label>band of starpower</label>
+    <description>A ring holding a trace of psychic energy. While worn, psychic sensitivity rises slightly and psycasters can tolerate more neural heat.</description>
+    <graphicData><texPath>RimCalamity/Rewards/AmidiasPendant</texPath><color>(194,132,244)</color></graphicData>
+    <equippedStatOffsets><PsychicSensitivityOffset>0.15</PsychicSensitivityOffset><PsychicEntropyMaxOffset>18</PsychicEntropyMaxOffset></equippedStatOffsets>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealAccessoryBase">
+    <defName>RC_PanicNecklace</defName>
+    <label>panic necklace</label>
+    <description>A crimson amulet that briefly quickens its wearer after they take damage. The rush lasts five seconds.</description>
+    <graphicData><texPath>RimCalamity/Rewards/AmidiasPendant</texPath><color>(255,112,130)</color></graphicData>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_PanicNecklaceHaste</defName>
+    <label>panic rush</label>
+    <description>A burst of adrenaline released by the panic necklace.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>1.25</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>300</disappearsAfterTicks></li></comps>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_SealAccessoryBase">
+    <defName>RC_ShadowOrbCharm</defName>
+    <label>shadow orb charm</label>
+    <description>A small intact orb that floats after its wearer and casts a soft violet light. The wearer ignores the shooting accuracy penalty from targets in darkness.</description>
+    <thingClass>RimCalamity.Apparel_EvilSealLight</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/ShadowOrb</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SealAccessoryBase">
+    <defName>RC_CrimsonHeartCharm</defName>
+    <label>crimson heart charm</label>
+    <description>A small beating heart that hops after its wearer and casts a soft red light. The wearer ignores the shooting accuracy penalty from targets in darkness.</description>
+    <thingClass>RimCalamity.Apparel_EvilSealLight</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CrimsonHeart</texPath></graphicData>
+  </ThingDef>
+</Defs>

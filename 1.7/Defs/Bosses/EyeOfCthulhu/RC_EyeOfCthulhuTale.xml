@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_EyeOfCthulhu</defName>
+    <label>eye of Cthulhu</label>
+    <description>A veined, pale fragment circling a blue glimmer. A distant account of the Eye of Cthulhu lingers within it. Select this item and click Read to open the tale.</description>
+    <graphicData>
+      <texPath>Things/Tales/EyeOfCthulhu</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases><MarketValue>0</MarketValue></statBases>
+    <tradeability>None</tradeability>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_EyeOfCthulhu</research>
+      </li>
+    </comps>
+  </ThingDef>
+  <ResearchProjectDef>
+    <defName>HORG_Research_EyeOfCthulhu</defName>
+    <label>eye of Cthulhu</label>
+    <description>Defeat the Eye of Cthulhu and read its lore item to complete this record.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.00</researchViewX><researchViewY>1.60</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+</Defs>

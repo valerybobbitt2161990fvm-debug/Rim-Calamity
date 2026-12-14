@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Rim Calamity</name>
+  <author>cross</author>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.1</modVersion>
+  <description>
+边缘灾厄（RimCalamity）将泰拉瑞亚中的Calamity mod进行了复刻致敬
+mod完全是我个人制作的第三方非官方 Mod，与 Terraria、Calamity Mod 官方制作组及其相关人员均无隶属、合作、授权或认可关系
+本项目仅出于对 Calamity Mod 的喜爱而进行的个人移植、复刻与致敬，不以官方名义发布，也不代表官方立场
+Terraria、Calamity Mod 及其相关内容的全部权利归其各自权利人所有
+
+  </description>
+  <packageId>cross.RimCalamity</packageId>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>Ancot.KiiroRace</li>
+    <li>Ancot.MiliraRace</li>
+    <li>Sxcher.Mechgirl.Core</li>
+  </loadAfter>
+</ModMetaData>

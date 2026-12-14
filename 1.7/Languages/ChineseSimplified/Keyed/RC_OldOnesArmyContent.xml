@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_OOA_OutsideLocked>需先完成一次旧日军团挑战，才能在事件外部署</RC_OOA_OutsideLocked>
+  <RC_OOA_DeployEventTower>部署{0}（全场{1}/{2}）</RC_OOA_DeployEventTower>
+  <RC_OOA_EventTowerDescription>消耗{0}点共享以太魔力（现有{1}），全场最多4座事件哨兵，不占个人哨兵栏</RC_OOA_EventTowerDescription>
+  <RC_OOA_NormalTowerDescription>消耗1个个人哨兵栏，持续10分钟，满栏时替换最早的哨兵</RC_OOA_NormalTowerDescription>
+  <RC_OOA_ExchangeLocked>尚未解锁这件旧日军团奖励</RC_OOA_ExchangeLocked>
+  <RC_OOA_WarTableGain>研习战争策略（+1哨兵栏）</RC_OOA_WarTableGain>
+  <RC_OOA_WarTableRemove>取消战争策略（移除额外哨兵栏）</RC_OOA_WarTableRemove>
+  <RC_OOA_EventTowerNoPersonalSlot>事件哨兵，不占个人栏位</RC_OOA_EventTowerNoPersonalSlot>
+</LanguageData>

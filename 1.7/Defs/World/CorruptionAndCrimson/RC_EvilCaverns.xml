@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BiomeDef Name="RC_EvilBiomeBase" ParentName="Biome_Underground" Abstract="True">
+    <generatesNaturally>false</generatesNaturally>
+    <plantDensity>0</plantDensity><animalDensity>0</animalDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <diseases Inherit="False"/>
+  </BiomeDef>
+  <BiomeDef ParentName="RC_EvilBiomeBase">
+    <defName>RC_CrimsonCavern</defName><label>猩红地穴</label>
+    <description>猩红地穴</description>
+  </BiomeDef>
+  <BiomeDef ParentName="RC_EvilBiomeBase">
+    <defName>RC_CorruptionCavern</defName><label>腐化地穴</label>
+    <description>乌黑的岩层被纵向裂隙划开，横向通道串起幽暗的地下空间，暗影珠散落其间</description>
+  </BiomeDef>
+  <MapGeneratorDef Name="RC_EvilPocketBase" Abstract="True">
+    <isUnderground>true</isUnderground><ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid><disableShadows>true</disableShadows>
+    <pocketMapProperties>
+      <temperature>20</temperature><destroyOnParentMapAbandoned>true</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape><canLaunchGravship>false</canLaunchGravship><canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <customMapComponents><li>RimCalamity.EvilCavernEnvironment</li></customMapComponents>
+  </MapGeneratorDef>
+  <MapGeneratorDef ParentName="RC_EvilPocketBase">
+    <defName>RC_CrimsonPocket</defName><label>猩红地穴</label>
+    <pocketMapProperties><biome>RC_CrimsonCavern</biome></pocketMapProperties>
+    <genSteps><li>RC_CrimsonTerrain</li></genSteps>
+  </MapGeneratorDef>
+  <MapGeneratorDef ParentName="RC_EvilPocketBase">
+    <defName>RC_CorruptionPocket</defName><label>腐化地穴</label>
+    <pocketMapProperties><biome>RC_CorruptionCavern</biome></pocketMapProperties>
+    <genSteps><li>RC_CorruptionTerrain</li></genSteps>
+  </MapGeneratorDef>
+  <GenStepDef><defName>RC_CrimsonTerrain</defName><order>100</order><genStep Class="RimCalamity.GenStep_EvilCavern"><crimson>true</crimson></genStep></GenStepDef>
+  <GenStepDef><defName>RC_CorruptionTerrain</defName><order>100</order><genStep Class="RimCalamity.GenStep_EvilCavern"><crimson>false</crimson></genStep></GenStepDef>
+
+  <!-- Vanilla linked-rock atlas preserves joining edges; isolated sprite art would tile visibly. -->
+  <TerrainDef Name="RC_EvilFloorBase" ParentName="NaturalTerrainBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><edgeType>FadeRough</edgeType>
+    <pathCost>2</pathCost><fertility>0</fertility>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li></affordances>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>-1</BeautyOutdoors></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_EvilFloorBase"><defName>RC_CrimsonFloor</defName><label>猩红地穴地面</label><color>(135,65,63)</color><renderPrecedence>360</renderPrecedence></TerrainDef>
+  <TerrainDef ParentName="RC_EvilFloorBase"><defName>RC_CorruptionFloor</defName><label>腐化地穴地面</label><color>(91,77,125)</color><renderPrecedence>361</renderPrecedence></TerrainDef>
+
+  <ThingDef Name="RC_EvilRockBase" ParentName="RockBase" Abstract="True">
+    <statBases><MaxHitPoints>900</MaxHitPoints></statBases>
+    <building><isNaturalRock>false</isNaturalRock><claimable>false</claimable><mineablePreventMeteorite>true</mineablePreventMeteorite><mineableScatterCommonality>0</mineableScatterCommonality></building>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilRockBase"><defName>RC_Crimstone</defName><label>猩红石</label>
+    <description>猩红石</description>
+    <graphicData><color>(107,45,43)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilRockBase"><defName>RC_Ebonstone</defName><label>黑檀石</label>
+    <description>腐化地穴中的深紫色岩层</description>
+    <graphicData><color>(62,48,86)</color></graphicData>
+  </ThingDef>
+  <ThingDef Name="RC_EvilOreDepositBase" ParentName="RC_EvilRockBase" Abstract="True">
+    <graphicData><texPath>Things/Building/Linked/RockFlecked_Atlas</texPath><shaderType>CutoutComplex</shaderType></graphicData>
+    <statBases><MaxHitPoints>1200</MaxHitPoints></statBases>
+    <building><isResourceRock>true</isResourceRock><mineableYield>6</mineableYield><mineableDropChance>1</mineableDropChance><veinMineable>true</veinMineable></building>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilOreDepositBase"><defName>RC_MineableCrimtane</defName><label>猩红矿脉</label>
+    <description>开采后获得猩红矿</description>
+    <graphicData><color>(83,39,39)</color><colorTwo>(228,93,91)</colorTwo></graphicData>
+    <building><mineableThing>RC_CrimtaneOre</mineableThing></building>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilOreDepositBase"><defName>RC_MineableDemonite</defName><label>魔矿矿脉</label>
+    <description>开采后获得魔矿</description>
+    <graphicData><color>(50,38,68)</color><colorTwo>(157,111,210)</colorTwo></graphicData>
+    <building><mineableThing>RC_DemoniteOre</mineableThing></building>
+  </ThingDef>
+  <ThingDef Name="RC_EvilOreBase" ParentName="ResourceBase" Abstract="True">
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories><stackLimit>75</stackLimit>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.5</Mass><MarketValue>4</MarketValue><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilOreBase"><defName>RC_CrimtaneOre</defName><label>猩红矿</label>
+    <description>猩红矿</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CrimtaneOre</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilOreBase"><defName>RC_DemoniteOre</defName><label>魔矿</label>
+    <description>魔矿</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/DemoniteOre</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilPassageBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>RimCalamity.EvilCavernPortal</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>(3,3)</drawSize></graphicData>
+    <size>(2,2)</size><rotatable>false</rotatable><passability>Standable</passability><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints>
+    <designationCategory>Misc</designationCategory><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <statBases><WorkToBuild>3500</WorkToBuild><Flammability>0</Flammability><Mass>30</Mass><Beauty>-2</Beauty></statBases>
+    <researchPrerequisites><li>HORG_Research_EyeOfCthulhu</li></researchPrerequisites>
+    <building><deconstructible>true</deconstructible><isTargetable>false</isTargetable><claimable>false</claimable></building>
+    <portal><pocketMapSize>200</pocketMapSize><exitDef>RC_EvilCavernExit</exitDef><enteredLetterDef>NeutralEvent</enteredLetterDef></portal>
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilPassageBase"><defName>RC_CrimsonPassage</defName><label>猩红通道</label>
+    <description>通往猩红地穴的地下入口</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CrimsonPassage</texPath></graphicData>
+    <portal><pocketMapGenerator>RC_CrimsonPocket</pocketMapGenerator><enteredLetterLabel>深入猩红</enteredLetterLabel><enteredLetterText>赤红的岩层在入口前分出一道道支洞，深处传来沉闷的搏动声</enteredLetterText></portal>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilPassageBase"><defName>RC_CorruptionPassage</defName><label>腐化通道</label>
+    <description>通往腐化地穴的地下入口</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CorruptionPassage</texPath></graphicData>
+    <portal><pocketMapGenerator>RC_CorruptionPocket</pocketMapGenerator><enteredLetterLabel>深入腐化</enteredLetterLabel><enteredLetterText>返回通道仍然连着殖民地；这片地穴会保留至你主动关闭入口</enteredLetterText></portal>
+  </ThingDef>
+  <ThingDef ParentName="PocketMapExit"><defName>RC_EvilCavernExit</defName><label>返回地穴通道</label>
+    <description>带领队员和采集的物资返回殖民地，离开不会自动关闭地穴</description><thingClass>RimCalamity.EvilCavernExit</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CorruptionPassage</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3,3)</drawSize></graphicData>
+    <size>(2,2)</size><portal/><inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps><li Class="CompProperties_Glower"><glowRadius>9</glowRadius><glowColor>(185,165,210,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

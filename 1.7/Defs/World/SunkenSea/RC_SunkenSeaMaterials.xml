@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Keep RC_SeaRock stable so existing Sunken Sea saves acquire the new material chain. -->
+  <ThingDef ParentName="GraniteBase" Name="RC_SeaStoneBase">
+    <defName>RC_SeaRock</defName>
+    <label>sunken sea stone</label>
+    <description>Dense blue-green stone formed in the Sunken Sea. It is as hard and durable as granite. Mining can recover chunks suitable for stonecutting.</description>
+    <graphicData><color>(72,115,124)</color></graphicData>
+    <building>
+      <!-- Spawned only by our sea generator, not added to the world's ordinary rock roster. -->
+      <isNaturalRock>false</isNaturalRock>
+      <!-- Compressed natural deposits must not own a faction. -->
+      <claimable>false</claimable>
+      <mineableThing>RC_SeaStoneChunk</mineableThing>
+      <mineableYield>1</mineableYield>
+      <mineableDropChance>0.25</mineableDropChance>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+      <smoothedThing>RC_SmoothedSeaStone</smoothedThing>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SeaStoneBase">
+    <defName>RC_SmoothedSeaStone</defName>
+    <label>smoothed sunken sea stone</label>
+    <description>Sunken Sea stone polished into a durable wall. Fine turquoise grains catch the light across its surface.</description>
+    <uiIconPath>Things/Building/Linked/WallSmooth_MenuIcon</uiIconPath>
+    <graphicData><texPath>Things/Building/Linked/RockSmooth_Atlas</texPath></graphicData>
+    <statBases><Beauty>1</Beauty><MarketValue>7</MarketValue></statBases>
+    <building>
+      <!-- Smoothing produces a normal, uncompressed wall that can be claimed. -->
+      <claimable>true</claimable>
+      <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+      <smoothedThing />
+      <paintable>true</paintable>
+    </building>
+    <saveCompressible>false</saveCompressible>
+    <repairEffect>Repair</repairEffect>
+  </ThingDef>
+
+  <ThingDef ParentName="ChunkRockBase">
+    <defName>RC_SeaStoneChunk</defName>
+    <label>sunken sea stone chunk</label>
+    <description>A chunk of dense stone mined from the Sunken Sea. A stonecutter can turn it into twenty stone bricks.</description>
+    <graphicData><color>(72,115,124)</color></graphicData>
+    <statBases><Mass>25</Mass></statBases>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <!-- Also enables the vanilla "make any stone blocks" bill. -->
+    <butcherProducts><RC_SeaStoneBlocks>20</RC_SeaStoneBlocks></butcherProducts>
+  </ThingDef>
+
+  <ThingDef ParentName="StoneBlocksBase">
+    <defName>RC_SeaStoneBlocks</defName>
+    <label>sunken sea stone bricks</label>
+    <description>Blue-green bricks cut from Sunken Sea stone. Their strength, weight and construction properties match granite. Usable for walls, doors and other structures that accept stone.</description>
+    <graphicData><color>(72,115,124)</color></graphicData>
+    <!-- Exact native BlocksGranite overrides over the same StoneBlocksBase. -->
+    <statBases><Mass>1.25</Mass><SharpDamageMultiplier>0.65</SharpDamageMultiplier></statBases>
+    <stuffProps>
+      <color>(72,115,124)</color>
+      <soundImpactBullet>BulletImpact_Ground</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee>
+      <stuffAdjective>sunken sea stone</stuffAdjective>
+      <statFactors><MaxHitPoints>1.7</MaxHitPoints></statFactors>
+      <canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
+    </stuffProps>
+  </ThingDef>
+
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>RC_CutSeaStoneBlocks</defName>
+    <label>make sunken sea stone bricks</label>
+    <description>Cut one Sunken Sea stone chunk into twenty usable stone bricks.</description>
+    <ingredients>
+      <li><filter><thingDefs><li>RC_SeaStoneChunk</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_SeaStoneChunk</li></thingDefs></fixedIngredientFilter>
+    <products><RC_SeaStoneBlocks>20</RC_SeaStoneBlocks></products>
+  </RecipeDef>
+
+  <ThingDef ParentName="RockBase">
+    <defName>RC_SeaPrismBlock</defName>
+    <label>solid sea prism</label>
+    <description>A dense, connected formation of sea prisms lining the inner wall of the Sunken Sea's central ring. Mining recovers luminous crystals.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(89,166,180)</color>
+      <colorTwo>(160,239,248)</colorTwo>
+    </graphicData>
+    <statBases><MaxHitPoints>320</MaxHitPoints><Beauty>4</Beauty></statBases>
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <claimable>false</claimable>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>RC_SeaPrism</mineableThing>
+      <mineableYield>4</mineableYield>
+      <mineableDropChance>1</mineableDropChance>
+      <mineableScatterCommonality>0</mineableScatterCommonality>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+    </building>
+  </ThingDef>
+</Defs>

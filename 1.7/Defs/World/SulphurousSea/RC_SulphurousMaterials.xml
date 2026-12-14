@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceVerbBase">
+    <defName>RC_Acidwood</defName>
+    <label>acidwood</label>
+    <description>Ochre wood harvested from the sulphurous coast. Can be used in ordinary wooden construction and crafting.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/WoodLog</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(203,185,137)</color>
+    </graphicData>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+    <soundInteract>Wood_Drop</soundInteract>
+    <soundDrop>Wood_Drop</soundDrop>
+    <statBases>
+      <MarketValue>1.2</MarketValue>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>0.4</Mass>
+      <Flammability>1.0</Flammability>
+      <DeteriorationRate>0.5</DeteriorationRate>
+      <StuffPower_Armor_Sharp>0.54</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.54</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>0.40</StuffPower_Armor_Heat>
+      <StuffPower_Insulation_Cold>8</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>4</StuffPower_Insulation_Heat>
+      <SharpDamageMultiplier>0.40</SharpDamageMultiplier>
+      <BluntDamageMultiplier>0.9</BluntDamageMultiplier>
+    </statBases>
+    <burnableByRecipe>true</burnableByRecipe>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <minRewardCount>10</minRewardCount>
+    <stuffProps>
+      <stuffAdjective>acidwood</stuffAdjective>
+      <categories>
+        <li>Woody</li>
+      </categories>
+      <commonality>0</commonality>
+      <color>(181,145,88)</color>
+      <constructEffect>ConstructWood</constructEffect>
+      <appearance>Planks</appearance>
+      <soundImpactBullet>BulletImpact_Wood</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Wood</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Wood</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Wood</soundImpactMelee>
+      <statFactors>
+        <MaxHitPoints>0.65</MaxHitPoints>
+        <Beauty>1</Beauty>
+        <Flammability>1</Flammability>
+        <WorkToMake>0.7</WorkToMake>
+        <WorkToBuild>0.7</WorkToBuild>
+        <DoorOpenSpeed>1.2</DoorOpenSpeed>
+      </statFactors>
+      <canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
+    </stuffProps>
+    <isTechHediff>true</isTechHediff>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <techHediffsTags>
+      <li>Poor</li>
+    </techHediffsTags>
+    <weaponClasses>
+      <li>Melee</li>
+      <li>MeleeBlunt</li>
+      <li>Neolithic</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>log</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <allowedArchonexusCount>150</allowedArchonexusCount>
+  </ThingDef>
+  <ThingDef ParentName="SandstoneBase" Name="RC_SulphurousStoneBase">
+    <defName>RC_SulphurousSandstone</defName>
+    <label>sulphurous stone</label>
+    <description>Dense ochre stone formed in the Sulphurous Sea. It is as hard and durable as sandstone. Mining can recover chunks suitable for stonecutting.</description>
+    <graphicData>
+      <color>(163,156,105)</color>
+    </graphicData>
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <claimable>false</claimable>
+      <mineableThing>RC_SulphurousSandstoneChunk</mineableThing>
+      <mineableYield>1</mineableYield>
+      <mineableDropChance>0.25</mineableDropChance>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+      <smoothedThing>RC_SmoothedSulphurousStone</smoothedThing>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_SulphurousStoneBase">
+    <defName>RC_SmoothedSulphurousStone</defName>
+    <label>smoothed sulphurous stone</label>
+    <description>Sulphurous Sea stone polished into a durable wall. Fine turquoise grains catch the light across its surface.</description>
+    <uiIconPath>Things/Building/Linked/WallSmooth_MenuIcon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockSmooth_Atlas</texPath>
+    </graphicData>
+    <statBases>
+      <Beauty>1</Beauty>
+      <MarketValue>7</MarketValue>
+    </statBases>
+    <building>
+      <claimable>true</claimable>
+      <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+      <smoothedThing />
+      <paintable>true</paintable>
+    </building>
+    <saveCompressible>false</saveCompressible>
+    <repairEffect>Repair</repairEffect>
+  </ThingDef>
+  <ThingDef ParentName="ChunkRockBase">
+    <defName>RC_SulphurousSandstoneChunk</defName>
+    <label>sulphurous stone chunk</label>
+    <description>A chunk of dense stone mined from the Sulphurous Sea. A stonecutter can turn it into twenty stone bricks.</description>
+    <graphicData>
+      <color>(163,156,105)</color>
+    </graphicData>
+    <statBases>
+      <Mass>25</Mass>
+    </statBases>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <butcherProducts>
+      <RC_SulphurousSandstoneBlocks>20</RC_SulphurousSandstoneBlocks>
+    </butcherProducts>
+  </ThingDef>
+  <ThingDef ParentName="StoneBlocksBase">
+    <defName>RC_SulphurousSandstoneBlocks</defName>
+    <label>sulphurous stone bricks</label>
+    <description>Ochre bricks cut from Sulphurous Sea stone. Their strength, weight and construction properties match sandstone. Usable for walls, doors and other structures that accept stone.</description>
+    <graphicData>
+      <color>(163,156,105)</color>
+    </graphicData>
+    <statBases>
+      <Mass>1.25</Mass>
+      <SharpDamageMultiplier>0.65</SharpDamageMultiplier>
+    </statBases>
+    <stuffProps>
+      <color>(163,156,105)</color>
+      <soundImpactBullet>BulletImpact_Ground</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee>
+      <stuffAdjective>sulphurous stone</stuffAdjective>
+      <statFactors>
+        <MaxHitPoints>1.4</MaxHitPoints>
+      </statFactors>
+      <canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
+    </stuffProps>
+  </ThingDef>
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>RC_CutSulphurousStoneBlocks</defName>
+    <label>make sulphurous stone bricks</label>
+    <description>Cut one Sulphurous Sea stone chunk into twenty usable stone bricks.</description>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_SulphurousSandstoneChunk</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_SulphurousSandstoneChunk</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_SulphurousSandstoneBlocks>20</RC_SulphurousSandstoneBlocks>
+    </products>
+  </RecipeDef>
+</Defs>

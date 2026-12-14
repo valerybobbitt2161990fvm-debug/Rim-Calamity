@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_CrossboneImpact.label>交叉骨撞击</RC_CrossboneImpact.label>
+  <RC_CrossboneImpact.deathMessage>{0}被飞来的交叉骨击杀了</RC_CrossboneImpact.deathMessage>
+</LanguageData>

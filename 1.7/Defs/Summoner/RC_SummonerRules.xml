@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs><RimCalamity.SummonerRulesDef><defName>RC_SummonerRules</defName><label>召唤师战斗规则</label><description>主手未装备鞭子时，召唤物、哨兵及其伤害仅造成25%伤害，背包携带鞭子不算装备，命中或持续伤害结算时检查，不影响鞭子本身的伤害或治疗</description><damageWithoutWhip>0.25</damageWithoutWhip></RimCalamity.SummonerRulesDef></Defs>

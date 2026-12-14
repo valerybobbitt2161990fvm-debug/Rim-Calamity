@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SummonLightLabel>Minion light</RC_SummonLightLabel>
+  <RC_SummonLightDesc>Switch the pale green light from your minions on or off. This does not affect their damage or your extra scrap chance.</RC_SummonLightDesc>
+  <RC_SummonJellySharedSlot>Shared jelly slot (does not stack): -{0}</RC_SummonJellySharedSlot>
+</LanguageData>

@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>RC_ClamAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_Clam"/>
+  </ThinkTreeDef>
+  <ThinkTreeDef>
+    <defName>RC_ClamConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority"/>
+  </ThinkTreeDef>
+
+  <ThingDef Name="RC_ClamRaceBase" ParentName="AnimalThingBase" Abstract="True">
+    <statBases>
+      <MoveSpeed>1</MoveSpeed>
+      <ComfyTemperatureMin>-10</ComfyTemperatureMin>
+      <ComfyTemperatureMax>60</ComfyTemperatureMax>
+      <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <LeatherAmount>0</LeatherAmount>
+      <MeatAmount>0</MeatAmount>
+      <Wildness>1</Wildness>
+    </statBases>
+    <race>
+      <body>BeetleLike</body>
+      <thinkTreeMain>RC_ClamAI</thinkTreeMain>
+      <thinkTreeConstant>RC_ClamConstant</thinkTreeConstant>
+      <fleshType>Insectoid</fleshType>
+      <bloodDef>Filth_BloodInsect</bloodDef>
+      <foodType>None</foodType>
+      <hasGenders>false</hasGenders>
+      <needsRest>false</needsRest>
+      <canBecomeShambler>false</canBecomeShambler>
+      <baseBodySize>0.6</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+      <lifeExpectancy>200</lifeExpectancy>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+      <herdAnimal>false</herdAnimal>
+      <wildBiomes Inherit="False"/>
+      <hediffGiverSets Inherit="False"/>
+      <lifeStageAges>
+        <li><def>AnimalAdult</def><minAge>0</minAge></li>
+      </lifeStageAges>
+    </race>
+    <tools>
+      <li>
+        <label>甲壳</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>6</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_ClamRaceBase">
+    <defName>RC_GiantClamRace</defName>
+    <label>巨像蛤</label>
+    <description>沉沦之海中安静休眠的巨蛤，连续主动攻击五次后，它会被激怒</description>
+    <thingClass>RimCalamity.GiantClam</thingClass>
+    <race><baseBodySize>6</baseBodySize><baseHealthScale>3</baseHealthScale></race>
+  </ThingDef>
+  <ThingDef ParentName="RC_ClamRaceBase">
+    <defName>RC_SeaClamRace</defName>
+    <label>小蛤</label>
+    <description>沉沦之海中温和的贝类，连续主动攻击或附近巨像蛤被激怒时，它会张开甲壳，以短距离跃击反击</description>
+    <thingClass>RimCalamity.SeaClam</thingClass>
+  </ThingDef>
+
+  <PawnKindDef Name="RC_ClamKindBase" ParentName="AnimalKindBase" Abstract="True">
+    <canArriveManhunter>false</canArriveManhunter>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/SunkenSea/Fauna/ClamClosed</texPath>
+          <drawSize>1.18</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/SunkenSea/Fauna/ClamClosed</texPath>
+          <drawSize>1.18</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <PawnKindDef ParentName="RC_ClamKindBase">
+    <defName>RC_SeaClam</defName>
+    <label>小蛤</label>
+    <race>RC_SeaClamRace</race>
+    <combatPower>20</combatPower>
+  </PawnKindDef>
+  <PawnKindDef ParentName="RC_ClamKindBase">
+    <defName>RC_GiantClam</defName>
+    <label>巨像蛤</label>
+    <race>RC_GiantClamRace</race>
+    <combatPower>180</combatPower>
+    <modExtensions>
+      <li Class="RimCalamity.DefModExtension_OldGodKind"><skipDescent>true</skipDescent></li>
+    </modExtensions>
+    <lifeStages Inherit="False">
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/SunkenSea/Fauna/ClamClosed</texPath>
+          <drawSize>9.5</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/SunkenSea/Fauna/ClamClosed</texPath>
+          <drawSize>9.5</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

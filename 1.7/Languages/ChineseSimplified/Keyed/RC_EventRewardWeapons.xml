@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_EquipSpikyBallStack>装备整组尖球（{0}颗）</RC_EquipSpikyBallStack>
+  <RC_ClearSpikyBall>清除尖球</RC_ClearSpikyBall>
+  <RC_ClearSpikyBallDesc>清除这颗落地尖球</RC_ClearSpikyBallDesc>
+  <RC_SpikyBallRemaining>剩余接触次数：{0}
+剩余时间：{1}秒</RC_SpikyBallRemaining>
+</LanguageData>

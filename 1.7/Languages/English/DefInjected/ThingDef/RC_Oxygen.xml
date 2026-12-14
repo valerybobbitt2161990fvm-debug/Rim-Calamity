@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_OxygenAirStation.label>underwater air station</RC_OxygenAirStation.label>
+  <RC_OxygenAirStation.description>A fixed air supply at a diving entrance or laboratory. It restores oxygen within four unobstructed tiles. It cannot be moved or dismantled. Roofs, floors and crystal pylons do not supply air.</RC_OxygenAirStation.description>
+</LanguageData>

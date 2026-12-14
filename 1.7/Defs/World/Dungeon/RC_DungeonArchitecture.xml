@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef Name="RC_DungeonFloorBase" ParentName="FloorBase" Abstract="True">
+    <designationCategory IsNull="True"/>
+    <edgeType>Hard</edgeType>
+    <statBases><Beauty>1</Beauty><Cleanliness>0</Cleanliness></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_DungeonFloorBase">
+    <defName>RC_DungeonBlueBrickFloor</defName>
+    <label>dungeon blue brick paving</label>
+    <description>Hard, blue-grey bricks bedded in dark mortar. Their worn faces still show where generations of boots passed through the Dungeon.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(94,119,153)</color>
+    <renderPrecedence>384</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_DungeonFloorBase">
+    <defName>RC_DungeonFlagstone</defName>
+    <label>dungeon flagstones</label>
+    <description>Pale slabs set edge to edge. Bands of this stone mark old thresholds and the central platform in the archive.</description>
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(153,165,180)</color>
+    <renderPrecedence>385</renderPrecedence>
+  </TerrainDef>
+
+  <TerrainDef ParentName="RC_DungeonFloorBase">
+    <defName>RC_DungeonArchiveNavyFloor</defName>
+    <label>dark archive brick</label>
+    <description>Long bands of midnight-blue brick mark the old aisles of the dungeon archive.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(56,74,108)</color>
+    <renderPrecedence>386</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_DungeonFloorBase">
+    <defName>RC_DungeonArchiveVioletInlay</defName>
+    <label>violet archive inlay</label>
+    <description>Faded violet stones trace a watchful eye in the archive floor.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(121,99,137)</color>
+    <renderPrecedence>387</renderPrecedence>
+  </TerrainDef>
+  <ThingDef Name="RC_DungeonWallBase" ParentName="Wall" Abstract="True">
+    <designationCategory IsNull="True"/>
+    <drawStyleCategory IsNull="True"/>
+    <graphicData><color>(108,141,189)</color><ignoreThingDrawColor>true</ignoreThingDrawColor></graphicData>
+    <statBases><MaxHitPoints>440</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><claimable>false</claimable><alwaysDeconstructible>true</alwaysDeconstructible><relatedBuildCommands Inherit="False"/></building>
+    <comps Inherit="False"/>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonWallBase">
+    <defName>RC_DungeonBlueBrickWall</defName>
+    <label>blue dungeon brick wall</label>
+    <description>Courses of heavy blue brick form the Dungeon's ramparts and underground galleries.</description>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonWallBase">
+    <defName>RC_DungeonCrackedBrickWall</defName>
+    <label>cracked dungeon bricks</label>
+    <description>The mortar has fallen away between these pale bricks. A blow might bring them down.</description>
+    <graphicData><color>(167,179,188)</color></graphicData>
+    <statBases><MaxHitPoints>30</MaxHitPoints><WorkToBuild>24</WorkToBuild></statBases>
+  </ThingDef>
+  <ThingDef ParentName="Door">
+    <defName>RC_DungeonDoor</defName>
+    <label>dungeon gallery door</label>
+    <description>A heavy, dark door hung on iron hinges. A dull blue band across the panels marks the gallery beyond.</description>
+    <designationCategory IsNull="True"/>
+    <stuffCategories IsNull="True"/>
+    <costStuffCount>0</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <graphicData><color>(109,134,157)</color></graphicData>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Flammability>0.2</Flammability></statBases>
+    <building><claimable>false</claimable><isStuffableAirtight>false</isStuffableAirtight></building>
+  </ThingDef>
+
+  <ThingDef Name="RC_DungeonFixtureBase" ParentName="BuildingBase" Abstract="True">
+    <graphicData><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <building><isInert>true</isInert><claimable>false</claimable></building>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Flammability>0</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonCrenel</defName>
+    <label>dungeon battlement</label>
+    <description>A squared blue stone merlon rises from the old parapet, its broad cap worn smooth by rain.</description>
+    <passability>Impassable</passability>
+    <holdsRoof>true</holdsRoof>
+    <fillPercent>0.8</fillPercent>
+    <graphicData><texPath>RimCalamity/Dungeon/Crenel</texPath><drawSize>(1,1.12)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonBars</defName>
+    <label>dungeon iron bars</label>
+    <description>Thick iron bars join two cross rails. Time has eaten into the metal around the rivets.</description>
+    <passability>Impassable</passability>
+    <fillPercent>0.3</fillPercent>
+    <graphicData><texPath>RimCalamity/Dungeon/Bars</texPath><drawSize>(1,1)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonArchiveShelf</defName>
+    <label>dungeon bookshelf</label>
+    <description>Warped volumes and stoppered bottles still line the broad shelves. Damp has welded many of the pages together.</description>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <graphicData><texPath>RimCalamity/Dungeon/ArchiveShelf</texPath><drawSize>(2,1.1)</drawSize><drawRotated>true</drawRotated></graphicData>
+    <statBases><Flammability>0.55</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonGoldChest</defName>
+    <label>sealed golden chest</label>
+    <description>A gold-banded coffer sealed with a heavy lock. Golden keys are scattered across the dungeon floors.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/GoldChest</texPath><drawSize>(1.15,0.9)</drawSize></graphicData>
+    <statBases><MaxHitPoints>230</MaxHitPoints></statBases>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonGoldKey</key>
+        <requiresPlantera>false</requiresPlantera>
+        <goldRewards>
+          <li>RC_Muramasa</li>
+          <li>RC_CobaltShield</li>
+          <li>RC_AquaScepter</li>
+        </goldRewards>
+        <gold>2~6</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonWeaponRack</defName>
+    <label>dungeon weapon rack</label>
+    <description>Bent weapons and a chipped shield hang from this rack. Its pegs have rusted into the old wood.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/WeaponRack</texPath><drawSize>(1.04,1.15)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonPot</defName>
+    <label>dungeon urn</label>
+    <description>A narrow-necked vessel with chipped blue glaze. Faded bands of glaze run around its rim.</description>
+    <graphicData><texPath>Things/Building/Misc/Urn</texPath><color>(118,150,166)</color></graphicData>
+    <statBases><MaxHitPoints>24</MaxHitPoints></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonLamp</defName>
+    <label>dungeon brazier</label>
+    <description>A low iron bowl rests on splayed feet. The coals within cast a warm light across the blue brick paving.</description>
+    <passability>Standable</passability>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData><texPath>RimCalamity/Dungeon/Brazier</texPath><drawSize>(1.12,1.12)</drawSize></graphicData>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>7</glowRadius><glowColor>(211,166,109,0)</glowColor></li>
+      <li Class="CompProperties_FireOverlay"><fireSize>0.53</fireSize><offset>(0,0,0.30)</offset></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonFixtureBase">
+    <defName>RC_DungeonArchiveCandle</defName>
+    <label>blue archive candle</label>
+    <description>A blue wax taper burns in a pewter holder. Its cool light reaches just far enough to read the spines of nearby books.</description>
+    <passability>Standable</passability>
+    <fillPercent>0</fillPercent>
+    <graphicData><texPath>RimCalamity/Dungeon/ArchiveCandle</texPath><drawSize>(0.68,0.82)</drawSize></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(88,166,248,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

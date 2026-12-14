@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef Name="RC_TempleFloorBase" ParentName="FloorBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <edgeType>Hard</edgeType>
+    <designationCategory IsNull="True"/>
+    <statBases><Beauty>1</Beauty><Cleanliness>0</Cleanliness></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_TempleFloorBase">
+    <defName>RC_TempleFloor</defName>
+    <label>Lihzahrd brick floor</label>
+    <description>Weathered ochre bricks fitted closely into the floor of the Jungle Temple.</description>
+    <color>(155,81,44)</color>
+    <renderPrecedence>380</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_TempleFloorBase">
+    <defName>RC_TempleBorderFloor</defName>
+    <label>Lihzahrd border bricks</label>
+    <description>Dark bricks marking the boundaries of temple rooms and alcoves.</description>
+    <color>(108,52,32)</color>
+    <renderPrecedence>381</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_TempleFloorBase">
+    <defName>RC_TempleMosaic</defName>
+    <label>Lihzahrd ceremonial paving</label>
+    <description>Slabs inlaid with jade along the path to the temple altar.</description>
+    <color>(129,132,79)</color>
+    <renderPrecedence>382</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_TempleFloorBase">
+    <defName>RC_TemplePressureTile</defName>
+    <label>trap marking</label>
+    <description>Dark red tiles mark the old mechanisms in the jungle temple.</description>
+    <color>(120,43,32)</color>
+    <renderPrecedence>383</renderPrecedence>
+  </TerrainDef>
+
+  <ThingDef Name="RC_TempleWallBase" ParentName="Wall" Abstract="True">
+    <designationCategory IsNull="True"/>
+    <drawStyleCategory IsNull="True"/>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/LihzahrdWall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>Basic</linkType>
+      <color>(255,255,255)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <uiIconPath>RimCalamity/Jungle/Temple/LihzahrdWall_MenuIcon</uiIconPath>
+    <uiIconPathsStuff Inherit="False"/>
+    <building><claimable>false</claimable><alwaysDeconstructible>true</alwaysDeconstructible><relatedBuildCommands Inherit="False"/></building>
+    <comps Inherit="False"/>
+  </ThingDef>
+  <ThingDef ParentName="RC_TempleWallBase">
+    <defName>RC_TempleWall</defName>
+    <label>Lihzahrd brick wall</label>
+    <description>An ancient Lihzahrd temple wall of ochre-orange bricks. Golem's power protects the masonry from damage and deconstruction until Golem has been defeated.</description>
+    <statBases><MaxHitPoints>650</MaxHitPoints></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_TempleColumn</defName>
+    <label>Lihzahrd pillar</label>
+    <description>A masonry pillar inside the temple's altar hall.</description>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <rotatable>false</rotatable>
+    <costStuffCount>20</costStuffCount>
+    <stuffCategories><li>Stony</li></stuffCategories>
+    <holdsRoof>true</holdsRoof>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/Pillar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.85,2.04)</drawSize>
+      <drawOffset>(0,0,0.2)</drawOffset>
+      <color>(255,255,255)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <statBases><MaxHitPoints>475</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><isInert>true</isInert><claimable>false</claimable></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_TempleGate</defName>
+    <thingClass>RimCalamity.TempleGate</thingClass>
+    <label>Lihzahrd door</label>
+    <description>A sealed two-by-three-cell gate. After Plantera has been defeated, a colonist must bring one Temple Key to unseal the entrance permanently.</description>
+    <designationCategory IsNull="True"/>
+    <size>(2,3)</size>
+    <rotatable>false</rotatable>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <holdsRoof>true</holdsRoof>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Gate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,3)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>1000</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><claimable>false</claimable><deconstructible>false</deconstructible><isInert>true</isInert></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_TempleBrazier</defName>
+    <label>Lihzahrd brazier</label>
+    <description>A low stone brazier carved with Lihzahrd patterns. A steady flame burns above the coals, illuminating the ancient brickwork.</description>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Brazier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.15,1.15)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <drawerType>RealtimeOnly</drawerType>
+    <passability>Standable</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>55</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><isInert>true</isInert><claimable>false</claimable></building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>7</glowRadius><glowColor>(210,135,54,0)</glowColor></li>
+      <li Class="CompProperties_FireOverlay"><fireSize>0.6</fireSize><offset>(0,0,0.12)</offset></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="CrateBase">
+    <defName>RC_TempleChest</defName>
+    <thingClass>RimCalamity.TempleChest</thingClass>
+    <label>Lihzahrd chest</label>
+    <description>A stone chest bearing a bronze seal. Its treasures remain sealed until Plantera has been defeated.</description>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <fillPercent>0.4</fillPercent>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Chest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability><Beauty>3</Beauty></statBases>
+    <building><claimable>false</claimable><deconstructible>false</deconstructible></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_TempleAltar</defName>
+    <label>Lihzahrd altar</label>
+    <description>A stepped stone altar. A golden stepped-cross sigil floats above its upper socket, turning clockwise as light travels along its edges.</description>
+    <size>(3,3)</size>
+    <rotatable>false</rotatable>
+    <drawerType>RealtimeOnly</drawerType>
+    <passability>Impassable</passability>
+    <fillPercent>0.6</fillPercent>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Altar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,4)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>520</MaxHitPoints><Flammability>0</Flammability><Beauty>16</Beauty></statBases>
+    <building><isInert>true</isInert><claimable>false</claimable></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(228,150,52,0)</glowColor></li>
+      <li Class="RimCalamity.CompProperties_TempleAltarEffect"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_TempleKey</defName>
+    <label>Temple Key</label>
+    <description>A golden key dropped by Plantera. One key permanently opens one sealed Lihzahrd gate. Bring it to the gate after defeating Plantera.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Mass>0.1</Mass><MarketValue>100</MarketValue><Flammability>0</Flammability></statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <JobDef>
+    <defName>RC_UnlockTempleGate</defName>
+    <driverClass>RimCalamity.JobDriver_UnlockTempleGate</driverClass>
+    <reportString>unsealing TargetA.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+</Defs>

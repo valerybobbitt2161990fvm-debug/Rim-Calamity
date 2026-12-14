@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase" Name="RC_DraedonUpgradeModuleBase" Abstract="True">
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>(0.85,0.85)</drawSize></graphicData>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>95</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <MarketValue>130</MarketValue>
+      <Mass>1.4</Mass>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_DraedonUpgradeModuleBase">
+    <defName>RC_DraedonLongRangeSensor</defName>
+    <label>long-range sensor array</label>
+    <description>A fine-tuned antenna array for the Draedon codebreaker. Install it after the decryption computer to process the encrypted Jungle schematic.</description>
+    <graphicData><texPath>RimCalamity/DraedonLab/LongRangeSensorArray</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DraedonUpgradeModuleBase">
+    <defName>RC_DraedonAdvancedDisplay</defName>
+    <label>advanced display</label>
+    <description>A high-resolution display for the Draedon codebreaker. Install it after the long-range sensor array. It is designed to display data from the Underworld archive.</description>
+    <graphicData><texPath>RimCalamity/DraedonLab/AdvancedDisplay</texPath></graphicData>
+  </ThingDef>
+  <RecipeDef Name="RC_DraedonUpgradeModuleRecipe" Abstract="True">
+    <workAmount>1900</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    <recipeUsers><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+  <RecipeDef ParentName="RC_DraedonUpgradeModuleRecipe">
+    <defName>RC_MakeDraedonLongRangeSensor</defName>
+    <label>assemble long-range sensor array</label>
+    <description>Assemble the sensor array from the decrypted Planetoid schematic.</description>
+    <jobString>Assembling a long-range sensor array.</jobString>
+    <researchPrerequisite>RC_Research_PlanetoidSchematic</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RC_DubiousPlating</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>RC_MysteriousCircuitry</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>ComponentIndustrial</li><li>RC_DubiousPlating</li><li>RC_MysteriousCircuitry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><RC_DraedonLongRangeSensor>1</RC_DraedonLongRangeSensor></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RC_DraedonUpgradeModuleRecipe">
+    <defName>RC_MakeDraedonAdvancedDisplay</defName>
+    <label>assemble advanced display</label>
+    <description>Assemble the codebreaker's upgraded display from the decrypted Jungle schematic.</description>
+    <jobString>Assembling an advanced display.</jobString>
+    <researchPrerequisite>RC_Research_JungleSchematic</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>RC_DubiousPlating</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>RC_MysteriousCircuitry</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>ComponentSpacer</li><li>RC_DubiousPlating</li><li>RC_MysteriousCircuitry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><RC_DraedonAdvancedDisplay>1</RC_DraedonAdvancedDisplay></products>
+  </RecipeDef>
+  <JobDef>
+    <defName>RC_InstallDraedonUpgrade</defName>
+    <driverClass>RimCalamity.JobDriver_InstallDraedonDecryptionComputer</driverClass>
+    <reportString>installing TargetA on TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+  <JobDef>
+    <defName>RC_DecryptJungleSchematic</defName>
+    <driverClass>RimCalamity.JobDriver_DecryptDraedonSchematic</driverClass>
+    <reportString>decrypting the Jungle schematic at TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+  <ResearchProjectDef>
+    <defName>RC_Research_JungleSchematic</defName>
+    <label>Draedon schematic: Jungle</label>
+    <description>Decrypt the schematic from Draedon's jungle laboratory at a powered codebreaker fitted with a long-range sensor array and loaded with 95 power cells. This unlocks the advanced display and the colony's plague turret.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>2.70</researchViewX>
+    <researchViewY>4.6</researchViewY>
+    <prerequisites><li>RC_Research_PlanetoidSchematic</li></prerequisites>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension"/></modExtensions>
+  </ResearchProjectDef>
+</Defs>

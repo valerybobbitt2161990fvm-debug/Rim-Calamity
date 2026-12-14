@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_EvilPylon_Crimson>猩红之地</RC_EvilPylon_Crimson>
+  <RC_EvilPylon_Corruption>腐化之地</RC_EvilPylon_Corruption>
+  <RC_EvilPylon_Enter>进入{0}</RC_EvilPylon_Enter>
+  <RC_EvilPylon_Entering>正在进入{0}</RC_EvilPylon_Entering>
+  <RC_EvilPylon_Open>晶塔已连接{0}，选中殖民者并右键晶塔即可通行</RC_EvilPylon_Open>
+  <RC_EvilPylon_Connect>连接{0}</RC_EvilPylon_Connect>
+  <RC_EvilPylon_ConnectDesc>连接一处未被占用的{0}地表地块，连通后，选中殖民者并右键晶塔即可通行</RC_EvilPylon_ConnectDesc>
+  <RC_EvilPylon_NoDestination>世界地表没有可连接的{0}地块</RC_EvilPylon_NoDestination>
+  <RC_EvilPylon_ReturnSurface>返回地表</RC_EvilPylon_ReturnSurface>
+  <RC_EvilPylon_ReturningSurface>正在返回地表</RC_EvilPylon_ReturningSurface>
+  <RC_EvilPylon_SurfaceMissing>返回入口已无法通行</RC_EvilPylon_SurfaceMissing>
+  <RC_EvilPylon_NaturalEntrance>这条通道只在对应地表自然出现</RC_EvilPylon_NaturalEntrance>
+  <RC_EvilPylon_CloseCavernFirst>请先关闭地穴通道，再断开与这片地表的连接</RC_EvilPylon_CloseCavernFirst>
+</LanguageData>

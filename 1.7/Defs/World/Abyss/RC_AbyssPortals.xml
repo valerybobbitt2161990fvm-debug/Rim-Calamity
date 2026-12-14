@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef ParentName="Biome_Underground">
+    <defName>RC_AbyssBiome</defName><label>abyss</label>
+    <description>A narrow flooded rift below the Sulphurous Sea. Sulphuric Depths descend into the darker Murky Waters. This expedition currently reaches the second layer.</description>
+    <generatesNaturally>false</generatesNaturally><plantDensity>0</plantDensity><animalDensity>0</animalDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto><diseases Inherit="False" />
+  </BiomeDef>
+  <MapGeneratorDef>
+    <defName>RC_AbyssMap</defName><label>abyss expedition</label>
+    <isUnderground>true</isUnderground><ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid><disableShadows>true</disableShadows>
+    <pocketMapProperties>
+      <biome>RC_AbyssBiome</biome><temperature>17</temperature>
+      <destroyOnParentMapAbandoned>false</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape><canLaunchGravship>false</canLaunchGravship><canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <genSteps><li>RC_AbyssTerrain</li></genSteps>
+    <customMapComponents><li>RimCalamity.AbyssDarkness</li></customMapComponents>
+  </MapGeneratorDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_AbyssPylon</defName><label>abyss pylon</label>
+    <description>An abyssal crystal held between dark stone prongs. Unlocked together with the Slime God research by reading its tale, it lets expeditions choose a previously visited abyss layer. Each return gate leads to its own originating pylon. Closing the vacant expedition removes both layers and their remaining supplies, then starts a 24-hour cooldown; exploration unlocks remain permanent.</description>
+    <thingClass>RimCalamity.AbyssPortal</thingClass>
+    <graphicData><texPath>RimCalamity/Abyss/Pylon</texPath><drawSize>(2.8,2.8)</drawSize></graphicData>
+    <researchPrerequisites Inherit="False"><li>RC_SlimeGodTaleResearch</li></researchPrerequisites>
+    <costList Inherit="False"><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial><RC_SulphurousSandstoneBlocks>40</RC_SulphurousSandstoneBlocks></costList>
+    <portal>
+      <pocketMapGenerator>RC_AbyssMap</pocketMapGenerator><exitDef>RC_AbyssReturn</exitDef>
+      <enteredLetterLabel>Into the Abyss</enteredLetterLabel>
+      <enteredLetterText>The expedition enters the Abyss. Follow the waterway south to descend. The deeper layer is darker; stay together and remember the paired return gate.</enteredLetterText>
+    </portal>
+    <comps><li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(80,150,145,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_AbyssEntrance</defName><label>abyss entrance</label>
+    <description>A rift in the shallow sulphurous sea leading to the first layer of the Abyss. Enter here and descend the waterway to discover the second layer. The natural entrance cannot be dismantled.</description>
+    <thingClass>RimCalamity.AbyssPortal</thingClass><tickerType>Normal</tickerType>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CorruptionPassage</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3,3)</drawSize><color>(140,175,160)</color></graphicData>
+    <size>(2,2)</size><rotatable>false</rotatable><passability>Standable</passability><useHitPoints>false</useHitPoints>
+    <statBases><Flammability>0</Flammability><Mass>100</Mass></statBases>
+    <building><deconstructible>false</deconstructible><isTargetable>false</isTargetable><claimable>false</claimable></building>
+    <portal><pocketMapGenerator>RC_AbyssMap</pocketMapGenerator><exitDef>RC_AbyssReturn</exitDef><enteredLetterDef>NeutralEvent</enteredLetterDef>
+      <enteredLetterLabel>The Sulphuric Depths</enteredLetterLabel><enteredLetterText>A flooded rift leads south through broken shale and islands into the Murky Waters. Darkness closes behind the expedition. Reach each layer in person to record it as a future pylon destination.</enteredLetterText>
+    </portal>
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+  </ThingDef>
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_AbyssReturn</defName><label>abyss return gate</label>
+    <description>A return marker paired with one specific surface entrance or colony pylon. It retains that destination even when the original pylon selects another layer. If the source is lost, it can return explorers to a surviving colony.</description>
+    <thingClass>RimCalamity.AbyssReturn</thingClass>
+    <graphicData><texPath>RimCalamity/Abyss/Pylon</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.2,2.2)</drawSize></graphicData>
+    <size>(1,1)</size><portal /><inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps><li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(80,150,145,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Boomstick.label>三发猎枪</RC_Boomstick.label>
+  <RC_Boomstick.description>从地下丛林找到的短管猎枪，每次开火会呈扇形发射三颗弹丸，近距离时，三颗弹丸可以同时命中同一个目标</RC_Boomstick.description>
+  <RC_Boomstick.tools.0.label>枪托</RC_Boomstick.tools.0.label>
+  <RC_BoomstickPellet.label>猎枪弹丸</RC_BoomstickPellet.label>
+  <RC_FeralClaws.label>猛爪手套</RC_FeralClaws.label>
+  <RC_FeralClaws.description>佩戴时，近战冷却系数降低12%</RC_FeralClaws.description>
+  <RC_AnkletOfTheWind.label>疾风脚镯</RC_AnkletOfTheWind.label>
+  <RC_AnkletOfTheWind.description>佩戴时，基础移动速度增加0.45格/秒</RC_AnkletOfTheWind.description>
+</LanguageData>

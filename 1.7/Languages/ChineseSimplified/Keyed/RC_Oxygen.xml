@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_OxygenStationInspect>供氧状态：运行中
+补氧范围：{0} 格（需无遮挡）
+满氧恢复时间：约 40 秒</RC_OxygenStationInspect>
+  <RC_OxygenBarTip>{0}：氧气 {1}
+{2}</RC_OxygenBarTip>
+  <RC_OxygenRestoring>正在补充氧气</RC_OxygenRestoring>
+  <RC_OxygenRemaining>按当前装备与层级，剩余约 {0} 秒</RC_OxygenRemaining>
+  <RC_OxygenGrace>旧存档适应期：剩余 {0} 秒，暂不耗氧</RC_OxygenGrace>
+  <RC_OxygenEvacuate>返回补氧</RC_OxygenEvacuate>
+  <RC_OxygenEvacuateDesc>前往可达的入口补氧站或已有地表出口，实验室在屋顶下就地补氧；抵达补氧站后等待氧气恢复</RC_OxygenEvacuateDesc>
+  <RC_OxygenCannotEvacuate>当前无法自主返回补氧，需要他人救援</RC_OxygenCannotEvacuate>
+  <RC_OxygenRouteUnavailable>无法找到可达的补氧站或地表出口</RC_OxygenRouteUnavailable>
+  <RC_OxygenNoRoute>{0} 氧气不足，且无法找到返回补氧的路线！</RC_OxygenNoRoute>
+  <RC_OxygenLow>{0} 的氧气低于 25%，请留意返回补氧的距离</RC_OxygenLow>
+  <RC_OxygenCritical>{0} 的氧气低于 10%！氧气耗尽后将逐渐窒息</RC_OxygenCritical>
+  <RC_OxygenAutoReturn>{0} 已根据返程距离主动返回补氧</RC_OxygenAutoReturn>
+</LanguageData>

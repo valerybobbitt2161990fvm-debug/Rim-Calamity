@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DecapoditaSprout</defName>
+    <label>菌蟹芽</label>
+    <description>用发光蘑菇培育的孢子芽，可以引出菌生蟹</description>
+    <graphicData><texPath>RimCalamity/GlowingMushroom/Sprout</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <statBases><MaxHitPoints>65</MaxHitPoints><MarketValue>70</MarketValue><Mass>0.3</Mass><Flammability>0.5</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>召唤菌生蟹</useLabel><useDuration>120</useDuration><showUseGizmo>true</showUseGizmo></li>
+      <li Class="RimCalamity.CompProperties_CrabulonSummon"/>
+    </comps>
+  </ThingDef>
+  <RecipeDef>
+    <defName>RC_MakeDecapoditaSprout</defName>
+    <label>培育菌蟹芽</label>
+    <description>用50个发光蘑菇培育一株菌蟹芽</description>
+    <jobString>正在培育菌蟹芽</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat><workAmount>650</workAmount><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>RC_GlowingMushroom</li></thingDefs></filter><count>50</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_GlowingMushroom</li></thingDefs></fixedIngredientFilter>
+    <products><RC_DecapoditaSprout>1</RC_DecapoditaSprout></products>
+    <recipeUsers><li>CraftingSpot</li><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_Crabulon</defName>
+    <label>菌生蟹</label>
+    <description>被蓝色菌丝覆满的巨蟹，它以跃击追逐目标，间歇喷出会在地面停留的菌丝，并蓄力冲撞，冲撞会击飞第一个撞到的目标；冲空时，巨蟹会翻倒眩晕五秒</description>
+    <thingClass>RimCalamity.Crabulon</thingClass>
+    <race><baseBodySize>4.0</baseBodySize><baseHealthScale>3.0</baseHealthScale></race>
+    <tools Inherit="False"><li><label>蟹钳</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_CrabulonKind</defName><label>菌生蟹</label><race>RC_Crabulon</race>
+    <combatPower>190</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/GlowingMushroom/Crabulon</texPath><drawSize>4.4</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/GlowingMushroom/Crabulon</texPath><drawSize>4.4</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>RC_CrabulonKnockback</defName>
+    <label>被菌生蟹撞飞</label>
+    <pawnFlyer>
+      <flightDurationMin>0.22</flightDurationMin>
+      <flightSpeed>14</flightSpeed>
+      <heightFactor>0.85</heightFactor>
+    </pawnFlyer>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SkeletronSkullBolt</defName>
+    <label>cursed skull</label>
+    <description>A small skull spat out by Skeletron. It leaves a short blue-white trail and shatters on impact.</description>
+    <thingClass>RimCalamity.SkeletronSkullBolt</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/SkeletronSkullBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>18</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SkeletronSkullBolt_Death</defName>
+    <label>cursed skull</label>
+    <description>A faster cursed skull spat out by Skeletron on Death difficulty.</description>
+    <thingClass>RimCalamity.SkeletronSkullBolt</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/SkeletronSkullBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>22</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

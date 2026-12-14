@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssChestReady>海藤封印已解除，可以开启</RC_AbyssChestReady>
+  <RC_AbyssChestSealed>需要先击败骷髅王</RC_AbyssChestSealed>
+  <RC_AbyssChestOpen>开启远古宝箱</RC_AbyssChestOpen>
+  <RC_AbyssUseGround>将宝物放在地面，并由殖民者使用</RC_AbyssUseGround>
+  <RC_TearNeedSurface>只能在没有强制天气的地表地图使用</RC_TearNeedSurface>
+  <RC_TearCooldown>洪流之泪正在恢复，使用间隔为10秒</RC_TearCooldown>
+  <RC_TearStopped>洪流之泪让雨势逐渐停息</RC_TearStopped>
+  <RC_TearStarted>洪流之泪唤来了降雨</RC_TearStarted>
+</LanguageData>

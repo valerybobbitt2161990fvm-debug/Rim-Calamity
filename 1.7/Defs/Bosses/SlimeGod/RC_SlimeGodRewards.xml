@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_SlimeGod</defName>
+    <label>the Slime God</label>
+    <description>A memory of the tribe that once revered the Slime God. Select this item and click Read to open the tale it and unlock statigel armor, the gunk shot, and the gel dart.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/SlimeGod/SlimeGodTale</texPath>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>RC_SlimeGodTaleResearch</research>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_SlimeGodRelic</defName>
+    <label>Slime God relic</label>
+    <description>A gilded likeness of the Slime God's core. A bright band slants across the sphere suspended above its pedestal. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/SlimeGod/SlimeGodRelic</texPath></graphicData>
+  </ThingDef>
+</Defs>

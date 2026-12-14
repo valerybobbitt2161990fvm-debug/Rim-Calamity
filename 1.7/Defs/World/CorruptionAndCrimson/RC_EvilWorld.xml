@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef Name="RC_EvilSurfaceBiomeBase" Abstract="True">
+    <workerClass>BiomeWorker_TemperateForest</workerClass>
+    <implemented>true</implemented>
+    <generatesNaturally>false</generatesNaturally>
+    <canBuildBase>true</canBuildBase>
+    <canAutoChoose>false</canAutoChoose>
+    <settlementSelectionWeight>0</settlementSelectionWeight>
+    <allowRoads>true</allowRoads>
+    <allowRivers>true</allowRivers>
+    <movementDifficulty>1.15</movementDifficulty>
+    <animalDensity>0.25</animalDensity>
+    <plantDensity>0.39</plantDensity>
+    <wildPlantRegrowDays>24</wildPlantRegrowDays>
+    <lakeBeachTerrain>Sand</lakeBeachTerrain>
+    <riverbankTerrain>Riverbank</riverbankTerrain>
+    <riverbankSizeRange>4~6</riverbankSizeRange>
+    <noGravel>true</noGravel>
+    <forageability>0.25</forageability>
+    <foragedFood>RawBerries</foragedFood>
+    <diseaseMtbDays>50</diseaseMtbDays>
+    <diseases>
+      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
+      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>45</commonality></li>
+    </diseases>
+    <soundsAmbient><li>Ambient_NightInsects_Standard</li></soundsAmbient>
+    <wildAnimals><Rat>1</Rat></wildAnimals>
+    <extraGenSteps><li>RC_EvilSurfaceDetails</li></extraGenSteps>
+  </BiomeDef>
+  <BiomeDef ParentName="RC_EvilSurfaceBiomeBase">
+    <defName>RC_CorruptionSurface</defName>
+    <label>the Corruption</label>
+    <description>Violet soil and splintered ebonstone mark this stretch of surface. Among the roots and old fissures, an opening leads into the Corruption Cavern.</description>
+    <texture>World/Biomes/RC_CorruptionSurface</texture>
+    <terrainsByFertility>
+      <li><terrain>RC_CorruptionSurfaceStone</terrain><min>-999</min><max>0.42</max></li>
+      <li><terrain>RC_CorruptionSurfaceSoil</terrain><min>0.42</min><max>999</max></li>
+    </terrainsByFertility>
+    <wildPlants>
+      <RC_CorruptionSurfaceThorn>4.3</RC_CorruptionSurfaceThorn>
+      <RC_EbonwoodTree>1.8</RC_EbonwoodTree>
+      <RC_CorruptionMushroom>1.5</RC_CorruptionMushroom>
+    </wildPlants>
+    <baseWeatherCommonalities>
+      <Clear>15</Clear><Fog>6</Fog><Rain>3</Rain><RainyThunderstorm>1</RainyThunderstorm><SnowGentle>2</SnowGentle>
+    </baseWeatherCommonalities>
+  </BiomeDef>
+  <BiomeDef ParentName="RC_EvilSurfaceBiomeBase">
+    <defName>RC_CrimsonSurface</defName>
+    <label>the Crimson</label>
+    <description>Rust-colored ground and bloody brambles spread between patches of crimstone. One of the surface crevices descends into the Crimson Cavern.</description>
+    <texture>World/Biomes/RC_CrimsonSurface</texture>
+    <plantDensity>0.44</plantDensity>
+    <terrainsByFertility>
+      <li><terrain>RC_CrimsonSurfaceStone</terrain><min>-999</min><max>0.38</max></li>
+      <li><terrain>RC_CrimsonSurfaceSoil</terrain><min>0.38</min><max>999</max></li>
+    </terrainsByFertility>
+    <wildPlants>
+      <RC_CrimsonSurfaceBriar>4.5</RC_CrimsonSurfaceBriar>
+      <RC_ShadewoodTree>1.9</RC_ShadewoodTree>
+      <RC_CrimsonMushroom>1.4</RC_CrimsonMushroom>
+    </wildPlants>
+    <baseWeatherCommonalities>
+      <Clear>17</Clear><Fog>2</Fog><Rain>6</Rain><RainyThunderstorm>2</RainyThunderstorm><SnowGentle>1</SnowGentle>
+    </baseWeatherCommonalities>
+  </BiomeDef>
+
+  <TerrainDef Name="RC_EvilSurfaceGroundBase" ParentName="NaturalTerrainBase" Abstract="True">
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <affordances Inherit="False"><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li><li>Walkable</li></affordances>
+    <pathCost>3</pathCost>
+    <takeFootprints>true</takeFootprints>
+    <canEverTerraform>true</canEverTerraform>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>-1</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_EvilSurfaceGroundBase">
+    <defName>RC_CorruptionSurfaceSoil</defName>
+    <label>corrupt soil</label>
+    <description>Dry violet soil threaded with dark roots.</description>
+    <texturePath>Terrain/Surfaces/Soil</texturePath><pollutedTexturePath>Terrain/Surfaces/SoilPolluted</pollutedTexturePath>
+    <color>(115, 92, 148)</color><renderPrecedence>373</renderPrecedence><fertility>0.76</fertility>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_EvilSurfaceGroundBase">
+    <defName>RC_CorruptionSurfaceStone</defName>
+    <label>weathered ebonstone</label>
+    <description>Dark ebonstone chipped into thin, violet fragments.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><pollutedTexturePath>Terrain/Surfaces/GravelPolluted</pollutedTexturePath>
+    <color>(75, 68, 107)</color><renderPrecedence>374</renderPrecedence><fertility>0.42</fertility>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_EvilSurfaceGroundBase">
+    <defName>RC_CrimsonSurfaceSoil</defName>
+    <label>crimson soil</label>
+    <description>Damp red soil held together by thick crimson roots.</description>
+    <texturePath>Terrain/Surfaces/Mud</texturePath><pollutedTexturePath>Terrain/Surfaces/MudPolluted</pollutedTexturePath>
+    <color>(162, 82, 77)</color><renderPrecedence>375</renderPrecedence><fertility>0.84</fertility>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_EvilSurfaceGroundBase">
+    <defName>RC_CrimsonSurfaceStone</defName>
+    <label>weathered crimstone</label>
+    <description>Rust-colored crimstone with brittle red flakes.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><pollutedTexturePath>Terrain/Surfaces/GravelPolluted</pollutedTexturePath>
+    <color>(110, 49, 58)</color><renderPrecedence>376</renderPrecedence><fertility>0.47</fertility>
+  </TerrainDef>
+
+  <ThingDef Name="RC_EvilSurfacePlantBase" ParentName="PlantBaseNonEdible" Abstract="True">
+    <hideAtSnowOrSandDepth>0.65</hideAtSnowOrSandDepth>
+    <statBases><MaxHitPoints>58</MaxHitPoints><Flammability>0.65</Flammability></statBases>
+    <plant>
+      <fertilityMin>0.22</fertilityMin><fertilitySensitivity>0.28</fertilitySensitivity>
+      <growDays>4</growDays><maxMeshCount>1</maxMeshCount><visualSizeRange>0.48~0.94</visualSizeRange>
+      <topWindExposure>0.18</topWindExposure><wildOrder>1</wildOrder><wildClusterRadius>4</wildClusterRadius><wildClusterWeight>8</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePlantBase">
+    <defName>RC_CorruptionSurfaceThorn</defName>
+    <label>corruption grass</label>
+    <description>Low blades of violet grass growing between fragments of ebonstone.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/CorruptionGrass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePlantBase">
+    <defName>RC_CrimsonSurfaceBriar</defName>
+    <label>crimson grass</label>
+    <description>Dense red blades that take root in damp crimson soil.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/CrimsonGrass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant><visualSizeRange>0.58~0.99</visualSizeRange><wildClusterWeight>11</wildClusterWeight></plant>
+  </ThingDef>
+
+  <MapGeneratorDef Name="RC_EvilSurfaceMapBase" Abstract="True">
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>ElevationFertility</li><li>RocksFromGrid</li><li>Terrain</li>
+      <li>FindPlayerStartSpot</li><li>Plants</li><li>Animals</li>
+    </genSteps>
+  </MapGeneratorDef>
+  <MapGeneratorDef ParentName="RC_EvilSurfaceMapBase">
+    <defName>RC_CorruptionSurfaceMap</defName>
+    <label>corruption surface</label>
+  </MapGeneratorDef>
+  <MapGeneratorDef ParentName="RC_EvilSurfaceMapBase">
+    <defName>RC_CrimsonSurfaceMap</defName>
+    <label>crimson surface</label>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>RC_EvilSurfaceDetails</defName>
+    <order>905</order>
+    <genStep Class="RimCalamity.GenStep_EvilSurfaceDetails" />
+  </GenStepDef>
+  <WorldGenStepDef>
+    <defName>RC_EvilBiomeWorld</defName>
+    <order>850</order>
+    <worldGenStep Class="RimCalamity.WorldGenStep_EvilBiomes" />
+  </WorldGenStepDef>
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SharkToothNecklace.label>鲨牙项链</RC_SharkToothNecklace.label>
+  <RC_SharkToothNecklace.description>增加8%的护甲穿透；召唤物无法享受该效果</RC_SharkToothNecklace.description>
+  <RC_BandOfRegeneration.label>再生手环</RC_BandOfRegeneration.label>
+  <RC_BandOfRegeneration.description>自然伤口恢复速度提高15%，不能与具有相同饰品效果的上位饰品同时佩戴</RC_BandOfRegeneration.description>
+  <RC_ObsidianSkull.label>黑曜石骷髅头</RC_ObsidianSkull.label>
+  <RC_ObsidianSkull.description>舒适温度上限提高20℃，增加10%热护甲</RC_ObsidianSkull.description>
+  <RC_HermesBoots.label>赫尔墨斯靴</RC_HermesBoots.label>
+  <RC_HermesBoots.description>连续行走2秒后移动速度增加0.65格/秒；停止后效果消失，不能与上位饰品穿戴</RC_HermesBoots.description>
+  <RC_HoneyComb.label>蜂窝</RC_HoneyComb.label>
+  <RC_HoneyComb.description>受到敌对攻击且实际伤害至少3时，释放两只各5点基础伤害的蜜蜂迎击敌人，并获得5秒自然恢复加速25%，反击冷却10秒，蜂王专属掉落， 占用一个RC饰品栏；不能与具有相同组件效果的本链饰品同时佩戴</RC_HoneyComb.description>
+  <RC_StingerNecklace.label>蜂刺项链</RC_StingerNecklace.label>
+  <RC_StingerNecklace.description>武器穿透+8%，受击触发蜜蜂反击与5秒蜂蜜恢复；反击冷却10秒</RC_StingerNecklace.description>
+  <RC_SweetheartNecklace.label>甜心项链</RC_SweetheartNecklace.label>
+  <RC_SweetheartNecklace.description>受伤后5秒移动速度×1.25，并触发蜜蜂反击与5秒蜂蜜恢复；反击冷却10秒</RC_SweetheartNecklace.description>
+  <RC_ObsidianShield.label>黑曜石护盾</RC_ObsidianShield.label>
+  <RC_ObsidianShield.description>免疫硬直，增加击退防护、锐钝护甲各+8%；增加10%热护甲和舒适温度上限20℃，无法与下位饰品同时装备</RC_ObsidianShield.description>
+  <RC_RocketBoots.label>火箭靴</RC_RocketBoots.label>
+  <RC_RocketBoots.description>提供最远6格的低空喷进，冷却10秒</RC_RocketBoots.description>
+  <RC_SpectreBoots.label>幽灵靴</RC_SpectreBoots.label>
+  <RC_SpectreBoots.description>可进行在跑动后加速并进行低空喷进；喷进冷却10秒</RC_SpectreBoots.description>
+  <RC_Aglet.label>金属带扣</RC_Aglet.label>
+  <RC_Aglet.description>移动速度增加0.15格/秒，不能与具有相同饰品效果的上位饰品同时佩戴</RC_Aglet.description>
+  <RC_LightningBoots.label>闪电靴</RC_LightningBoots.label>
+  <RC_LightningBoots.description>移动速度增加0.60格/秒；持续跑动2秒后以0.65格/秒加速，可进行6格的低空喷进，无法与下位饰品装备</RC_LightningBoots.description>
+  <RC_ManaRegenerationBand.label>魔力再生手环</RC_ManaRegenerationBand.label>
+  <RC_ManaRegenerationBand.description>自然伤口恢复速度提高15%，心灵敏感度增加15%，灵能熵上限增加18</RC_ManaRegenerationBand.description>
+</LanguageData>

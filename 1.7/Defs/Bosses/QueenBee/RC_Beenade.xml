@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseWeapon">
+    <defName>RC_Beenade</defName>
+    <label>beenades</label>
+    <description>A grenade set packed with honey and bees. It bursts harmlessly and releases three fragile bees that sting nearby enemies for a few seconds.</description>
+    <graphicData>
+      <texPath>RimCalamity/QueenBee/Beenade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.3</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <Mass>1</Mass>
+      <MarketValue>270</MarketValue>
+      <RangedWeapon_Cooldown>2.66</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponClasses><li>Ranged</li></weaponClasses>
+    <thingCategories><li>Grenades</li></thingCategories>
+    <verbs>
+      <li>
+        <label>throw beenade</label>
+        <verbClass>Verb_LaunchProjectile</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <range>12.9</range>
+        <forcedMissRadius>1.9</forcedMissRadius>
+        <warmupTime>1.5</warmupTime>
+        <noiseRadius>4</noiseRadius>
+        <soundCast>ThrowGrenade</soundCast>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+        <defaultProjectile>RC_BeenadeProjectile</defaultProjectile>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>RC_BeenadeProjectile</defName>
+    <label>beenade</label>
+    <thingClass>RimCalamity.BeenadeProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/QueenBee/BeenadeProjectile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <explosionDelay>100</explosionDelay>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_BeenadeBee</defName>
+    <label>beenade bee</label>
+    <description>A tiny bee released from a beenade. It follows the thrower's side and soon flies away.</description>
+    <thingClass>RimCalamity.BeenadeBeePawn</thingClass>
+    <tradeability>None</tradeability>
+    <statBases><Mass>0.12</Mass></statBases>
+    <race><baseBodySize>0.24</baseBodySize><baseHealthScale>0.10</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>stinger</label><capacities><li>Stab</li></capacities><power>2</power><cooldownTime>1.25</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_BeenadeBeeKind</defName>
+    <label>beenade bee</label>
+    <race>RC_BeenadeBee</race>
+    <combatPower>3</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <forceNoDeathNotification>true</forceNoDeathNotification>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Worker</texPath><drawSize>0.95</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+        <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Worker</texPath><drawSize>0.95</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <RecipeDef>
+    <defName>RC_MakeBeenade</defName>
+    <label>make beenades</label>
+    <description>Modify frag grenades so each blast releases three small bees.</description>
+    <jobString>Making beenades.</jobString>
+    <workAmount>3000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+    <researchPrerequisite>HORG_Research_QueenBee</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>RC_BottledHoney</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Weapon_GrenadeFrag</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_BottledHoney</li><li>Weapon_GrenadeFrag</li></thingDefs></fixedIngredientFilter>
+    <products><RC_Beenade>1</RC_Beenade></products>
+  </RecipeDef>
+</Defs>

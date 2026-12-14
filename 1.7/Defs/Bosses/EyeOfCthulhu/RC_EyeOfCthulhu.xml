@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef>
+    <defName>RC_EyeCore</defName>
+    <label>眼球</label>
+    <hitPoints>100</hitPoints>
+    <bleedRate>0.5</bleedRate>
+    <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>
+    <frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags>
+      <li>ConsciousnessSource</li>
+      <li>MovingLimbCore</li><li>MovingLimbSegment</li><li>MovingLimbDigit</li>
+      <li>BloodPumpingSource</li><li>BloodFiltrationSource</li>
+      <li>BreathingSource</li><li>MetabolismSource</li>
+      <li>SightSource</li><li>HearingSource</li>
+      <li>EatingSource</li><li>EatingPathway</li>
+    </tags>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>RC_FloatingEyeBody</defName>
+    <label>浮空眼球</label>
+    <corePart><def>RC_EyeCore</def><height>Middle</height><depth>Outside</depth></corePart>
+  </BodyDef>
+
+  <ThinkTreeDef>
+    <defName>RC_EyeOfCthulhuAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_EyeOfCthulhu"/>
+  </ThinkTreeDef>
+  <ThinkTreeDef>
+    <defName>RC_EyeOfCthulhuConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority"/>
+  </ThinkTreeDef>
+
+  <!-- These creatures exist only in their encounter, never as random wildlife. -->
+  <ThingDef Name="RC_FloatingEyeRaceBase" ParentName="AnimalThingBase" Abstract="True">
+    <statBases>
+      <MoveSpeed>4</MoveSpeed><Mass>20</Mass><MarketValue>0</MarketValue>
+      <ComfyTemperatureMin>-100</ComfyTemperatureMin><ComfyTemperatureMax>100</ComfyTemperatureMax>
+      <LeatherAmount>0</LeatherAmount><MeatAmount>0</MeatAmount><Wildness>1</Wildness>
+    </statBases>
+    <race>
+      <body>RC_FloatingEyeBody</body><fleshType>Normal</fleshType>
+      <thinkTreeMain>RC_EyeOfCthulhuAI</thinkTreeMain>
+      <thinkTreeConstant>RC_EyeOfCthulhuConstant</thinkTreeConstant>
+      <hasMeat>false</hasMeat><leatherDef/>
+      <foodType>None</foodType><needsRest>false</needsRest>
+      <hasGenders>false</hasGenders><gestationPeriodDays>0</gestationPeriodDays><disableMating>true</disableMating>
+      <canBecomeShambler>false</canBecomeShambler>
+      <baseBodySize>1</baseBodySize><baseHealthScale>1</baseHealthScale>
+      <lifeExpectancy>100</lifeExpectancy>
+      <ageGenerationCurve><points><li>(1,0)</li><li>(2,1)</li><li>(10,1)</li><li>(11,0)</li></points></ageGenerationCurve>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance><manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+      <herdAnimal>false</herdAnimal><herdMigrationAllowed>false</herdMigrationAllowed><trainability>None</trainability>
+      <wildBiomes Inherit="False"/><hediffGiverSets Inherit="False"/>
+      <lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges>
+    </race>
+    <tools Inherit="False"/>
+    <recipes Inherit="False"/>
+    <comps Inherit="False"><li><compClass>CompAttachBase</compClass></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_FloatingEyeRaceBase">
+    <defName>RC_EyeOfCthulhu</defName>
+    <label>克苏鲁之眼</label>
+    <description>从空中逼近的巨大眼球；受到重创后，眼球会撕裂成巨口</description>
+    <thingClass>RimCalamity.EyeOfCthulhu</thingClass>
+    <race><baseBodySize>5</baseBodySize><baseHealthScale>4.5</baseHealthScale></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_EyeOfCthulhuKind</defName><label>克苏鲁之眼</label>
+    <race>RC_EyeOfCthulhu</race><combatPower>250</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <modExtensions><li Class="RimCalamity.DefModExtension_OldGodKind"><skipDescent>true</skipDescent></li></modExtensions>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EyeOfCthulhu/EyePhase1</texPath><drawSize>5.5</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EyeOfCthulhu/EyePhase1</texPath><drawSize>5.5</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_FloatingEyeRaceBase">
+    <defName>RC_EyeServant</defName>
+    <label>克苏鲁之仆</label>
+    <description>由克苏鲁之眼唤出的较小眼球</description>
+    <thingClass>RimCalamity.EyeServant</thingClass>
+    <race><baseBodySize>0.45</baseBodySize><baseHealthScale>0.2</baseHealthScale></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_EyeServantKind</defName><label>克苏鲁之仆</label>
+    <race>RC_EyeServant</race><combatPower>15</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EyeOfCthulhu/Servant</texPath><drawSize>1.1</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EyeOfCthulhu/Servant</texPath><drawSize>1.1</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_SuspiciousLookingEye</defName>
+    <label>可疑的眼球</label>
+    <description>使用后克苏鲁之眼会从开阔地带飞来</description>
+    <graphicData><texPath>RimCalamity/EyeOfCthulhu/SuspiciousEye</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories><stackLimit>10</stackLimit><tradeability>None</tradeability>
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>136</MarketValue><Mass>0.5</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>召唤克苏鲁之眼</useLabel><useDuration>120</useDuration><showUseGizmo>true</showUseGizmo></li>
+      <li Class="RimCalamity.CompProperties_EyeSummon"/>
+    </comps>
+  </ThingDef>
+  <RecipeDef>
+    <defName>RC_MakeSuspiciousLookingEye</defName>
+    <label>制作可疑的眼球</label><description>用60份任意生肉和200白银制作可疑眼球</description><jobString>正在制作可疑的眼球</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat><workAmount>900</workAmount><workSkill>Crafting</workSkill>
+    <ingredients>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>60</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>MeatRaw</li></categories><thingDefs><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><RC_SuspiciousLookingEye>1</RC_SuspiciousLookingEye></products>
+    <recipeUsers><li>CraftingSpot</li><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_EyeRelic</defName>
+    <label>克苏鲁之眼圣物</label>
+    <description>记录克苏鲁之眼被击败的纪念摆件</description>
+    <graphicData><texPath>RimCalamity/EyeOfCthulhu/Relic</texPath></graphicData>
+  </ThingDef>
+</Defs>

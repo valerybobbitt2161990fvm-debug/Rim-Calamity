@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Fixed-cost crafts are not made from a chosen stuff. UnfinishedWeapon requires stuff and deletes the ingredients if none is present. -->
+  <ThingDef ParentName="UnfinishedBase">
+    <defName>RC_UnfinishedFixedCraft</defName>
+    <label>unfinished craft</label>
+    <description>An unfinished item assembled from a fixed set of materials.</description>
+    <stuffCategories Inherit="False" />
+    <graphicData>
+      <texPath>Things/Item/Unfinished/UnfinishedComponent</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingDef>
+  <StatDef>
+    <defName>RC_SentryCapacity</defName>
+    <label>sentry capacity</label>
+    <description>Maximum sentry slots, separate from minion capacity. At capacity, successful deployment replaces the oldest sentry.</description>
+    <category>PawnCombat</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>Integer</toStringStyle>
+    <displayPriorityInCategory>5253</displayPriorityInCategory>
+    <parts>
+      <li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets" />
+    </parts>
+  </StatDef>
+  <ThingDef>
+    <defName>RC_HornetMinion</defName>
+    <label>hornet</label>
+    <description>An invulnerable companion sustained by its owner. Uses one minion slot.</description>
+    <thingClass>RimCalamity.SummonedCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/Hornet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionSettings">
+        <kind>Hornet</kind>
+        <controlRange>20</controlRange>
+        <autoAcquireRange>12</autoAcquireRange>
+        <recallRange>26</recallRange>
+        <projectile>RC_HornetStinger</projectile>
+        <damage>9</damage>
+        <attackCooldownTicks>65</attackCooldownTicks>
+        <fireRange>10</fireRange>
+        <preferredRange>7</preferredRange>
+        <speed>4.2</speed>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_ImpMinion</defName>
+    <label>imp</label>
+    <description>An invulnerable companion sustained by its owner. Uses one minion slot.</description>
+    <thingClass>RimCalamity.SummonedCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/Imp</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionSettings">
+        <kind>Imp</kind>
+        <controlRange>20</controlRange>
+        <autoAcquireRange>12</autoAcquireRange>
+        <recallRange>26</recallRange>
+        <projectile>RC_ImpFireball</projectile>
+        <damage>12</damage>
+        <attackCooldownTicks>105</attackCooldownTicks>
+        <fireRange>12</fireRange>
+        <preferredRange>8</preferredRange>
+        <speed>4</speed>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_WulfrumDroidMinion</defName>
+    <label>wulfrum droid</label>
+    <description>An invulnerable companion sustained by its owner. Uses one minion slot.</description>
+    <thingClass>RimCalamity.SummonedCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/WulfrumDroid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionSettings">
+        <kind>Droid</kind>
+        <controlRange>20</controlRange>
+        <autoAcquireRange>12</autoAcquireRange>
+        <recallRange>26</recallRange>
+        <projectile>RC_WulfrumBolt</projectile>
+        <damage>8</damage>
+        <attackCooldownTicks>65</attackCooldownTicks>
+        <fireRange>10</fireRange>
+        <preferredRange>6</preferredRange>
+        <speed>4.5</speed>
+        <supportRange>3</supportRange>
+        <orbitRadius>1.5</orbitRadius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_BrittleStarMinion</defName>
+    <label>brittle star</label>
+    <description>An invulnerable companion sustained by its owner. Uses one minion slot.</description>
+    <thingClass>RimCalamity.SummonedCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/BrittleStar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionSettings">
+        <kind>Star</kind>
+        <controlRange>20</controlRange>
+        <autoAcquireRange>12</autoAcquireRange>
+        <recallRange>26</recallRange>
+        <damage>10</damage>
+        <damageDef>Blunt</damageDef>
+        <attackCooldownTicks>55</attackCooldownTicks>
+        <warmupTicks>12</warmupTicks>
+        <fireRange>3.8</fireRange>
+        <preferredRange>2.4</preferredRange>
+        <speed>5</speed>
+        <dashSpeed>15</dashSpeed>
+        <dashTicks>20</dashTicks>
+        <contactRange>1</contactRange>
+        <shatterAfterHits>4</shatterAfterHits>
+        <regenerateTicks>90</regenerateTicks>
+        <supportRange>3</supportRange>
+        <orbitRadius>1.4</orbitRadius>
+        <guardDamageFactor>2</guardDamageFactor>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_SquirrelSentry</defName>
+    <label>squirrel squire</label>
+    <description>A stationary, invulnerable squirrel that throws acorns. Select it to dismiss.</description>
+    <thingClass>RimCalamity.SummonedSquirrelSentry</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/Squirrel</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.SquirrelSentrySettings">
+        <projectile>RC_SquirrelAcorn</projectile>
+        <attackCooldownTicks>85</attackCooldownTicks>
+        <warmupTicks>18</warmupTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_SquirrelSentryDefinition</defName>
+    <label>squirrel squire</label>
+    <description>Stationary acorn-throwing sentry.</description>
+    <thingDef>RC_SquirrelSentry</thingDef>
+    <slotCost>1</slotCost>
+    <lifetimeTicks>36000</lifetimeTicks>
+    <deploymentCooldownTicks>60</deploymentCooldownTicks>
+    <deploymentRange>12</deploymentRange>
+    <attackRange>12</attackRange>
+    <requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_HornetStaff</defName>
+    <label>hornet staff</label>
+    <description>Summons a flying hornet that fires poisonous stingers. Poison lasts four seconds. Each uses one minion slot and remains after switching weapons.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Weapons/HornetStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.86</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.8</Mass>
+      <MarketValue>250</MarketValue>
+      <WorkToMake>1800</WorkToMake>
+    </statBases>
+    <costList>
+      <RC_BeeWax>14</RC_BeeWax>
+      <WoodLog>8</WoodLog>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_HornetMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_ImpStaff</defName>
+    <label>imp staff</label>
+    <description>Summons an imp. Its fireballs hit up to three enemies and burn for four seconds. Each uses one minion slot and remains after switching weapons.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Weapons/ImpStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.86</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.8</Mass>
+      <MarketValue>400</MarketValue>
+      <WorkToMake>2600</WorkToMake>
+    </statBases>
+    <costList>
+      <RC_HellstoneRaw>17</RC_HellstoneRaw>
+      <Steel>20</Steel>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_ImpMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_WulfrumController</defName>
+    <label>wulfrum controller</label>
+    <description>Summons a droid firing gently guided bolts. Toggle support mode to stop firing and provide nearby healing and armor. Each uses one minion slot and remains after switching weapons.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Weapons/WulfrumController</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.86</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.8</Mass>
+      <MarketValue>180</MarketValue>
+      <WorkToMake>1800</WorkToMake>
+    </statBases>
+    <costList>
+      <RC_WulfrumMetalScrap>10</RC_WulfrumMetalScrap>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>2</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_WulfrumDroidMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_BrittleStarStaff</defName>
+    <label>brittle star staff</label>
+    <description>Summons a dashing brittle star. It reforms after four successful dash hits. Guard mode orbits its owner, grants armor and doubles contact damage. Dropped by the Desert Scourge. Each uses one minion slot and remains after switching weapons.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Weapons/BrittleStarStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.86</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.8</Mass>
+      <MarketValue>280</MarketValue>
+      <WorkToMake>1800</WorkToMake>
+    </statBases>
+    <recipeMaker IsNull="True" />
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_BrittleStarMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_SquirrelSquireStaff</defName>
+    <label>squirrel squire staff</label>
+    <description>Deploy a stationary squirrel for ten minutes. Acorns hit up to two enemies. Uses independent sentry slots (one by default); new deployment replaces the oldest at capacity. Leaving the map dismisses it.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Weapons/SquirrelSquireStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.86</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.8</Mass>
+      <MarketValue>100</MarketValue>
+      <WorkToMake>1800</WorkToMake>
+    </statBases>
+    <costList>
+      <WoodLog>15</WoodLog>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>1</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings">
+        <sentry>RC_SquirrelSentryDefinition</sentry>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HornetStinger</defName>
+    <label>hornet stinger</label>
+    <description>A projectile fired by a summoned ally.</description>
+    <thingClass>RimCalamity.SummonProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/QueenBee/Stinger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.08</armorPenetrationBase>
+      <speed>26</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.SummonShotSettings">
+        <damage>9</damage>
+        <maxHits>1</maxHits>
+        <range>18</range>
+        <homingDegreesPerTick>0</homingDegreesPerTick>
+        <width>0.18</width>
+        <length>0.4</length>
+        <effect>RC_HornetPoison</effect>
+        <debuffTicks>240</debuffTicks>
+        <damagePerSecond>1</damagePerSecond>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ImpFireball</defName>
+    <label>imp fireball</label>
+    <description>A projectile fired by a summoned ally.</description>
+    <thingClass>RimCalamity.SummonProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+      <color>(1, 0.38, 0.12)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.08</armorPenetrationBase>
+      <speed>19</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.SummonShotSettings">
+        <damage>12</damage>
+        <maxHits>3</maxHits>
+        <range>18</range>
+        <homingDegreesPerTick>0</homingDegreesPerTick>
+        <width>0.38</width>
+        <length>0.55</length>
+        <effect>RC_ImpBurn</effect>
+        <debuffTicks>240</debuffTicks>
+        <damagePerSecond>1</damagePerSecond>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WulfrumBolt</defName>
+    <label>wulfrum bolt</label>
+    <description>A projectile fired by a summoned ally.</description>
+    <thingClass>RimCalamity.SummonProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+      <color>(0.4, 1, 0.15)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.08</armorPenetrationBase>
+      <speed>28</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.SummonShotSettings">
+        <damage>8</damage>
+        <maxHits>1</maxHits>
+        <range>18</range>
+        <homingDegreesPerTick>1.2</homingDegreesPerTick>
+        <width>0.18</width>
+        <length>0.4</length>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SquirrelAcorn</defName>
+    <label>sentry acorn</label>
+    <description>A projectile fired by a summoned ally.</description>
+    <thingClass>RimCalamity.SummonProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Companions/Acorn</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.08</armorPenetrationBase>
+      <speed>20</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.SummonShotSettings">
+        <damage>8</damage>
+        <maxHits>2</maxHits>
+        <range>18</range>
+        <homingDegreesPerTick>0</homingDegreesPerTick>
+        <width>0.3</width>
+        <length>0.3</length>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_HornetPoison</defName>
+    <label>hornet poison</label>
+    <description>One point of damage per second for four seconds. Repeated hits refresh the duration.</description>
+    <hediffClass>RimCalamity.Hediff_SummonAffliction</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_ImpBurn</defName>
+    <label>imp burn</label>
+    <description>One point of damage per second for four seconds. Repeated hits refresh the duration.</description>
+    <hediffClass>RimCalamity.Hediff_SummonAffliction</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_WulfrumSupport</defName>
+    <label>wulfrum support</label>
+    <description>Each nearby supporting companion grants 2% sharp/blunt armor, up to 20%. Droids heal 0.15 injury severity per second each, capped at 0.6; permanent injuries are excluded.</description>
+    <hediffClass>RimCalamity.Hediff_CompanionWard</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li />
+    </stages>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionWardSettings">
+        <kind>Droid</kind>
+        <armorPerUnit>0.02</armorPerUnit>
+        <armorLimit>0.2</armorLimit>
+        <healPerSecond>0.15</healPerSecond>
+        <healingLimit>0.6</healingLimit>
+      </li>
+    </modExtensions>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_BrittleStarGuard</defName>
+    <label>brittle star guard</label>
+    <description>Each nearby supporting companion grants 3% sharp/blunt armor, up to 30%.</description>
+    <hediffClass>RimCalamity.Hediff_CompanionWard</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li />
+    </stages>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionWardSettings">
+        <kind>Star</kind>
+        <armorPerUnit>0.03</armorPerUnit>
+        <armorLimit>0.3</armorLimit>
+        <healPerSecond>0</healPerSecond>
+        <healingLimit>0</healingLimit>
+      </li>
+    </modExtensions>
+  </HediffDef>
+</Defs>

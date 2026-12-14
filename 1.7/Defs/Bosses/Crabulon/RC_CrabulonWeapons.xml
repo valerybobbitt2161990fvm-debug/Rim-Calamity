@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef ParentName="CutBase">
+    <defName>RC_ClawmerangCut</defName>
+    <label>clawmerang cut</label>
+    <isRanged>true</isRanged>
+  </DamageDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>RC_Fungicide</defName>
+    <label>Fungicide</label>
+    <description>A single-shot fungus gun. When its shot hits a creature or surface, the ruptured cap scatters three cyan spores. Each spore that finds a nearby enemy pursues a different target.</description>
+    <techLevel>Medieval</techLevel>
+    <smeltable>false</smeltable>
+    <generateCommonality>0</generateCommonality>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Fungicide</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.23</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>125</MaxHitPoints>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>2.4</Mass>
+      <AccuracyTouch>0.86</AccuracyTouch>
+      <AccuracyShort>0.81</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.46</AccuracyLong>
+      <RangedWeapon_Cooldown>1.75</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_GlowingMushroom>22</RC_GlowingMushroom>
+      <Steel>30</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_Crabulon</researchPrerequisite>
+      <skillRequirements><Crafting>4</Crafting></skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <displayPriority>445</displayPriority>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_FungicideShot</defaultProjectile>
+        <warmupTime>1.25</warmupTime>
+        <range>24</range>
+        <soundCast>Shot_Autopistol</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>3</muzzleFlashScale>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>5</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_InfestedClawmerang</defName>
+    <label>Infested Clawmerang</label>
+    <description>A throwable fungal claw that arcs outward and curves back toward its wielder. The blade cuts enemies on both passes and sheds a few small homing spores in flight.</description>
+    <techLevel>Neolithic</techLevel>
+    <smeltable>false</smeltable>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Clawmerang</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.13</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <WorkToMake>3600</WorkToMake>
+      <Mass>1.55</Mass>
+      <AccuracyTouch>0.93</AccuracyTouch>
+      <AccuracyShort>0.89</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_GlowingMushroom>15</RC_GlowingMushroom>
+      <Steel>15</Steel>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements><Crafting>3</Crafting></skillRequirements>
+      <researchPrerequisite>HORG_Research_Crabulon</researchPrerequisite>
+      <displayPriority>446</displayPriority>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_InfestedClawFlight</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>20</range>
+        <soundCast>Bow_Small</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>claw</label>
+        <capacities><li>Cut</li></capacities>
+        <power>6</power>
+        <cooldownTime>2.1</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Rogue</damageClass>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_FungicideShot</defName>
+    <label>Fungicide shot</label>
+    <thingClass>RimCalamity.FungicideShot</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/GlowingMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.48</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.13</armorPenetrationBase>
+      <speed>42</speed>
+      <stoppingPower>0.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_InfestedClawFlight</defName>
+    <label>thrown fungal claw</label>
+    <thingClass>RimCalamity.InfestedClawFlight</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Clawmerang</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.35</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>RC_ClawmerangCut</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.10</armorPenetrationBase>
+      <speed>22</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_CrabulonHomingSpore</defName>
+    <label>seeking spore</label>
+    <thingClass>RimCalamity.CrabulonHomingSpore</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/GlowingMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationBase>0.04</armorPenetrationBase>
+      <speed>18</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

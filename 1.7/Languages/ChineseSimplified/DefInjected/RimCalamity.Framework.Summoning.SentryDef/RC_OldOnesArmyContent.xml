@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_FlameburstSentryDefinition.label>爆炎哨兵</RC_FlameburstSentryDefinition.label>
+  <RC_FlameburstSentryDefinition.description>发射爆炎火球，对落点附近的敌人造成范围灼烧伤害</RC_FlameburstSentryDefinition.description>
+  <RC_BallistaSentryDefinition.label>弩车哨兵</RC_BallistaSentryDefinition.label>
+  <RC_BallistaSentryDefinition.description>发射沿直线穿透至多三个敌人的弩箭</RC_BallistaSentryDefinition.description>
+  <RC_ExplosiveTrapSentryDefinition.label>爆炸机关哨兵</RC_ExplosiveTrapSentryDefinition.label>
+  <RC_ExplosiveTrapSentryDefinition.description>敌人靠近时触发，对周围敌人造成范围伤害</RC_ExplosiveTrapSentryDefinition.description>
+  <RC_LightningAuraSentryDefinition.label>闪电光环哨兵</RC_LightningAuraSentryDefinition.label>
+  <RC_LightningAuraSentryDefinition.description>周期性电击周围范围内的敌人</RC_LightningAuraSentryDefinition.description>
+</LanguageData>

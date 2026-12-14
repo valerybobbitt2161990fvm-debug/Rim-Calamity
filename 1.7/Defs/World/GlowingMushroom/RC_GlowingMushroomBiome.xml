@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef>
+    <defName>RC_GlowingMushroomBiome</defName>
+    <label>glowing mushroom biome</label>
+    <description>Isolated groves of towering mushrooms cast a soft blue light over the fungal grass. The spores thrive on mild, moist soil and support animals adapted to the glow.</description>
+    <workerClass>BiomeWorker_TemperateForest</workerClass>
+    <implemented>true</implemented>
+    <generatesNaturally>false</generatesNaturally>
+    <canBuildBase>true</canBuildBase>
+    <canAutoChoose>false</canAutoChoose>
+    <impassable>false</impassable>
+    <allowRoads>true</allowRoads>
+    <allowRivers>true</allowRivers>
+    <settlementSelectionWeight>0</settlementSelectionWeight>
+    <campSelectionWeight>1</campSelectionWeight>
+    <movementDifficulty>1</movementDifficulty>
+    <animalDensity>2.2</animalDensity>
+    <plantDensity>0.44</plantDensity>
+    <wildPlantRegrowDays>20</wildPlantRegrowDays>
+    <lakeBeachTerrain>Sand</lakeBeachTerrain>
+    <riverbankTerrain>Riverbank</riverbankTerrain>
+    <riverbankSizeRange>6~8</riverbankSizeRange>
+    <noGravel>true</noGravel>
+    <texture>World/Biomes/RC_GlowingMushroom</texture>
+    <forageability>0.7</forageability>
+    <foragedFood>RawFungus</foragedFood>
+    <diseaseMtbDays>50</diseaseMtbDays>
+    <diseases>
+      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
+      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>50</commonality></li>
+    </diseases>
+    <soundsAmbient><li>Ambient_NightInsects_Standard</li></soundsAmbient>
+    <terrainsByFertility>
+      <li><terrain>RC_MushroomSoil</terrain><min>-999</min><max>0.35</max></li>
+      <li><terrain>RC_MushroomGrass</terrain><min>0.35</min><max>999</max></li>
+    </terrainsByFertility>
+    <baseWeatherCommonalities>
+      <Clear>18</Clear>
+      <Fog>3</Fog>
+      <Rain>4</Rain>
+      <RainyThunderstorm>1</RainyThunderstorm>
+      <SnowGentle>3</SnowGentle>
+      <SnowHard>2</SnowHard>
+    </baseWeatherCommonalities>
+    <wildPlants>
+      <RC_MushroomUnderstory>1.2</RC_MushroomUnderstory>
+      <RC_MushroomGrassPlant>3</RC_MushroomGrassPlant>
+      <RC_GlowingMushroomTree>1.3</RC_GlowingMushroomTree>
+    </wildPlants>
+    <wildAnimals>
+      <RC_MushroomHareKind>1</RC_MushroomHareKind>
+      <RC_MushroomGrazerKind>0.65</RC_MushroomGrazerKind>
+    </wildAnimals>
+    <extraGenSteps><li>RC_GlowingMushroomDetails</li></extraGenSteps>
+  </BiomeDef>
+
+  <WorldGenStepDef>
+    <defName>RC_GlowingMushroomWorld</defName>
+    <order>250</order>
+    <worldGenStep Class="RimCalamity.WorldGenStep_GlowingMushroom" />
+  </WorldGenStepDef>
+</Defs>

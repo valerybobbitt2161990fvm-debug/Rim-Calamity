@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RogueStealthStatus.label>盗贼潜伏</RC_RogueStealthStatus.label>
+  <RC_RogueStealthStatus.description>整套盗贼套装激活的潜伏状态，脚下显示潜伏条，潜伏越高仇恨越低，满潜伏攻击额外增加25%命中率并触发潜伏打击</RC_RogueStealthStatus.description>
+  <RC_GelStealthSlow.label>凝胶粘滞</RC_GelStealthSlow.label>
+  <RC_GelStealthSlow.description>被凝胶飞镖裹住，移动速度降低20%，持续3秒</RC_GelStealthSlow.description>
+</LanguageData>

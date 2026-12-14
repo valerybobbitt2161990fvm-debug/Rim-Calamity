@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_NuclearToadSentry.label>核蟾哨兵</RC_NuclearToadSentry.label>
+  <RC_NuclearToadSentry.description>由召唤者维系的固定哨兵，每两秒就绪，可向附近敌人喷出九块具有辐射作用的碎块</RC_NuclearToadSentry.description>
+  <RC_CausticCroakerStaff.label>核蟾召唤杖</RC_CausticCroakerStaff.label>
+  <RC_CausticCroakerStaff.description>部署一只存在十分钟的白色核蟾，每两秒就绪，向附近敌人喷出九块短程碎块，施加十二秒辐射</RC_CausticCroakerStaff.description>
+  <RC_CausticCroakerStaff.tools.0.label>杖身</RC_CausticCroakerStaff.tools.0.label>
+  <RC_NuclearToadSentryGlob.label>辐射核蟾碎块</RC_NuclearToadSentryGlob.label>
+  <RC_NuclearToadWildGlob.label>辐射核蟾泡沫</RC_NuclearToadWildGlob.label>
+  <RC_NuclearToad.label>核蟾</RC_NuclearToad.label>
+  <RC_NuclearToad.description>硫磺海雨天岸边出现的膨胀蟾蜍，平时静止且保持中立，遭到攻击后会警告两秒，随后自爆为七枚辐射泡沫</RC_NuclearToad.description>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RocketBootsFlight>火箭喷进</RC_RocketBootsFlight>
+  <RC_RocketBootsFlightDesc>向6格内的安全位置低空喷进，冷却10秒，不能穿过墙、封闭门或屋顶</RC_RocketBootsFlightDesc>
+</LanguageData>

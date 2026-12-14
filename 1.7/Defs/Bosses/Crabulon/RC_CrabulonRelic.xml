@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_CrabulonRelic</defName>
+    <label>Crabulon relic</label>
+    <description>A golden trophy commemorating the defeat of Crabulon. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/GlowingMushroom/CrabulonRelic</texPath></graphicData>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DivingApparatus.label>潜水装置</RC_DivingApparatus.label>
+  <RC_DivingApparatus.description>通往沉沦之海的潜水入口，殖民者可进入探索，主动关闭装置后才会删除该区域，关闭后需要24 小时校准</RC_DivingApparatus.description>
+  <RC_DivingApparatus.portal.enteredLetterLabel>沉沦之海</RC_DivingApparatus.portal.enteredLetterLabel>
+  <RC_DivingApparatus.portal.enteredLetterText>潜水装置抵达了一片寂静的海底洞窟，青蓝水晶与紫色珊瑚照亮了海床\n\n通过潜水入口可以带着人员返回殖民地，只要不主动关闭殖民地的装置，这片区域就会一直保留</RC_DivingApparatus.portal.enteredLetterText>
+  <RC_SunkenSeaExit.label>返航潜水入口</RC_SunkenSeaExit.label>
+  <RC_SunkenSeaExit.description>返航潜水入口</RC_SunkenSeaExit.description>
+  <RC_SeaCrystalCluster.label>海棱晶簇</RC_SeaCrystalCluster.label>
+  <RC_SeaCrystalCluster.description>发出青蓝色微光的水晶簇，开采后可获得海棱晶</RC_SeaCrystalCluster.description>
+  <RC_SeaCoral.label>荧光珊瑚</RC_SeaCoral.label>
+  <RC_SeaCoral.description>紫色杯状珊瑚与青绿枝条交错生长，微光勾勒出海底洞穴的轮廓</RC_SeaCoral.description>
+  <RC_SeaPrism.label>海棱晶</RC_SeaPrism.label>
+  <RC_SeaPrism.description>从沉沦之海采集的蓝色发光晶体</RC_SeaPrism.description>
+  <RC_SeaPrismLamp.label>海棱晶灯</RC_SeaPrismLamp.label>
+  <RC_SeaPrismLamp.description>支架上固定的一簇海棱晶，无需电力即可照亮周围空间</RC_SeaPrismLamp.description>
+  <RC_SeaCoralBranch.label>枝状荧光珊瑚</RC_SeaCoralBranch.label>
+  <RC_SeaCoralBranch.description>枝杈向上伸展的青蓝珊瑚，散发柔和的光芒</RC_SeaCoralBranch.description>
+  <RC_SeaCoralFan.label>扇状荧光珊瑚</RC_SeaCoralFan.label>
+  <RC_SeaCoralFan.description>层叠的紫青色扇状珊瑚</RC_SeaCoralFan.description>
+  <RC_CoralLampCup.label>杯状珊瑚灯</RC_CoralLampCup.label>
+  <RC_CoralLampCup.description>利用海棱晶照明的杯状珊瑚灯</RC_CoralLampCup.description>
+  <RC_CoralLampBranch.label>枝状珊瑚灯</RC_CoralLampBranch.label>
+  <RC_CoralLampBranch.description>利用海棱晶照明的枝状珊瑚灯</RC_CoralLampBranch.description>
+  <RC_CoralLampFan.label>扇状珊瑚灯</RC_CoralLampFan.label>
+  <RC_CoralLampFan.description>利用海棱晶照明的扇状珊瑚灯</RC_CoralLampFan.description>
+</LanguageData>

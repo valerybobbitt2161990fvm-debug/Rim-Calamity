@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RogueSet_DesertProwler.label>沙漠巡游者盗贼套装</RC_RogueSet_DesertProwler.label>
+  <RC_RogueSet_DesertProwler.description>完整沙漠巡游者套装：基础最大潜伏值50，盗贼伤害+5%</RC_RogueSet_DesertProwler.description>
+  <RC_RogueSet_Sulphurous.label>硫磺盗贼套装</RC_RogueSet_Sulphurous.label>
+  <RC_RogueSet_Sulphurous.description>完整硫磺套装：基础最大潜伏值70</RC_RogueSet_Sulphurous.description>
+  <RC_RogueSet_Aerospec.label>天蓝盗贼套装</RC_RogueSet_Aerospec.label>
+  <RC_RogueSet_Aerospec.description>完整天蓝盗贼套装：基础最大潜伏值85，盗贼伤害+12%</RC_RogueSet_Aerospec.description>
+  <RC_RogueSet_Statigel.label>斯塔提斯盗贼套装</RC_RogueSet_Statigel.label>
+  <RC_RogueSet_Statigel.description>斯塔提斯盗贼套装：基础最大潜伏值100，盗贼伤害+12%</RC_RogueSet_Statigel.description>
+</LanguageData>

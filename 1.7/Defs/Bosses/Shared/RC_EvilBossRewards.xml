@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_EvilTaleBase" ParentName="OldGod_TaleBase" Abstract="True">
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases><MarketValue>0</MarketValue></statBases>
+    <tradeability>None</tradeability>
+    <rotatable>false</rotatable>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilTaleBase">
+    <defName>HORG_Tale_Crimson</defName>
+    <label>the Crimson</label>
+    <description>A memory of the Crimson left behind by the Brain of Cthulhu. Select this item and click Read to open the tale.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/CrimsonTale</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilTaleBase">
+    <defName>HORG_Tale_BrainOfCthulhu</defName>
+    <label>brain of Cthulhu</label>
+    <description>A keepsake of the Brain of Cthulhu's defeat. Select this item and click Read to open the tale.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/BrainTale</texPath></graphicData>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale"><research>HORG_Research_BrainOfCthulhu</research></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilTaleBase">
+    <defName>HORG_Tale_Corruption</defName>
+    <label>the Corruption</label>
+    <description>A memory of the Corruption left behind by the Eater of Worlds. Select this item and click Read to open the tale.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/CorruptionTale</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilTaleBase">
+    <defName>HORG_Tale_EaterOfWorlds</defName>
+    <label>eater of worlds</label>
+    <description>A keepsake of the Eater of Worlds' defeat. Select this item and click Read to open the tale.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/EaterTale</texPath></graphicData>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale"><research>HORG_Research_EaterOfWorlds</research></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_BrainRelic</defName>
+    <label>brain of Cthulhu relic</label>
+    <description>A trophy commemorating the defeat of the Brain of Cthulhu. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/BrainRelic</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_EaterRelic</defName>
+    <label>eater of worlds relic</label>
+    <description>A trophy commemorating the defeat of the Eater of Worlds. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/EaterRelic</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilArmorMaterialBase" ParentName="ResourceBase" Abstract="True">
+    <stackLimit>75</stackLimit>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>5</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilArmorMaterialBase">
+    <defName>RC_TissueSample</defName>
+    <label>tissue sample</label>
+    <description>A fibrous sample recovered from the Brain of Cthulhu. The tough tissue serves as a material for Crimson armor.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/TissueSample</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilArmorMaterialBase">
+    <defName>RC_ShadowScale</defName>
+    <label>shadow scale</label>
+    <description>A dark scale recovered from the Eater of Worlds. The hard scale serves as a material for Shadow armor.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/ShadowScale</texPath></graphicData>
+  </ThingDef>
+</Defs>

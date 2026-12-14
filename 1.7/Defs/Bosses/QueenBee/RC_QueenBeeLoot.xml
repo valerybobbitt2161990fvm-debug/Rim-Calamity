@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_HiveWeaponBase" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>1.25</drawSize></graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints><Mass>1.6</Mass><MarketValue>280</MarketValue>
+      <AccuracyTouch>0.89</AccuracyTouch><AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.74</AccuracyMedium><AccuracyLong>0.61</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+    <tools><li><label>stock</label><capacities><li>Blunt</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_HiveWeaponBase">
+    <defName>RC_BeeGun</defName><label>bee gun</label>
+    <description>Fires three bees in quick succession. Each bee seeks a nearby visible enemy in flight and deals 5 base damage. No separate ammunition is required.</description>
+    <graphicData><texPath>RimCalamity/QueenBee/BeeGun</texPath></graphicData>
+    <statBases><RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_WeaponBee</defaultProjectile>
+      <warmupTime>0.65</warmupTime><range>21</range><burstShotCount>3</burstShotCount>
+      <ticksBetweenBurstShots>5</ticksBetweenBurstShots><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_HiveWeaponBase">
+    <defName>RC_BeesKnees</defName><label>the bee's knees</label>
+    <description>Releases three seeking bees at once in a narrow fan. Each bee deals 7 base damage. No separate ammunition is required.</description>
+    <graphicData><texPath>RimCalamity/QueenBee/BeesKnees</texPath><drawSize>1.35</drawSize></graphicData>
+    <statBases><RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown><AccuracyLong>0.68</AccuracyLong></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_BowBee</defaultProjectile>
+      <warmupTime>1.05</warmupTime><range>28</range><soundCast>Bow_Large</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BowBee</defName><label>seeking bee</label>
+    <thingClass>RimCalamity.BowBeeProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/QueenBee/Worker</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.64</drawSize></graphicData>
+    <projectile><damageDef>Stab</damageDef><damageAmountBase>7</damageAmountBase><armorPenetrationBase>0.08</armorPenetrationBase><speed>27</speed><stoppingPower>0.1</stoppingPower></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WeaponBee</defName><label>seeking bee</label>
+    <thingClass>RimCalamity.WeaponBeeProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/QueenBee/Worker</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.64</drawSize></graphicData>
+    <projectile><damageDef>Stab</damageDef><damageAmountBase>5</damageAmountBase><armorPenetrationBase>0.06</armorPenetrationBase><speed>27</speed><stoppingPower>0.1</stoppingPower></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HiveBeeArrow</defName><label>bee arrow</label>
+    <thingClass>RimCalamity.HiveBeeArrow</thingClass>
+    <graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>12</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><speed>43</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_BottledHoney</defName><label>bottled honey</label>
+    <description>Sweet honey from a giant bee hive. Drinking it improves natural injury recovery by 35% for six in-game hours.</description>
+    <graphicData><texPath>RimCalamity/QueenBee/BottledHoney</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.82</drawSize></graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases><MaxHitPoints>60</MaxHitPoints><MarketValue>9</MarketValue><Mass>0.10</Mass><Nutrition>0.10</Nutrition></statBases>
+    <thingCategories><li>Foods</li></thingCategories>
+    <ingestible>
+      <preferability>DesperateOnly</preferability><foodType>Fluid, Processed</foodType>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce><defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
+      <ingestSound>Ingest_Beer</ingestSound><tableDesired>false</tableDesired>
+      <ingestCommandString>Drink {0}</ingestCommandString><ingestReportString>Drinking {0}.</ingestReportString>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>RC_HoneyRecovery</hediffDef><severity>1</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_HoneyRecovery</defName><label>honey recovery</label>
+    <description>Bottled honey temporarily improves natural injury recovery.</description>
+    <hediffClass>HediffWithComps</hediffClass><isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><InjuryHealingFactor>1.35</InjuryHealingFactor></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>15000</disappearsAfterTicks></li></comps>
+  </HediffDef>
+</Defs>

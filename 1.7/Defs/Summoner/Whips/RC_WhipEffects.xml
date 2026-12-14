@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <StatDef>
+    <defName>RC_WhipRangeFactor</defName>
+    <label>鞭长系数</label>
+    <description>影响鞭子的可选目标范围与实际扫击长度</description>
+    <category>PawnCombat</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>.25</minValue>
+    <maxValue>3</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <parts>
+      <li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets"/>
+    </parts>
+  </StatDef>
+  <StatDef>
+    <defName>RC_WhipSpeedFactor</defName>
+    <label>挥鞭速度系数</label>
+    <description>同时缩短鞭子的预热、动作和冷却</description>
+    <category>PawnCombat</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>.25</minValue>
+    <maxValue>3</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <parts>
+      <li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets"/>
+    </parts>
+  </StatDef>
+  <HediffDef>
+    <defName>RC_SnapthornPoison</defName>
+    <label>snapthorn poison</label>
+    <description>A short-lived jungle toxin inflicted by Snapthorn. Reapplication refreshes the duration.</description>
+    <hediffClass>RimCalamity.Hediff_SnapthornPoison</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <ThingDef>
+    <defName>RC_StarcrashMeteor</defName>
+    <label>starcrash meteor</label>
+    <thingClass>RimCalamity.SummonerMeteor</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+</Defs>

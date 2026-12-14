@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>HORG_Tales</defName>
+    <label>lore items</label>
+    <parent>Items</parent>
+  </ThingCategoryDef>
+</Defs>

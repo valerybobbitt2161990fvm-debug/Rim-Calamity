@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AerospecMeleeSet.label>天蓝套装：战士</RC_AerospecMeleeSet.label>
+  <RC_AerospecMeleeSet.description>天蓝战士套装：近战伤害提高12%，受到敌人单次至少12点实际伤害后，向24格内可见的攻击者释放3枚追踪落羽，每枚造成8点伤害，冷却8秒</RC_AerospecMeleeSet.description>
+  <RC_AerospecRangedSet.label>天蓝套装：射手</RC_AerospecRangedSet.label>
+  <RC_AerospecRangedSet.description>天蓝射手套装：远程武器伤害提高12%，受到敌人单次至少12点实际伤害后，向24格内可见的攻击者释放3枚追踪落羽，每枚造成8点伤害，冷却8秒</RC_AerospecRangedSet.description>
+  <RC_AerospecRogueSet.label>天蓝套装：盗贼</RC_AerospecRogueSet.label>
+  <RC_AerospecRogueSet.description>天蓝盗贼套装：基础最大潜伏值85，盗贼伤害+12%</RC_AerospecRogueSet.description>
+</LanguageData>

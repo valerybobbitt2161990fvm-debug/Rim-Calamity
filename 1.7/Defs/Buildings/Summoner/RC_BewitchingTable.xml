@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_BewitchingTable</defName>
+    <label>bewitching table</label>
+    <description>Claim this dungeon ritual table, then select a colonist and right-click to gain or remove Bewitched. The health status grants one minion slot and persists until removed. Repeated uses do not stack. A claimed table can be uninstalled and used before defeating Skeletron; reading his lore unlocks construction of new tables.</description>
+    <thingClass>RimCalamity.Building_BewitchingTable</thingClass>
+    <size>(2,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <designationCategory>RC_Architect</designationCategory>
+    <researchPrerequisites>
+      <li>RC_SkeletronTaleResearch</li>
+    </researchPrerequisites>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Steel>40</Steel>
+    </costList>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/BewitchingTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2,1.5)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>2200</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Mass>20</Mass>
+      <MarketValue>350</MarketValue>
+      <Beauty>5</Beauty>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+    </building>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_Bewitched</defName>
+    <label>bewitched</label>
+    <description>One extra minion slot, granted by a claimed Bewitching Table. Right-click any claimed table to remove it.</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <statOffsets>
+          <RC_SummonCapacity>1</RC_SummonCapacity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <JobDef>
+    <defName>RC_UseBewitchingTable</defName>
+    <driverClass>RimCalamity.JobDriver_UseBewitchingTable</driverClass>
+    <reportString>正在使用施法桌</reportString>
+  </JobDef>
+</Defs>

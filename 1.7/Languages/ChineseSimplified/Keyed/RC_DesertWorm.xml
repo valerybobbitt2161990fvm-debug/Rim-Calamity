@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DesertWorm_NoTile>附近找不到合适的灾虫沙丘地点</RC_DesertWorm_NoTile>
+  <RC_DesertWorm_SiteFound>发现灾虫沙丘</RC_DesertWorm_SiteFound>
+  <RC_DesertWorm_SiteFoundText>诱饵的气味散开后，远处传来低沉而神秘的声响，你们似乎捕获到了某种巨型生物的踪迹，\n\n它的活动区域已标记在大地图上，带上诱饵，前往灾虫沙丘，将诱饵放在地上使用，便能将它引出</RC_DesertWorm_SiteFoundText>
+  <RC_DesertWorm_MysteriousSound>神秘声响</RC_DesertWorm_MysteriousSound>
+  <RC_DesertWorm_BaitNeedsArena>请先将诱饵放在地上</RC_DesertWorm_BaitNeedsArena>
+  <RC_DesertWorm_BaitUsed>沙下传来动静</RC_DesertWorm_BaitUsed>
+  <RC_DesertWorm_BaitUsedText>诱饵的气味引起了沙下某个东西的注意</RC_DesertWorm_BaitUsedText>
+  <RC_DesertWorm_SummonPending>沙下的东西已经在接近了</RC_DesertWorm_SummonPending>
+  <RC_DesertWorm_AlreadyPresent>荒漠灾虫已经在这里了</RC_DesertWorm_AlreadyPresent>
+</LanguageData>

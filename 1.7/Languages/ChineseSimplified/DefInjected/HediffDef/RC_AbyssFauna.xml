@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssInk.label>深渊墨汁</RC_AbyssInk.label>
+  <RC_AbyssInk.description>视力在5秒内降低25%，重复沾染会刷新持续时间</RC_AbyssInk.description>
+  <RC_AbyssVenom.label>深渊毒素</RC_AbyssVenom.label>
+  <RC_AbyssVenom.description>短暂毒素持续5秒，发作后每秒造成1点伤害</RC_AbyssVenom.description>
+  <RC_AbyssVenomInjury.label>毒素损伤</RC_AbyssVenomInjury.label>
+  <RC_AbyssVenomInjury.labelNoun>毒素损伤</RC_AbyssVenomInjury.labelNoun>
+  <RC_AbyssVenomInjury.labelNounPretty>{1}的{0}</RC_AbyssVenomInjury.labelNounPretty>
+  <RC_AbyssVenomInjury.description>深渊毒素造成的组织损伤，可以自然愈合</RC_AbyssVenomInjury.description>
+  <RC_AbyssVenomInjury.injuryProps.destroyedLabel>被毒素摧毁</RC_AbyssVenomInjury.injuryProps.destroyedLabel>
+</LanguageData>

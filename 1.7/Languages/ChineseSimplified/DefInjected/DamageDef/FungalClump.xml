@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_FungalClumpDrain.label>真菌汲取</RC_FungalClumpDrain.label>
+  <RC_FungalClumpDrain.deathMessage>{0}死于真菌寄生</RC_FungalClumpDrain.deathMessage>
+</LanguageData>

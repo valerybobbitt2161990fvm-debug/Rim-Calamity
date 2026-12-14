@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_PiranhaGun.label>食人鱼枪</RC_PiranhaGun.label>
+  <RC_PiranhaGun.description>扣下扳机，机械食人鱼便会咬住敌人，初次命中后两秒内再撕咬四次</RC_PiranhaGun.description>
+  <RC_ScourgeOfTheCorruptor.label>腐化者之戟</RC_ScourgeOfTheCorruptor.label>
+  <RC_ScourgeOfTheCorruptor.description>投出的长戟在撞击时碎裂，放出三只小吞噬怪，追逐落点附近的敌人</RC_ScourgeOfTheCorruptor.description>
+  <RC_VampireKnives.label>吸血鬼刀</RC_VampireKnives.label>
+  <RC_VampireKnives.description>一次扇形投出三把飞刀，每把刀刺伤敌人后，最多为持有者恢复一点五点血量</RC_VampireKnives.description>
+  <RC_RainbowGun.label>彩虹枪</RC_RainbowGun.label>
+  <RC_RainbowGun.description>向最远二十六格外的目标射出一道弧形彩虹，持续四秒，灼伤触及弧线的敌人，每名持有者同时只能维持一道彩虹</RC_RainbowGun.description>
+  <RC_HeavenfallenStardisk.label>堕天星盘</RC_HeavenfallenStardisk.label>
+  <RC_HeavenfallenStardisk.description>星盘旋转着升起，再向瞄准的位置坠落，撞击处会向四周射出五道星芒</RC_HeavenfallenStardisk.description>
+  <RC_AquaScepter.label>海蓝权杖</RC_AquaScepter.label>
+  <RC_AquaScepter.description>朝前喷出一股高压水流，可接连冲击沿途的敌人</RC_AquaScepter.description>
+  <RC_Muramasa.label>村正</RC_Muramasa.label>
+  <RC_Muramasa.description>幽蓝刀刃轻而锋利</RC_Muramasa.description>
+  <RC_CobaltShield.label>钴护盾</RC_CobaltShield.label>
+  <RC_CobaltShield.description>抵御受击僵直，增加8%的锐器与钝器护甲</RC_CobaltShield.description>
+  <RC_Muramasa.tools.0.label>刀刃</RC_Muramasa.tools.0.label>
+  <RC_PiranhaGunShot.label>机械食人鱼</RC_PiranhaGunShot.label>
+  <RC_ScourgeOfTheCorruptorShot.label>腐化投戟</RC_ScourgeOfTheCorruptorShot.label>
+  <RC_ScourgeEaterShot.label>小吞噬怪</RC_ScourgeEaterShot.label>
+  <RC_VampireKnivesShot.label>吸血飞刀</RC_VampireKnivesShot.label>
+  <RC_VampireSideKnifeShot.label>吸血飞刀</RC_VampireSideKnifeShot.label>
+  <RC_RainbowGunShot.label>七色光</RC_RainbowGunShot.label>
+  <RC_HeavenfallenStardiskShot.label>飞旋星盘</RC_HeavenfallenStardiskShot.label>
+  <RC_AstralSplinterShot.label>星能碎片</RC_AstralSplinterShot.label>
+  <RC_AquaScepterShot.label>湍急水流</RC_AquaScepterShot.label>
+  <RC_PiranhaLatch.label>附着的机械食人鱼</RC_PiranhaLatch.label>
+  <RC_PrismaticRibbon.label>驻留的彩虹</RC_PrismaticRibbon.label>
+  <RC_AquaJet.label>权杖水流</RC_AquaJet.label>
+</LanguageData>

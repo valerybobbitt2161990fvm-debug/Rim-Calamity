@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_BrainOfCthulhu</defName>
+    <drops>
+      <li><item>RC_CrimtaneOre</item><count>20</count></li>
+      <li><item>RC_TissueSample</item><count>45</count></li>
+      <li><item>HORG_Tale_BrainOfCthulhu</item></li>
+      <li><item>HORG_Tale_Crimson</item></li>
+      <li><item>RC_BrainRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_BrainOfConfusion</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

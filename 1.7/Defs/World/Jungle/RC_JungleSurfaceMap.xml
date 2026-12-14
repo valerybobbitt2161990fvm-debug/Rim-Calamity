@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>RC_JunglePylonSite</defName>
+    <label>Jungle pylon site</label>
+    <description>A tract of tropical rainforest linked to a pylon.</description>
+    <worldObjectClass>RimCalamity.MushroomPylonSite</worldObjectClass>
+    <mapGenerator>RC_JungleSurfaceMap</mapGenerator>
+    <texture>RimCalamity/Jungle/Pylon</texture>
+    <expandingIconTexture>RimCalamity/Jungle/Pylon</expandingIconTexture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconPriority>70</expandingIconPriority>
+    <canHaveFaction>false</canHaveFaction>
+    <validLaunchTarget>true</validLaunchTarget>
+    <comps><li Class="WorldObjectCompProperties_FormCaravan" /></comps>
+  </WorldObjectDef>
+
+  <MapGeneratorDef>
+    <defName>RC_JungleSurfaceMap</defName>
+    <label>jungle surface</label>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>ElevationFertility</li>
+      <li>RocksFromGrid</li>
+      <li>Terrain</li>
+      <li>FindPlayerStartSpot</li>
+      <li>Plants</li>
+      <li>Animals</li>
+      <li>RC_JungleSurfaceLandmark</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>RC_JungleSurfaceLandmark</defName>
+    <order>1210</order>
+    <genStep Class="RimCalamity.GenStep_JungleSurfaceLandmark" />
+  </GenStepDef>
+</Defs>

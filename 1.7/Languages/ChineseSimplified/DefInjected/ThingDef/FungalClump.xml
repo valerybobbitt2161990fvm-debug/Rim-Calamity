@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_FungalClump.label>真菌块</RC_FungalClump.label>
+  <RC_FungalClump.description>一团活着的真菌，会附着到 12 格内一个视线可及的敌人身上，每 2 秒造成 4 点锐器伤害，并以实际造成伤害的 30% 治疗佩戴者的一处可愈合伤口</RC_FungalClump.description>
+</LanguageData>

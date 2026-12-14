@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef ParentName="Biome_Underground">
+    <defName>RC_GiantBeeHive</defName>
+    <label>giant bee hive</label>
+    <description>Beyond the roots of the living mahogany, a wax-lined chamber branches into smaller honeycomb cells.</description>
+    <generatesNaturally>false</generatesNaturally>
+    <plantDensity>0</plantDensity>
+    <animalDensity>0</animalDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <diseases Inherit="False" />
+  </BiomeDef>
+
+  <MapGeneratorDef>
+    <defName>RC_LivingBeeHiveMap</defName>
+    <label>giant bee hive</label>
+    <isUnderground>true</isUnderground>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid>
+    <disableShadows>true</disableShadows>
+    <pocketMapProperties>
+      <biome>RC_GiantBeeHive</biome>
+      <temperature>25</temperature>
+      <destroyOnParentMapAbandoned>true</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape>
+      <canLaunchGravship>false</canLaunchGravship>
+      <canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <customMapComponents><li>RimCalamity.GiantBeeHiveTreasure</li></customMapComponents>
+    <genSteps><li>RC_GiantBeeHiveLayout</li></genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>RC_GiantBeeHiveLayout</defName>
+    <order>100</order>
+    <genStep Class="RimCalamity.GenStep_GiantBeeHive" />
+  </GenStepDef>
+
+  <TerrainDef ParentName="NaturalTerrainBase" Name="RC_HiveTerrainBase" Abstract="True">
+    <edgeType>FadeRough</edgeType>
+    <fertility>0</fertility>
+    <pathCost>2</pathCost>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li></affordances>
+  </TerrainDef>
+
+  <TerrainDef ParentName="RC_HiveTerrainBase">
+    <defName>RC_HiveRootFloor</defName>
+    <label>root tunnel floor</label>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <color>(113,85,69)</color>
+    <renderPrecedence>357</renderPrecedence>
+  </TerrainDef>
+
+  <TerrainDef ParentName="RC_HiveTerrainBase">
+    <defName>RC_HiveWaxFloor</defName>
+    <label>compacted beeswax</label>
+    <texturePath>RimCalamity/Jungle/Hive/WaxFloor</texturePath>
+    <renderPrecedence>358</renderPrecedence>
+  </TerrainDef>
+
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_HiveHoney</defName>
+    <label>shallow honey</label>
+    <texturePath>RimCalamity/Jungle/Hive/Honey</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>359</renderPrecedence>
+    <pathCost>22</pathCost>
+    <fertility>0</fertility>
+  </TerrainDef>
+
+  <ThingDef ParentName="RockBase">
+    <defName>RC_HiveWaxWall</defName>
+    <label>honeycomb wall</label>
+    <description>Layers of wax honeycomb lining the stone walls of the ancient hive.</description>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Hive/WaxWall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>None</linkType>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>220</MaxHitPoints></statBases>
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <claimable>false</claimable>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+      <mineableScatterCommonality>0</mineableScatterCommonality>
+    </building>
+  </ThingDef>
+</Defs>

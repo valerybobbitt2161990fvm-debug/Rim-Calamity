@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_HornetMinion.label>黄蜂</RC_HornetMinion.label>
+  <RC_HornetMinion.description>由主人维系的随从</RC_HornetMinion.description>
+  <RC_ImpMinion.label>小鬼</RC_ImpMinion.label>
+  <RC_ImpMinion.description>由主人维系的随从</RC_ImpMinion.description>
+  <RC_WulfrumDroidMinion.label>钨钢机器人</RC_WulfrumDroidMinion.label>
+  <RC_WulfrumDroidMinion.description>由主人维系的随从</RC_WulfrumDroidMinion.description>
+  <RC_BrittleStarMinion.label>脆海星</RC_BrittleStarMinion.label>
+  <RC_BrittleStarMinion.description>由主人维系的随从</RC_BrittleStarMinion.description>
+  <RC_SquirrelSentry.label>松鼠侍从</RC_SquirrelSentry.label>
+  <RC_SquirrelSentry.description>固定驻守、无法被攻击的松鼠侍从，会向敌人投掷橡果</RC_SquirrelSentry.description>
+  <RC_UnfinishedFixedCraft.label>未完成的制品</RC_UnfinishedFixedCraft.label>
+  <RC_UnfinishedFixedCraft.description>用固定材料拼到一半的制品</RC_UnfinishedFixedCraft.description>
+  <RC_HornetStaff.label>黄蜂法杖</RC_HornetStaff.label>
+  <RC_HornetStaff.description>召唤飞行黄蜂，发射蜂刺并施加持续4秒的中毒</RC_HornetStaff.description>
+  <RC_ImpStaff.label>小鬼法杖</RC_ImpStaff.label>
+  <RC_ImpStaff.description>召唤小鬼，火球最多穿透命中3个敌人，并施加持续4秒的灼烧</RC_ImpStaff.description>
+  <RC_WulfrumController.label>钨钢控制器</RC_WulfrumController.label>
+  <RC_WulfrumController.description>召唤钨钢机器人，发射轻微追踪的能量弹，可切换支援模式，停止射击，近距离为主人治疗并提高护甲</RC_WulfrumController.description>
+  <RC_BrittleStarStaff.label>脆海星法杖</RC_BrittleStarStaff.label>
+  <RC_BrittleStarStaff.description>召唤冲刺攻击的脆海星，成功命中4次后短暂碎裂并重生</RC_BrittleStarStaff.description>
+  <RC_SquirrelSquireStaff.label>松鼠侍从法杖</RC_SquirrelSquireStaff.label>
+  <RC_SquirrelSquireStaff.description>在指定地点部署松鼠侍从，持续10分钟，橡果最多命中2个敌人</RC_SquirrelSquireStaff.description>
+  <RC_HornetStinger.label>蜂刺</RC_HornetStinger.label>
+  <RC_HornetStinger.description>弹射物</RC_HornetStinger.description>
+  <RC_ImpFireball.label>小鬼火球</RC_ImpFireball.label>
+  <RC_ImpFireball.description>弹射物</RC_ImpFireball.description>
+  <RC_WulfrumBolt.label>钨钢能量弹</RC_WulfrumBolt.label>
+  <RC_WulfrumBolt.description>由召唤物发射的弹射物</RC_WulfrumBolt.description>
+  <RC_SquirrelAcorn.label>侍从橡果</RC_SquirrelAcorn.label>
+  <RC_SquirrelAcorn.description>由召唤物发射的弹射物</RC_SquirrelAcorn.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SpiritGlyphMight.label>灵魂祝福：威能</RC_SpiritGlyphMight.label>
+  <RC_SpiritGlyphMight.description>鞭子与召唤物伤害提高10%</RC_SpiritGlyphMight.description>
+  <RC_SpiritGlyphWard.label>灵魂祝福：庇护</RC_SpiritGlyphWard.label>
+  <RC_SpiritGlyphWard.description>利器、钝器和热能护甲各增加4%</RC_SpiritGlyphWard.description>
+  <RC_SpiritGlyphRenewal.label>灵魂祝福：复苏</RC_SpiritGlyphRenewal.label>
+  <RC_SpiritGlyphRenewal.description>每秒治愈0.5点普通伤口</RC_SpiritGlyphRenewal.description>
+</LanguageData>

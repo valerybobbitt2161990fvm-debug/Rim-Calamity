@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_WindChargeReady>Wind charge: ready</RC_WindChargeReady>
+  <RC_WindChargeRemaining>Wind charge: {0}s remaining</RC_WindChargeRemaining>
+</LanguageData>

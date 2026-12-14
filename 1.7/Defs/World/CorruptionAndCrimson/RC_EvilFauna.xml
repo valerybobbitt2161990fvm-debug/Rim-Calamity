@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef><defName>RC_EvilCreatureCore</defName><label>躯体</label><hitPoints>100</hitPoints><bleedRate>0.5</bleedRate><permanentInjuryChanceFactor>0</permanentInjuryChanceFactor><frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags><li>ConsciousnessSource</li><li>MovingLimbCore</li><li>MovingLimbSegment</li><li>MovingLimbDigit</li><li>BloodPumpingSource</li><li>BloodFiltrationSource</li><li>BreathingSource</li><li>MetabolismSource</li><li>SightSource</li><li>HearingSource</li><li>EatingSource</li><li>EatingPathway</li></tags>
+  </BodyPartDef>
+  <BodyDef><defName>RC_EvilCreatureBody</defName><label>洞窟异变生物</label><corePart><def>RC_EvilCreatureCore</def><height>Middle</height><depth>Outside</depth></corePart></BodyDef>
+  <ThinkTreeDef><defName>RC_EvilFaunaAI</defName><thinkRoot Class="RimCalamity.JobGiver_EvilCavernFauna"/></ThinkTreeDef>
+  <ThinkTreeDef><defName>RC_EvilFaunaConstant</defName><thinkRoot Class="ThinkNode_Priority"/></ThinkTreeDef>
+  <ThingDef Name="RC_EvilCreatureBase" ParentName="AnimalThingBase" Abstract="True">
+    <statBases><MoveSpeed>3.5</MoveSpeed><Mass>18</Mass><MarketValue>0</MarketValue><ComfyTemperatureMin>-100</ComfyTemperatureMin><ComfyTemperatureMax>100</ComfyTemperatureMax><LeatherAmount>0</LeatherAmount><MeatAmount>0</MeatAmount><Wildness>1</Wildness></statBases>
+    <race><body>RC_EvilCreatureBody</body><fleshType>Normal</fleshType><thinkTreeMain>RC_EvilFaunaAI</thinkTreeMain><thinkTreeConstant>RC_EvilFaunaConstant</thinkTreeConstant>
+      <hasMeat>false</hasMeat><leatherDef/><foodType>None</foodType><needsRest>false</needsRest><hasGenders>false</hasGenders><gestationPeriodDays>0</gestationPeriodDays><disableMating>true</disableMating><canBecomeShambler>false</canBecomeShambler>
+      <baseBodySize>0.6</baseBodySize><baseHealthScale>0.35</baseHealthScale><lifeExpectancy>100</lifeExpectancy>
+      <ageGenerationCurve><points><li>(1,0)</li><li>(2,1)</li><li>(10,1)</li><li>(11,0)</li></points></ageGenerationCurve>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance><manhunterOnTameFailChance>0</manhunterOnTameFailChance><herdAnimal>false</herdAnimal><herdMigrationAllowed>false</herdMigrationAllowed><trainability>None</trainability>
+      <wildBiomes Inherit="False"/><hediffGiverSets Inherit="False"/><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges>
+    </race>
+    <tools><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li></tools>
+    <recipes Inherit="False"/><comps Inherit="False"><li><compClass>CompAttachBase</compClass></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilCreatureBase"><defName>RC_Crimera</defName><label>猩红喀迈拉</label><description>徘徊于猩红洞窟的异变生物</description><thingClass>RimCalamity.EvilCavernAnimal</thingClass>
+    <race><baseBodySize>0.7</baseBodySize><baseHealthScale>0.35</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_CrimeraKind</defName><label>猩红喀迈拉</label><race>RC_Crimera</race><combatPower>25</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Crimera</texPath><drawSize>1.8</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Crimera</texPath><drawSize>1.8</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilCreatureBase"><defName>RC_BloodCrawler</defName><label>血爬虫</label><description>贴着洞窟地面游荡的猩红生物，接近时会以尖牙攻击</description><thingClass>RimCalamity.EvilCavernAnimal</thingClass>
+    <race><baseBodySize>0.8</baseBodySize><baseHealthScale>0.4</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>8</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_BloodCrawlerKind</defName><label>血爬虫</label><race>RC_BloodCrawler</race><combatPower>25</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/BloodCrawler</texPath><drawSize>1.45</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/BloodCrawler</texPath><drawSize>1.45</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilCreatureBase"><defName>RC_EaterOfSouls</defName><label>噬魂怪</label><description>游荡在腐化洞窟中的噬魂怪</description><thingClass>RimCalamity.EvilCavernAnimal</thingClass>
+    <race><baseBodySize>0.7</baseBodySize><baseHealthScale>0.35</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_EaterOfSoulsKind</defName><label>噬魂怪</label><race>RC_EaterOfSouls</race><combatPower>25</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterOfSouls</texPath><drawSize>1.8</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterOfSouls</texPath><drawSize>1.8</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

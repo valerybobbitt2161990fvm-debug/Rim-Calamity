@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HORG_ScourgeSpear.label>荒漠之灾</HORG_ScourgeSpear.label>
+  <HORG_ScourgeSpear.description>投中目标后会快速折返两次，追加两次攻击后再消散</HORG_ScourgeSpear.description>
+  <HORG_ScourgeSpearProjectile.label>荒漠之灾投枪</HORG_ScourgeSpearProjectile.label>
+  <HORG_ScourgeSpearEcho.label>折返中的荒漠之灾</HORG_ScourgeSpearEcho.label>
+</LanguageData>

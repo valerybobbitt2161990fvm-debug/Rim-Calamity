@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="CrateBase">
+    <defName>RC_SkywareChest</defName>
+    <thingClass>RimCalamity.SkywareChest</thingClass>
+    <label>Skyware Chest</label>
+    <description>A gold-trimmed chest left in a floating house. Order a colonist to open it to retrieve one of three equally likely treasures: Starfury, a Shiny Red Balloon, or Fledgling Wings. Each chest contains only one item; its contents are fixed when the chest appears.</description>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <fillPercent>0.4</fillPercent>
+    <graphicData>
+      <texPath>RimCalamity/SkyLoot/SkywareChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Flammability>0.4</Flammability>
+      <Beauty>3</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <building><claimable>false</claimable></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <comps>
+      <li Class="CompProperties_EmptyStateGraphic">
+        <graphicData>
+          <texPath>RimCalamity/SkyLoot/SkywareChestOpen</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(1.25,1.25)</drawSize>
+          <drawRotated>false</drawRotated>
+        </graphicData>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

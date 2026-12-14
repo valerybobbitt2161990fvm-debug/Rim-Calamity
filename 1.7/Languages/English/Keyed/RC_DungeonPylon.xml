@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DungeonPylon_Connect>Activate dungeon pylon</RC_DungeonPylon_Connect>
+  <RC_DungeonPylon_ConnectDesc>Link this pylon to the dungeon entrance. Once connected, select colonists and right-click the pylon to send them through.</RC_DungeonPylon_ConnectDesc>
+  <RC_DungeonPylon_Open>Linked to the dungeon entrance. Select colonists and right-click the pylon to travel.</RC_DungeonPylon_Open>
+  <RC_DungeonPylon_Enter>Travel to the dungeon</RC_DungeonPylon_Enter>
+  <RC_DungeonPylon_Entering>Traveling to the dungeon</RC_DungeonPylon_Entering>
+  <RC_DungeonPylon_Disconnect>Disconnect from the dungeon</RC_DungeonPylon_Disconnect>
+  <RC_DungeonPylon_DisconnectDesc>Close this route. Reconnecting will lead back to the same dungeon.</RC_DungeonPylon_DisconnectDesc>
+</LanguageData>

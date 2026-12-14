@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_StatigelMeleeSet.label>斯塔提斯战士套装</RC_StatigelMeleeSet.label>
+  <RC_StatigelMeleeSet.description>斯塔提斯战士套装效果：近战伤害提高14%，移动速度提高8%</RC_StatigelMeleeSet.description>
+  <RC_StatigelRangedSet.label>斯塔提斯射手套装</RC_StatigelRangedSet.label>
+  <RC_StatigelRangedSet.description>斯塔提斯射手套装效果，瞄准时间缩短15%，移动速度提高8%</RC_StatigelRangedSet.description>
+  <RC_StatigelRogueSet.label>斯塔提斯盗贼套装</RC_StatigelRogueSet.label>
+  <RC_StatigelRogueSet.description>斯塔提斯盗贼套装：基础最大潜伏值100，盗贼伤害+12%</RC_StatigelRogueSet.description>
+</LanguageData>

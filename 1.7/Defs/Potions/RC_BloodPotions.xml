@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+
+  <!-- Native Medical drug policy integration, deliberately without a chemical,
+       addiction, tolerance, overdose, joy, withdrawal or negative Hediff stage. -->
+  <ThingDef Name="RC_PurePotionBase" ParentName="MakeableDrugBase" Abstract="True">
+    <rotatable>false</rotatable>
+    <stackLimit>75</stackLimit>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.65</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>0.10</Mass>
+      <WorkToMake>450</WorkToMake>
+      <Beauty>0</Beauty>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed</foodType>
+      <baseIngestTicks>100</baseIngestTicks>
+      <chairSearchRadius>0</chairSearchRadius>
+      <ingestSound>Ingest_Drink</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <ingestCommandString>饮用{0}</ingestCommandString>
+      <ingestReportString>正在饮用{0}</ingestReportString>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>0</existingAddictionSeverityOffset>
+        <needLevelOffset>0</needLevelOffset>
+        <overdoseSeverityOffset>0</overdoseSeverityOffset>
+        <largeOverdoseChance>0</largeOverdoseChance>
+        <teetotalerCanConsume>true</teetotalerCanConsume>
+      </li>
+    </comps>
+    <recipeMaker>
+      <!-- Only the bench has a research unlock. Looted dungeon benches work immediately. -->
+      <recipeUsers><li>RC_AlchemyTable</li></recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef Name="RC_PurePotionBuffBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <defaultLabelColor>(0.55,0.85,1.0)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_RegenerationPotion</defName>
+    <label>再生药水</label>
+    <description>普通伤口的自然愈合速度提高50%</description>
+    <graphicData><texPath>RimCalamity/Potions/RegenerationPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><SmokeleafLeaves>5</SmokeleafLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_RegenerationPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_RegenerationPotionBuff</defName>
+    <label>再生药水增益</label>
+    <description>普通伤口的自然愈合速度提高50%</description>
+    <stages><li><naturalHealingFactor>1.5</naturalHealingFactor></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_IronskinPotion</defName>
+    <label>铁皮药水</label>
+    <description>利器护甲和钝器护甲各提高12%</description>
+    <graphicData><texPath>RimCalamity/Potions/IronskinPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><SmokeleafLeaves>5</SmokeleafLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_IronskinPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_IronskinPotionBuff</defName>
+    <label>铁皮药水增益</label>
+    <description>利器护甲和钝器护甲各提高12%</description>
+    <stages><li><statOffsets><ArmorRating_Sharp>.12</ArmorRating_Sharp><ArmorRating_Blunt>.12</ArmorRating_Blunt></statOffsets></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_SwiftnessPotion</defName>
+    <label>敏捷药水</label>
+    <description>移动速度提高15%</description>
+    <graphicData><texPath>RimCalamity/Potions/SwiftnessPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_SwiftnessPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_SwiftnessPotionBuff</defName>
+    <label>敏捷药水增益</label>
+    <description>移动速度提高15%</description>
+    <stages><li><statFactors><MoveSpeed>1.15</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_EndurancePotion</defName>
+    <label>耐力药水</label>
+    <description>受到的伤害降低10%，持续12小时</description>
+    <graphicData><texPath>RimCalamity/Potions/EndurancePotion</texPath></graphicData>
+    <statBases><MarketValue>48</MarketValue></statBases>
+    <costList><RC_BloodOrb>15</RC_BloodOrb><SmokeleafLeaves>5</SmokeleafLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_EndurancePotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_EndurancePotionBuff</defName>
+    <label>耐力药水增益</label>
+    <description>受到的实际伤害降低10%，持续12小时</description>
+    <stages><li><statFactors><IncomingDamageFactor>.90</IncomingDamageFactor></statFactors></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_SummoningPotion</defName>
+    <label>召唤药水</label>
+    <description>召唤栏位增加1</description>
+    <graphicData><texPath>RimCalamity/Potions/SummoningPotion</texPath></graphicData>
+    <statBases><MarketValue>48</MarketValue></statBases>
+    <costList><RC_BloodOrb>15</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_SummoningPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_SummoningPotionBuff</defName>
+    <label>召唤药水增益</label>
+    <description>召唤栏位增加1</description>
+    <stages><li><statOffsets><RC_SummonCapacity>1</RC_SummonCapacity></statOffsets></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_NightOwlPotion</defName>
+    <label>夜猫子药水</label>
+    <description>消除黑暗导致的移动、工作和射击暗处目标的惩罚，持续12小时</description>
+    <graphicData><texPath>RimCalamity/Potions/NightOwlPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_NightOwlPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_NightOwlPotionBuff</defName>
+    <label>夜猫子药水增益</label>
+    <description>消除黑暗导致的移动、工作和射击暗处目标的惩罚，持续12小时</description>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_GillsPotion</defName>
+    <label>鱼鳃药水</label>
+    <description>沉沦海与深渊的氧气消耗降低50%</description>
+    <graphicData><texPath>RimCalamity/Potions/GillsPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><SmokeleafLeaves>5</SmokeleafLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_GillsPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_GillsPotionBuff</defName>
+    <label>鱼鳃药水增益</label>
+    <description>沉沦海与深渊的氧气消耗降低50%</description>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_SulphurskinPotion</defName>
+    <label>硫磺皮肤药水</label>
+    <description>硫磺海酸水中的侵蚀累积速度和持续伤害降低50%</description>
+    <graphicData><texPath>RimCalamity/Potions/SulphurskinPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><SmokeleafLeaves>5</SmokeleafLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_SulphurskinPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_SulphurskinPotionBuff</defName>
+    <label>硫磺皮肤药水增益</label>
+    <description>硫磺海酸水中的侵蚀累积速度和持续伤害降低50%</description>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_ArcheryPotion</defName>
+    <label>箭术药水</label>
+    <description>提高射击精度，提供约相当于3级射击技能的精度增益，不改变技能等级，实际收益随原精度递减，适用于所有常规远程武器，持续12小时，重复饮用只将时间刷新至12小时</description>
+    <graphicData><texPath>RimCalamity/Potions/ArcheryPotion</texPath></graphicData>
+    <statBases><MarketValue>38</MarketValue></statBases>
+    <costList><RC_BloodOrb>10</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_ArcheryPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_ArcheryPotionBuff</defName>
+    <label>箭术药水增益</label>
+    <description>提高射击精度，提供约相当于3级射击技能的精度增益</description>
+    <stages><li><statOffsets><ShootingAccuracyPawn>3</ShootingAccuracyPawn></statOffsets></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_MiningPotion</defName>
+    <label>采矿药水</label>
+    <description>采矿速度提高25%，持续12小时</description>
+    <graphicData><texPath>RimCalamity/Potions/MiningPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_MiningPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_MiningPotionBuff</defName>
+    <label>采矿药水增益</label>
+    <description>采矿速度提高25%，持续12小时</description>
+    <stages><li><statFactors><MiningSpeed>1.25</MiningSpeed></statFactors></li></stages>
+  </HediffDef>
+
+  <ThingDef ParentName="RC_PurePotionBase">
+    <defName>RC_BuilderPotion</defName>
+    <label>建造药水</label>
+    <description>建造速度提高25%，持续12小时</description>
+    <graphicData><texPath>RimCalamity/Potions/BuilderPotion</texPath></graphicData>
+    <statBases><MarketValue>28</MarketValue></statBases>
+    <costList><RC_BloodOrb>5</RC_BloodOrb><PsychoidLeaves>5</PsychoidLeaves></costList>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="RimCalamity.IngestionOutcomeDoer_PurePotion"><hediffDef>RC_BuilderPotionBuff</hediffDef></li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <HediffDef ParentName="RC_PurePotionBuffBase">
+    <defName>RC_BuilderPotionBuff</defName>
+    <label>建造药水增益</label>
+    <description>建造速度提高25%，持续12小时</description>
+    <stages><li><statFactors><ConstructionSpeed>1.25</ConstructionSpeed></statFactors></li></stages>
+  </HediffDef>
+</Defs>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Abyss_CloseBeforeSurface>Evacuate and close the Abyss before closing the sulphurous coast.</RC_Abyss_CloseBeforeSurface>
+  <RC_Abyss_NaturalEntrance>Natural abyss entrances cannot be dismantled.</RC_Abyss_NaturalEntrance>
+  <RC_Abyss_CloseFirst>Evacuate and close the Abyss before dismantling this pylon.</RC_Abyss_CloseFirst>
+</LanguageData>

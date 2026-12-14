@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_SlimeStaff</defName><label>史莱姆法杖</label>
+    <description>一根以凝胶为核心的简易法杖，装备后可一只会跳跃扑击敌人的小史莱姆</description>
+    <techLevel>Neolithic</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable>
+    <graphicData><texPath>RimCalamity/Summoner/SlimeStaff</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.86</drawSize></graphicData>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.8</Mass><MarketValue>135</MarketValue><WorkToMake>1800</WorkToMake></statBases>
+    <costList><WoodLog>6</WoodLog><RC_Gel>40</RC_Gel></costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <skillRequirements><Crafting>2</Crafting></skillRequirements>
+    </recipeMaker>
+    <tools><li><label>杖身</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.SummonStaffSettings"><minion>RC_BabySlimeMinion</minion><summonCooldownTicks>60</summonCooldownTicks></li></modExtensions>
+  </ThingDef>
+</Defs>

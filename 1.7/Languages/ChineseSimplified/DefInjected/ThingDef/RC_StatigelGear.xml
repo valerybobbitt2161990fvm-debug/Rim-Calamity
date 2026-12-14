@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_PurifiedGel.label>纯净凝胶</RC_PurifiedGel.label>
+  <RC_PurifiedGel.description>击败史莱姆之神的圣卫后留下的纯净凝胶</RC_PurifiedGel.description>
+  <RC_StatigelMeleeHelm.label>斯塔提斯战盔</RC_StatigelMeleeHelm.label>
+  <RC_StatigelMeleeHelm.description>由纯净凝胶制成的战盔</RC_StatigelMeleeHelm.description>
+  <RC_StatigelRangedHelm.label>斯塔提斯头饰</RC_StatigelRangedHelm.label>
+  <RC_StatigelRangedHelm.description>由纯净凝胶制成的头饰</RC_StatigelRangedHelm.description>
+  <RC_StatigelHeadgear.label>斯塔提斯盗贼盔</RC_StatigelHeadgear.label>
+  <RC_StatigelHeadgear.description>以纯净凝胶加固的斯塔提斯盗贼盔</RC_StatigelHeadgear.description>
+  <RC_StatigelBreastplate.label>斯塔提斯胸甲</RC_StatigelBreastplate.label>
+  <RC_StatigelBreastplate.description>由纯净凝胶制成的护甲</RC_StatigelBreastplate.description>
+  <RC_StatigelGreaves.label>斯塔提斯护胫</RC_StatigelGreaves.label>
+  <RC_StatigelGreaves.description>由纯净凝胶制成的护胫</RC_StatigelGreaves.description>
+</LanguageData>

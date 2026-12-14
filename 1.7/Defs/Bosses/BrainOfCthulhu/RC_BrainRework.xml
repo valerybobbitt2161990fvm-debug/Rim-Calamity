@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BrainIchorBolt</defName>
+    <label>灵液弹</label>
+    <description>飞眼怪喷射的黄色灵液，复仇难度下命中后使目标护甲降低50%，持续5秒</description>
+    <thingClass>RimCalamity.EvilBrainIchorBolt</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/EvilCaverns/IchorBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <!-- Native projectile speed is divided by 100 per tick; 60 ticks/s = 7 cells/s. -->
+      <speed>11.666667</speed>
+    </projectile>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_BrainIchor</defName>
+    <label>灵液</label>
+    <description>灵液削弱了防护，利器、钝器、热护甲均乘以0.5，持续5秒</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <defaultLabelColor>(1, 0.84, 0.14)</defaultLabelColor>
+    <forceRenderTreeRecache>true</forceRenderTreeRecache>
+    <renderNodeProperties>
+      <li>
+        <debugLabel>Ichor smear</debugLabel>
+        <parentTagDef>Body</parentTagDef>
+        <skipFlag>Body</skipFlag>
+        <nodeClass>RimCalamity.PawnRenderNode_IchorResidue</nodeClass>
+        <texPath>RimCalamity/EvilCaverns/IchorBolt</texPath>
+        <overrideMeshSize>(0.30, 0.23)</overrideMeshSize>
+        <baseLayer>39</baseLayer>
+        <drawData>
+          <defaultData>
+            <offset>(-0.07, 0, 0.11)</offset>
+            <rotationOffset>-34</rotationOffset>
+          </defaultData>
+        </drawData>
+      </li>
+      <li>
+        <debugLabel>Ichor droplet</debugLabel>
+        <parentTagDef>Body</parentTagDef>
+        <skipFlag>Body</skipFlag>
+        <nodeClass>RimCalamity.PawnRenderNode_IchorResidue</nodeClass>
+        <texPath>RimCalamity/EvilCaverns/IchorBolt</texPath>
+        <overrideMeshSize>(0.18, 0.21)</overrideMeshSize>
+        <baseLayer>39</baseLayer>
+        <drawData>
+          <defaultData>
+            <offset>(0.12, 0, -0.015)</offset>
+            <rotationOffset>18</rotationOffset>
+          </defaultData>
+        </drawData>
+      </li>
+      <li>
+        <debugLabel>Ichor speck</debugLabel>
+        <parentTagDef>Body</parentTagDef>
+        <skipFlag>Body</skipFlag>
+        <nodeClass>RimCalamity.PawnRenderNode_IchorResidue</nodeClass>
+        <texPath>RimCalamity/EvilCaverns/IchorBolt</texPath>
+        <overrideMeshSize>(0.11, 0.12)</overrideMeshSize>
+        <baseLayer>39</baseLayer>
+        <drawData>
+          <defaultData>
+            <offset>(-0.04, 0, -0.13)</offset>
+            <rotationOffset>-21</rotationOffset>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <comps>
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>300</disappearsAfterTicks></li>
+    </comps>
+  </HediffDef>
+</Defs>

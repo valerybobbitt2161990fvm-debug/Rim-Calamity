@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AncientTreasureChest.label>远古宝箱</RC_AncientTreasureChest.label>
+  <RC_AncientTreasureChest.description>散落于深渊第二层的古老宝箱，铜边上缠绕着海藤，击败骷髅王后封印解除</RC_AncientTreasureChest.description>
+  <RC_StrangeOrb.label>奇光球</RC_StrangeOrb.label>
+  <RC_StrangeOrb.description>佩戴后唤来海洋之灵，在深渊、沉沦之海或水中，它会照亮周围6格；回到陆地则蜷缩休眠</RC_StrangeOrb.description>
+  <RC_TorrentialTear.label>洪流之泪</RC_TorrentialTear.label>
+  <RC_TorrentialTear.description>可反复使用，可让当前地表地图开始下雨或停止降雨，冷却10秒</RC_TorrentialTear.description>
+  <RC_TorrentialTear.comps.CompUsable.useLabel>使用{0_label}</RC_TorrentialTear.comps.CompUsable.useLabel>
+  <RC_Blindfold.label>蒙眼布</RC_Blindfold.label>
+  <RC_Blindfold.description>佩戴时免疫墨汁造成的暂时致盲</RC_Blindfold.description>
+  <RC_Bezoar.label>牛黄</RC_Bezoar.label>
+  <RC_Bezoar.description>免疫黄蜂毒刺与河豚毒刺造成的普通中毒，无法防御深渊剧毒、辐射或酸蚀</RC_Bezoar.description>
+  <RC_InkBomb.label>墨水炸弹</RC_InkBomb.label>
+  <RC_InkBomb.description>可反复释放墨汁的防御墨囊，佩戴者受伤后，向7格内视线可达的实际攻击者喷墨，造成6点伤害，持续5秒，冷却20秒</RC_InkBomb.description>
+  <RC_Voidstone.label>虚空石</RC_Voidstone.label>
+  <RC_Voidstone.description>从发光石首鱼体内回收的深色致密矿石</RC_Voidstone.description>
+  <RC_Voidstone.stuffProps.stuffAdjective>虚空石</RC_Voidstone.stuffProps.stuffAdjective>
+</LanguageData>

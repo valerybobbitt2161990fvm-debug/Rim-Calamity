@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>RC_SulphurousFaunaIdle</defName>
+    <driverClass>RimCalamity.JobDriver_SulphurousFaunaIdle</driverClass>
+    <reportString>Resting by the sulphurous sea.</reportString>
+    <neverFleeFromEnemies>true</neverFleeFromEnemies>
+  </JobDef>
+  <ThinkTreeDef><defName>RC_SulphurousFaunaAI</defName><thinkRoot Class="RimCalamity.JobGiver_SulphurousSeaCreature" /></ThinkTreeDef>
+  <ThinkTreeDef><defName>RC_SulphurousFaunaConstant</defName><thinkRoot Class="ThinkNode_Priority" /></ThinkTreeDef>
+
+  <ThingDef Name="RC_SulphurousCreatureBase" ParentName="AnimalThingBase" Abstract="True">
+    <thingClass>RimCalamity.SulphurousSeaCreature</thingClass>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <statBases>
+      <MoveSpeed>1.5</MoveSpeed><Wildness>1</Wildness><MarketValue>80</MarketValue>
+      <ComfyTemperatureMin>-30</ComfyTemperatureMin><ComfyTemperatureMax>70</ComfyTemperatureMax>
+      <ToxicResistance>1</ToxicResistance><LeatherAmount>0</LeatherAmount><Flammability>0.1</Flammability>
+    </statBases>
+    <race>
+      <thinkTreeMain>RC_SulphurousFaunaAI</thinkTreeMain><thinkTreeConstant>RC_SulphurousFaunaConstant</thinkTreeConstant>
+      <fleshType>Normal</fleshType><foodType>None</foodType><baseHungerRate>0</baseHungerRate>
+      <hasGenders>false</hasGenders><gestationPeriodDays>1</gestationPeriodDays><disableMating>true</disableMating>
+      <needsRest>false</needsRest><canBecomeShambler>false</canBecomeShambler>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance><manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+      <predator>false</predator><herdAnimal>false</herdAnimal><herdMigrationAllowed>false</herdMigrationAllowed>
+      <trainability>None</trainability><wildBiomes Inherit="False" /><lifeExpectancy>30</lifeExpectancy>
+      <leatherDef /><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges>
+    </race>
+    <tools Inherit="False" />
+    <comps Inherit="False"><li><compClass>CompAttachBase</compClass></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_SulphurousCreatureBase">
+    <defName>RC_AquaticUrchin</defName><label>aquatic urchin</label>
+    <description>A sulphur-resistant urchin resting on the sea floor. It remains neutral and only pricks the creature that hurt it when that attacker stays within reach.</description>
+    <statBases><Mass>4</Mass><MeatAmount>12</MeatAmount><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.1</ArmorRating_Blunt></statBases>
+    <race><body>RC_EvilCreatureBody</body><baseBodySize>0.25</baseBodySize><baseHealthScale>0.45</baseHealthScale></race>
+    <modExtensions><li Class="RimCalamity.SulphurousSeaCreatureSettings">
+      <stationary>true</stationary><swimSpeed>0</swimSpeed><landSpeed>0</landSpeed>
+      <retaliationDamage>5</retaliationDamage><retaliationRange>1.25</retaliationRange><retaliationCooldown>120</retaliationCooldown>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AquaticUrchinKind</defName><label>aquatic urchin</label><race>RC_AquaticUrchin</race><combatPower>12</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><collidesWithPawns>false</collidesWithPawns>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/AquaticUrchin</texPath><drawSize>0.95</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/AquaticUrchin</texPath><drawSize>0.95</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_SulphurousCreatureBase">
+    <defName>RC_Gnasher</defName><label>gnasher</label>
+    <description>A heavy-shelled snapping turtle that wanders sulphurous shallows and nearby shore. It leaves visitors alone, defending itself with a close-range bite only after being struck.</description>
+    <statBases><Mass>35</Mass><MeatAmount>65</MeatAmount><ArmorRating_Sharp>0.5</ArmorRating_Sharp><ArmorRating_Blunt>0.3</ArmorRating_Blunt></statBases>
+    <race><body>TurtleLike</body><baseBodySize>0.85</baseBodySize><baseHealthScale>1.5</baseHealthScale><useMeatFrom>Tortoise</useMeatFrom></race>
+    <modExtensions><li Class="RimCalamity.SulphurousSeaCreatureSettings">
+      <amphibious>true</amphibious><allowDeepWater>false</allowDeepWater><shoreRadius>6</shoreRadius><swimSpeed>0.9</swimSpeed><landSpeed>0.65</landSpeed>
+      <retaliationDamage>9</retaliationDamage><retaliationRange>1.4</retaliationRange><retaliationCooldown>140</retaliationCooldown>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_GnasherKind</defName><label>gnasher</label><race>RC_Gnasher</race><combatPower>35</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><collidesWithPawns>false</collidesWithPawns>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Gnasher</texPath><drawSize>1.45</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Gnasher</texPath><drawSize>1.45</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_SulphurousCreatureBase">
+    <defName>RC_Toxicatfish</defName><label>toxic catfish</label>
+    <description>A catfish adapted to acidic seawater. It remains in the water, ignores passing colonists and bites only an attacker that approaches within reach.</description>
+    <statBases><Mass>13</Mass><MeatAmount>35</MeatAmount><ArmorRating_Sharp>0.05</ArmorRating_Sharp><ArmorRating_Blunt>0.05</ArmorRating_Blunt></statBases>
+    <race><body>Snake</body><baseBodySize>0.65</baseBodySize><baseHealthScale>1.1</baseHealthScale></race>
+    <modExtensions><li Class="RimCalamity.SulphurousSeaCreatureSettings">
+      <swimSpeed>1.8</swimSpeed><landSpeed>0</landSpeed><retaliationDamage>6</retaliationDamage>
+      <retaliationRange>1.25</retaliationRange><retaliationCooldown>110</retaliationCooldown>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_ToxicatfishKind</defName><label>toxic catfish</label><race>RC_Toxicatfish</race><combatPower>18</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><collidesWithPawns>false</collidesWithPawns>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Toxicatfish</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Toxicatfish</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_SulphurousCreatureBase">
+    <defName>RC_Trasher</defName><label>trasher</label>
+    <description>An amphibious crocodilian of the Sulphurous Sea. It swims and walks along the water's edge without hunting visitors. When attacked it briefly defends itself, moving faster while badly wounded.</description>
+    <statBases><Mass>80</Mass><MeatAmount>90</MeatAmount><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statBases>
+    <race><body>QuadrupedAnimalWithPaws</body><baseBodySize>1.4</baseBodySize><baseHealthScale>1.5</baseHealthScale><useMeatFrom>Tortoise</useMeatFrom></race>
+    <modExtensions><li Class="RimCalamity.SulphurousSeaCreatureSettings">
+      <amphibious>true</amphibious><shoreRadius>6</shoreRadius><swimSpeed>1.65</swimSpeed><landSpeed>1.1</landSpeed><injuredSpeedFactor>1.6</injuredSpeedFactor>
+      <retaliationDamage>11</retaliationDamage><retaliationRange>1.5</retaliationRange><retaliationCooldown>140</retaliationCooldown>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_TrasherKind</defName><label>trasher</label><race>RC_Trasher</race><combatPower>40</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><collidesWithPawns>false</collidesWithPawns>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Trasher</texPath><drawSize>3.8</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/SulphurousSea/Fauna/Trasher</texPath><drawSize>3.8</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

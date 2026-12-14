@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_BalloonJump>Balloon jump</RC_BalloonJump>
+  <RC_BalloonJumpDesc>Jump to a standable location within a radius of 6 cells, crossing walls and roofs. Cooldown: 10 seconds. Cannot land on walls, deep water, the cloud sea or other impassable terrain.</RC_BalloonJumpDesc>
+  <RC_FledglingFlight>Short flight</RC_FledglingFlight>
+  <RC_FledglingFlightDesc>Fly to a standable location within a radius of 8 cells. Cooldown: 10 seconds. The entire flight, including takeoff and landing, must be free of walls, closed doors and roofs. Water and gaps may be crossed if the destination is safe.</RC_FledglingFlightDesc>
+  <RC_SkyMobilityCooldownLabel>{0} ({1}s)</RC_SkyMobilityCooldownLabel>
+  <RC_SkyMobilityCoolingDown>Cooling down: {0} seconds remaining.</RC_SkyMobilityCoolingDown>
+  <RC_SkyMobilityUnavailable>The wearer must be standing, able to move, neither downed nor stunned, and not using another movement skill.</RC_SkyMobilityUnavailable>
+  <RC_FledglingWingsNeedOpenSky>Fledgling wings need a takeoff location clear of walls and roofs.</RC_FledglingWingsNeedOpenSky>
+</LanguageData>

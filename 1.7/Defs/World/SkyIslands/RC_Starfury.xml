@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHiveSwordBase">
+    <defName>RC_Starfury</defName>
+    <label>Starfury</label>
+    <description>A sword found among the clouds. Swinging at an enemy calls down a pink star when ready. The wielder can also aim a star at an exposed location within 18 tiles. Both uses share a three-second cooldown. Each star deals 24 base damage and can pierce one enemy. Stars do not harm allies and are stopped by roofs and solid walls after descending.</description>
+    <graphicData><texPath>RimCalamity/SkyLoot/Starfury</texPath></graphicData>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <statBases><MarketValue>400</MarketValue><Mass>1.6</Mass></statBases>
+    <comps><li Class="CompProperties_EquippableAbility"><abilityDef>RC_StarfuryCall</abilityDef></li></comps>
+    <tools>
+      <li>
+        <label>edge</label><capacities><li>Cut</li></capacities>
+        <power>16</power><armorPenetration>0.21</armorPenetration><cooldownTime>1.9</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <AbilityDef ParentName="RC_EvilHiveSwordShotBase">
+    <defName>RC_StarfuryCall</defName>
+    <label>call falling star</label>
+    <description>Call a pink star toward a marked location within 18 tiles. The star falls after a short warning and pierces up to two enemies. The location must be visible and unroofed. Shares a three-second cooldown with stars called by melee swings.</description>
+    <iconPath>RimCalamity/SkyLoot/FallingStar</iconPath>
+    <cooldownTicksRange>180</cooldownTicksRange>
+    <verbProperties>
+      <range>18</range><warmupTime>0.3</warmupTime>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </verbProperties>
+    <comps><li Class="RimCalamity.CompProperties_Starfury" /></comps>
+  </AbilityDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_StarfuryFallingStar</defName>
+    <label>falling star</label>
+    <thingClass>RimCalamity.StarfuryFallingStar</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/SkyLoot/FallingStar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.65</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef><damageAmountBase>24</damageAmountBase>
+      <armorPenetrationBase>0.24</armorPenetrationBase><speed>22</speed><flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+</Defs>

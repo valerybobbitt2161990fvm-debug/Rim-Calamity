@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HORG_DesertWormBait.label>灾虫诱饵</HORG_DesertWormBait.label>
+  <HORG_DesertWormBait.description>用生肉和生植物食材混成的诱饵，气味浓烈，放到地上可寻找巨型生物的踪迹，到达灾虫沙丘后，撒下诱饵引出荒漠灾虫</HORG_DesertWormBait.description>
+  <HORG_DesertWormBait.comps.CompUsable_DesertWormBait.useLabel>撒下灾虫诱饵</HORG_DesertWormBait.comps.CompUsable_DesertWormBait.useLabel>
+</LanguageData>

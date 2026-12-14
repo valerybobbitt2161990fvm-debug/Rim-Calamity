@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_PygmyNecklace</defName>
+    <label>pygmy necklace</label>
+    <description>A summoner charm awarded by the Queen Bee. Grants one additional minion slot while worn.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/PygmyNecklace</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.55</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>420</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <equippedStatOffsets>
+      <RC_SummonCapacity>1</RC_SummonCapacity>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DungeonBone</defName>
+    <label>地牢骨头</label>
+    <description>地牢骨头</description>
+    <stackLimit>200</stackLimit>
+    <tradeability>None</tradeability>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/DungeonBone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.6</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <Mass>0.05</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_BeeWax</defName>
+    <label>蜂蜡</label>
+    <description>蜂王掉落的凝固蜂蜡</description>
+    <stackLimit>200</stackLimit>
+    <tradeability>None</tradeability>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/BeeWax</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.6</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <Mass>0.05</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SpinalTap.label>脊柱骨鞭</RC_SpinalTap.label>
+  <RC_SpinalTap.description>由骨节串成的鞭子；命中的敌人被标记5秒，召唤物攻击额外造成2点伤害</RC_SpinalTap.description>
+  <RC_Starcrash.label>星陨鞭</RC_Starcrash.label>
+  <RC_Starcrash.description>串联陨铁的链鞭，每次抽击会给首个有效命中的敌人附加一次性蓄能标记；召唤物命中后引落陨石，在1.8格内造成该次召唤攻击基础伤害133%的钝击伤害，普通标记持续5秒，额外提供1点召唤命中伤害</RC_Starcrash.description>
+  <RC_ObsidianOutlawHat.label>黑曜石逃犯帽</RC_ObsidianOutlawHat.label>
+  <RC_ObsidianOutlawHat.description>黑曜石逃犯帽</RC_ObsidianOutlawHat.description>
+  <RC_ObsidianLongcoat.label>黑曜石长衣</RC_ObsidianLongcoat.label>
+  <RC_ObsidianLongcoat.description>黑曜石长衣</RC_ObsidianLongcoat.description>
+  <RC_ObsidianPants.label>黑曜石裤</RC_ObsidianPants.label>
+  <RC_ObsidianPants.description>黑曜石裤</RC_ObsidianPants.description>
+  <RC_BeeHeadgear.label>蜜蜂头饰</RC_BeeHeadgear.label>
+  <RC_BeeHeadgear.description>蜜蜂套装效果：4个召唤栏位、召唤物伤害+40%</RC_BeeHeadgear.description>
+  <RC_BeeBreastplate.label>蜜蜂胸甲</RC_BeeBreastplate.label>
+  <RC_BeeBreastplate.description>蜜蜂套装效果：4个召唤栏位、召唤物伤害+40%</RC_BeeBreastplate.description>
+  <RC_BeeGreaves.label>蜜蜂护腿</RC_BeeGreaves.label>
+  <RC_BeeGreaves.description>蜜蜂套装效果：4个召唤栏位、召唤物伤害+40%</RC_BeeGreaves.description>
+  <RC_PygmyNecklace.label>矮人项链</RC_PygmyNecklace.label>
+  <RC_PygmyNecklace.description>佩戴时增加1个召唤栏位</RC_PygmyNecklace.description>
+  <RC_BewitchingTable.label>施法桌</RC_BewitchingTable.label>
+  <RC_BewitchingTable.description>地牢图书馆中的仪式桌，占领后，选择殖民者右键可获得施法桌祝福</RC_BewitchingTable.description>
+</LanguageData>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_DungeonRangedReward" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/>
+    <recipeMaker IsNull="True"/><smeltable>false</smeltable><tradeability>None</tradeability><relicChance>0</relicChance>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>1.18</drawSize></graphicData>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Mass>1.8</Mass><AccuracyTouch>0.87</AccuracyTouch><AccuracyShort>0.86</AccuracyShort><AccuracyMedium>0.78</AccuracyMedium><AccuracyLong>0.65</AccuracyLong></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_PiranhaGun</defName><label>piranha gun</label>
+    <description>Fires a mechanical piranha that latches onto an enemy and bites four more times over two seconds.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/PiranhaGun</texPath></graphicData>
+    <statBases><MarketValue>790</MarketValue><RangedWeapon_Cooldown>2.25</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_PiranhaGunShot</defaultProjectile><range>26</range><warmupTime>0.65</warmupTime>
+      <soundCast>Shot_Revolver</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_ScourgeOfTheCorruptor</defName><label>Scourge of the Corruptor</label>
+    <description>This thrown javelin breaks into three little eaters that seek enemies near the impact.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/ScourgeOfTheCorruptor</texPath></graphicData>
+    <statBases><MarketValue>820</MarketValue><RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_ScourgeOfTheCorruptorShot</defaultProjectile><range>23</range><warmupTime>0.7</warmupTime>
+      <soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_VampireKnives</defName><label>vampire knives</label>
+    <description>Throws a fan of three knives. Each knife that wounds a living enemy restores a small amount of fresh injury to its wielder.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/VampireKnives</texPath></graphicData>
+    <statBases><MarketValue>920</MarketValue><RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_VampireKnivesShot</defaultProjectile><range>18</range><warmupTime>0.45</warmupTime>
+      <soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_RainbowGun</defName><label>rainbow gun</label>
+    <description>Traces a rainbow arc to a point up to twenty-six cells away. The ribbon lingers for four seconds, scorching enemies along its curve. Each wielder sustains one ribbon at a time.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/RainbowGun</texPath></graphicData>
+    <statBases><MarketValue>900</MarketValue><RangedWeapon_Cooldown>3.3</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>RimCalamity.Verb_DungeonStream</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_RainbowGunShot</defaultProjectile><range>26</range><warmupTime>1.1</warmupTime>
+      <soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_HeavenfallenStardisk</defName><label>Heavenfallen Stardisk</label>
+    <description>A spinning astral disc that arcs up and then plunges toward its target. On impact five splinters of starlight fly outwards.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/HeavenfallenStardisk</texPath></graphicData>
+    <statBases><MarketValue>950</MarketValue><RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_HeavenfallenStardiskShot</defaultProjectile><range>26</range><warmupTime>0.8</warmupTime>
+      <soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Rogue</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonRangedReward">
+    <defName>RC_AquaScepter</defName><label>Aqua Scepter</label>
+    <description>Sprays a short jet of water that pierces enemies in its path and stops at walls.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/AquaScepter</texPath></graphicData>
+    <statBases><MarketValue>490</MarketValue><RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown></statBases>
+    <verbs><li>
+      <verbClass>RimCalamity.Verb_DungeonStream</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_AquaScepterShot</defaultProjectile><range>12</range><warmupTime>0.46</warmupTime>
+      <soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>RC_Muramasa</defName><label>Muramasa</label>
+    <description>A blue blade with a swift, sweeping cut. Its light weight makes it easy to swing again before an enemy recovers.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/Muramasa</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.22</drawSize></graphicData>
+    <recipeMaker IsNull="True"/><weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/>
+    <techLevel>Medieval</techLevel><relicChance>0</relicChance><generateCommonality>0</generateCommonality><smeltable>false</smeltable>
+    <statBases><MarketValue>485</MarketValue><Mass>1.2</Mass></statBases>
+    <tradeability>None</tradeability>
+    <tools><li><label>edge</label><capacities><li>Cut</li></capacities><power>17</power><armorPenetration>0.22</armorPenetration><cooldownTime>1.12</cooldownTime></li></tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_CobaltShield</defName><label>cobalt shield</label>
+    <description>A cobalt accessory that braces the wearer against staggering and Crabulon's charge knockback. Adds eight percentage points of sharp and blunt protection.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/CobaltShield</texPath></graphicData>
+    <statBases><MaxHitPoints>205</MaxHitPoints><MarketValue>420</MarketValue><Mass>1.4</Mass></statBases>
+    <equippedStatOffsets><ArmorRating_Sharp>0.08</ArmorRating_Sharp><ArmorRating_Blunt>0.08</ArmorRating_Blunt></equippedStatOffsets>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_PiranhaGunShot</defName><label>mechanical piranha</label><thingClass>RimCalamity.DungeonPiranhaBullet</thingClass>
+    <graphicData><texPath>Things/SunkenSea/Fauna/SeaMinnow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.57</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.24</armorPenetrationBase><speed>35</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ScourgeOfTheCorruptorShot</defName><label>corrupt javelin</label><thingClass>RimCalamity.DungeonScourgeBullet</thingClass>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/ScourgeOfTheCorruptor</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>18</damageAmountBase><armorPenetrationBase>0.3</armorPenetrationBase><speed>34</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ScourgeEaterShot</defName><label>little eater</label><thingClass>RimCalamity.AerialiteSecondary</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/EaterHead</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.47</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.12</armorPenetrationBase><speed>22</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_VampireKnivesShot</defName><label>vampire knife</label><thingClass>RimCalamity.DungeonKnifeVolley</thingClass>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/VampireKnifeProjectile</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.62</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>39</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_VampireSideKnifeShot</defName><label>vampire knife</label><thingClass>RimCalamity.DungeonVampireKnife</thingClass>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/VampireKnifeProjectile</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.62</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>39</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_RainbowGunShot</defName><label>prismatic light</label><thingClass>RimCalamity.AstralShieldBullet</thingClass>
+    <graphicData><texPath>Things/Projectile/GelSpark</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.4</drawSize></graphicData>
+    <projectile><damageDef>Burn</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><speed>40</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HeavenfallenStardiskShot</defName><label>whirling stardisk</label><thingClass>RimCalamity.DungeonStardiskBullet</thingClass>
+    <graphicData><texPath>RimCalamity/Dungeon/Rewards/HeavenfallenStardisk</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.05</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>23</damageAmountBase><armorPenetrationBase>0.34</armorPenetrationBase><speed>26</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_AstralSplinterShot</defName><label>astral splinter</label><thingClass>RimCalamity.AerialiteSecondary</thingClass>
+    <graphicData><texPath>Things/Fleck/OldGodOrbitStar</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.48</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>38</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_AquaScepterShot</defName><label>jet of water</label><thingClass>RimCalamity.AstralShieldBullet</thingClass>
+    <graphicData><texPath>Things/Projectile/GelSpark</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.42</drawSize><color>(96,194,243)</color></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>12</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><speed>40</speed></projectile>
+  </ThingDef>
+  <ThingDef Name="RC_DungeonTransient" Abstract="True"><category>Ethereal</category><altitudeLayer>Projectile</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable></ThingDef>
+  <ThingDef ParentName="RC_DungeonTransient"><defName>RC_PiranhaLatch</defName><label>attached piranha</label><thingClass>RimCalamity.DungeonPiranhaLatch</thingClass><graphicData><texPath>Things/SunkenSea/Fauna/SeaMinnow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.57</drawSize></graphicData></ThingDef>
+  <ThingDef ParentName="RC_DungeonTransient"><defName>RC_PrismaticRibbon</defName><drawOffscreen>true</drawOffscreen><label>rainbow</label><thingClass>RimCalamity.DungeonWeaponStream</thingClass></ThingDef>
+  <ThingDef ParentName="RC_DungeonTransient"><defName>RC_AquaJet</defName><drawOffscreen>true</drawOffscreen><label>jet of water</label><thingClass>RimCalamity.DungeonWeaponStream</thingClass></ThingDef>
+</Defs>

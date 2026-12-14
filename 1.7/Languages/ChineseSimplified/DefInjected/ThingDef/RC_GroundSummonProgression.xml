@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_PuffShroom.label>蘑菇召唤器</RC_PuffShroom.label>
+  <RC_PuffShroom.description>菌生蟹掉落的 Puff Shroom，可召唤蘑菇战士，在接近目标后短暂蓄力，再翻滚扑向敌人</RC_PuffShroom.description>
+  <RC_PuffShroom.tools.0.label>柄部</RC_PuffShroom.tools.0.label>
+  <RC_StaffOfNecrosteocytes.label>死灵骨髓杖</RC_StaffOfNecrosteocytes.label>
+  <RC_StaffOfNecrosteocytes.description>Staff of Necrosteocytes，可召唤沿地面加速奔跑、近身追击敌人的小骷髅</RC_StaffOfNecrosteocytes.description>
+  <RC_StaffOfNecrosteocytes.tools.0.label>杖身</RC_StaffOfNecrosteocytes.tools.0.label>
+  <RC_PuffWarriorMinion.label>蘑菇战士</RC_PuffWarriorMinion.label>
+  <RC_PuffWarriorMinion.description>蹦跳跟随主人并以短距离扑跃攻击的蘑菇随从</RC_PuffWarriorMinion.description>
+  <RC_SmallSkeletonMinion.label>小骷髅</RC_SmallSkeletonMinion.label>
+  <RC_SmallSkeletonMinion.description>沿地面快速追击、近身攻击的小骷髅随从</RC_SmallSkeletonMinion.description>
+</LanguageData>

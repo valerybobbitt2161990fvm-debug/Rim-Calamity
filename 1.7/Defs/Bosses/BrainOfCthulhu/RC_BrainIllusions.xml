@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_BrainDecoy</defName>
+    <label>克苏鲁之脑</label>
+    <description>猩红脑体的幻象，中央有眼睛的才是真身，需要手动指定攻击</description>
+    <thingClass>RimCalamity.EvilBrainDecoy</thingClass>
+    <race><baseBodySize>4.5</baseBodySize><baseHealthScale>3</baseHealthScale></race>
+    <tools Inherit="False"><li><label>触碰</label><capacities><li>Bite</li></capacities><power>1</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_BrainDecoyKind</defName><label>克苏鲁之脑</label><race>RC_BrainDecoy</race>
+    <combatPower>0</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/BrainDecoy</texPath><drawSize>4.6</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/BrainDecoy</texPath><drawSize>4.6</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

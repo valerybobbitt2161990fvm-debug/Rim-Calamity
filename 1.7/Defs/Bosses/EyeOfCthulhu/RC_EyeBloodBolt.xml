@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_EyeBloodBolt</defName>
+    <label>血弹</label>
+    <thingClass>RimCalamity.EyeBloodBolt</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/EyeOfCthulhu/BloodBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>16</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

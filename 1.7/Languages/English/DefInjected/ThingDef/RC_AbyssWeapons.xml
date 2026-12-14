@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Archerfish.label>Archerfish</RC_Archerfish.label>
+  <RC_Archerfish.description>A living water gun. Each shot sends a narrow jet through up to two targets and a shorter, weaker water ring along the same direction. The jet causes two seconds of Riptide, dealing one point of internal damage per second.</RC_Archerfish.description>
+  <RC_BallOFugu.label>Ball O' Fugu</RC_BallOFugu.label>
+  <RC_BallOFugu.description>A venomous pufferfish flail. After a short wind-up it flies toward its target, then retracts on contact or at maximum reach. Retraction releases six small homing spines. The ball poisons for three seconds; the spines poison for two seconds and can pierce two targets. Poison refreshes instead of stacking. Only one ball can be extended per wielder. Uses melee damage bonuses.</RC_BallOFugu.description>
+  <RC_BlackAnurian.label>Black Anurian</RC_BlackAnurian.label>
+  <RC_BlackAnurian.description>This strange fish releases a gently curving violet bubble together with two smaller homing plankton. The three projectiles strike independently and stop at solid obstacles or projectile shields.</RC_BlackAnurian.description>
+  <RC_Lionfish.label>Lionfish</RC_Lionfish.label>
+  <RC_Lionfish.description>A thrown venomous fish that attaches to the target for four seconds. At most three fish can remain attached to one victim, each dealing 1.5 venom damage per second. An expired fish bursts harmlessly.</RC_Lionfish.description>
+  <RC_DepthCrusher.label>Depth Crusher</RC_DepthCrusher.label>
+  <RC_DepthCrusher.description>A heavy spinning blade that rebounds from targets and walls up to three times, losing a fifth of its impact damage each time. Wall rebounds release one seeking water bolt; its final break releases three. Water bolts inflict three seconds of Riptide. Uses melee damage bonuses.</RC_DepthCrusher.description>
+  <RC_HerringStaff.label>Herring Staff</RC_HerringStaff.label>
+  <RC_HerringStaff.description>Summons a school of three herring that rushes enemies with a single coordinated strike. Each school occupies one minion slot. It remains after changing weapons. Without a whip equipped, its damage is reduced by 75%.</RC_HerringStaff.description>
+  <RC_HerringSchool.label>herring school</RC_HerringSchool.label>
+  <RC_HerringSchool.description>Three herring moving as one school. Uses one minion slot and makes one damage calculation per rush.</RC_HerringSchool.description>
+  <RC_ArcherfishWater.label>Archerfish water jet</RC_ArcherfishWater.label>
+  <RC_ArcherfishRing.label>Archerfish water ring</RC_ArcherfishRing.label>
+  <RC_BallOFuguHead.label>pufferfish flail head</RC_BallOFuguHead.label>
+  <RC_FuguSpike.label>pufferfish spine</RC_FuguSpike.label>
+  <RC_BlackAnurianBubble.label>violet abyss bubble</RC_BlackAnurianBubble.label>
+  <RC_BlackAnurianPlankton.label>homing plankton</RC_BlackAnurianPlankton.label>
+  <RC_LionfishShot.label>thrown lionfish</RC_LionfishShot.label>
+  <RC_DepthCrusherShot.label>spinning depth crusher</RC_DepthCrusherShot.label>
+  <RC_DepthCrusherWater.label>seeking water energy</RC_DepthCrusherWater.label>
+  <RC_LionfishLatch.label>attached lionfish</RC_LionfishLatch.label>
+</LanguageData>

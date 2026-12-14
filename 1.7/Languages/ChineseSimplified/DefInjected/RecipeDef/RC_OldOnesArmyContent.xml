@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_ExchangeFlameburstRod.label>兑换：爆炎魔杖</RC_ExchangeFlameburstRod.label>
+  <RC_ExchangeFlameburstRod.description>用5枚护卫奖章兑换爆炎魔杖</RC_ExchangeFlameburstRod.description>
+  <RC_ExchangeFlameburstRod.jobString>正在兑换爆炎魔杖</RC_ExchangeFlameburstRod.jobString>
+  <RC_ExchangeBallistaRod.label>兑换：弩车魔杖</RC_ExchangeBallistaRod.label>
+  <RC_ExchangeBallistaRod.description>用5枚护卫奖章兑换弩车魔杖</RC_ExchangeBallistaRod.description>
+  <RC_ExchangeBallistaRod.jobString>正在兑换弩车魔杖</RC_ExchangeBallistaRod.jobString>
+  <RC_ExchangeExplosiveTrapRod.label>兑换：爆炸机关魔杖</RC_ExchangeExplosiveTrapRod.label>
+  <RC_ExchangeExplosiveTrapRod.description>用5枚护卫奖章兑换爆炸机关魔杖</RC_ExchangeExplosiveTrapRod.description>
+  <RC_ExchangeExplosiveTrapRod.jobString>正在兑换爆炸机关魔杖</RC_ExchangeExplosiveTrapRod.jobString>
+  <RC_ExchangeLightningAuraRod.label>兑换：闪电光环魔杖</RC_ExchangeLightningAuraRod.label>
+  <RC_ExchangeLightningAuraRod.description>用5枚护卫奖章兑换闪电光环魔杖</RC_ExchangeLightningAuraRod.description>
+  <RC_ExchangeLightningAuraRod.jobString>正在兑换闪电光环魔杖</RC_ExchangeLightningAuraRod.jobString>
+  <RC_ExchangeApprenticeScarf.label>兑换：学徒围巾</RC_ExchangeApprenticeScarf.label>
+  <RC_ExchangeApprenticeScarf.description>用5枚护卫奖章兑换学徒围巾</RC_ExchangeApprenticeScarf.description>
+  <RC_ExchangeApprenticeScarf.jobString>正在兑换学徒围巾</RC_ExchangeApprenticeScarf.jobString>
+  <RC_ExchangeSquireShield.label>兑换：侍卫护盾</RC_ExchangeSquireShield.label>
+  <RC_ExchangeSquireShield.description>用5枚护卫奖章兑换侍卫护盾</RC_ExchangeSquireShield.description>
+  <RC_ExchangeSquireShield.jobString>正在兑换侍卫护盾</RC_ExchangeSquireShield.jobString>
+  <RC_ExchangeWarTable.label>兑换：战争桌</RC_ExchangeWarTable.label>
+  <RC_ExchangeWarTable.description>用10枚护卫奖章兑换可搬运安装的战争桌</RC_ExchangeWarTable.description>
+  <RC_ExchangeWarTable.jobString>正在兑换战争桌</RC_ExchangeWarTable.jobString>
+</LanguageData>

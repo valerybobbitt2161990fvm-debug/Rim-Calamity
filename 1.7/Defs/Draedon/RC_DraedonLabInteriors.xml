@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_DraedonSkyRock</defName>
+    <label>exposed sky rock</label>
+    <description>A dark outcrop of the rock that supports the low-orbit lab.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <color>(83,76,86)</color>
+    <renderPrecedence>369</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_DraedonCinderFloor</defName>
+    <label>cinderplate flooring</label>
+    <description>Dark red heat-resistant plating around the low-orbit lab's core.</description>
+    <color>(101,56,50)</color>
+    <renderPrecedence>373</renderPrecedence>
+  </TerrainDef>
+  <ThingDef Name="RC_DraedonFixtureBase" ParentName="RC_LabFixtureBase" Abstract="True">
+    <graphicData>
+      <graphicClass>RimCalamity.Graphic_LabUpright</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonHologram</defName>
+    <label>hologram projector</label>
+    <description>A surviving Draedon projection flickers above the emitter.</description>
+    <size>(1,1)</size>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/HologramStandby</texPath>
+      <drawSize>(1.1,1.1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="RimCalamity.CompProperties_DraedonHologram"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(55,185,210,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonMonitor</defName>
+    <label>lab monitor</label>
+    <description>A screen that displays lab readings and equipment status.</description>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/Monitor</texPath>
+      <drawSize>(2.2,1.1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(58,162,182,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonSampleCabinet</defName>
+    <label>specimen cabinet</label>
+    <description>Sealed specimens remain visible long after the instruments stopped running.</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/SampleCabinet</texPath>
+      <drawSize>(1.1,1.1)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonCharger</defName>
+    <label>Draedon charging station</label>
+    <description>A two-slot dock once used to recharge Draedon's equipment.</description>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/Charger</texPath>
+      <drawSize>(2.2,1.1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(61,171,190,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonPowerCellFactory</defName>
+    <label>Draedon power cell factory</label>
+    <description>Claim this factory to produce one Draedon power cell every in-game hour, up to 1,000 in storage. A claimed factory can be uninstalled and moved. Select a colonist and right-click the factory to retrieve its stored cells.</description>
+    <size>(2,2)</size>
+    <tickerType>Normal</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsProduction</li></thingCategories>
+    <statBases><Mass>20</Mass></statBases>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/PowerCellFactory</texPath>
+      <drawSize>(2.2,2.2)</drawSize>
+    </graphicData>
+    <building>
+      <isInert>false</isInert>
+      <claimable>true</claimable>
+    </building>
+    <comps>
+      <li Class="RimCalamity.CompProperties_DraedonBatteryFactory"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonSeaPrismRig</defName>
+    <label>sea prism observation rig</label>
+    <description>A set of clamps holds a large sea prism whose light spreads across the observation basin.</description>
+    <size>(3,2)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/SeaPrismRig</texPath>
+      <drawSize>(3.3,2.2)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(45,208,229,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonSeaPump</defName>
+    <label>seawater circulation pump</label>
+    <description>A twin-rotor pump connecting the tanks and the observation basin.</description>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/SeaPump</texPath>
+      <drawSize>(2.2,1.1)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonSampleBench</defName>
+    <label>specimen workbench</label>
+    <description>A microscope and sealed samples sit on a salt-stained workbench.</description>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/SampleBench</texPath>
+      <drawSize>(2.2,1.1)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonSkyGrowCabinet</defName>
+    <label>low-orbit cultivation cabinet</label>
+    <description>A sealed cabinet holding the last seedlings of a low-orbit growth experiment.</description>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/SkyGrowCabinet</texPath>
+      <drawSize>(2.2,1.1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(112,155,91,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DraedonFixtureBase">
+    <defName>RC_DraedonCinderCore</defName>
+    <label>cinderplate core</label>
+    <description>A ring of clamps and cooling coils secures the glowing cinderplate at the heart of the low-orbit lab.</description>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/CinderCore</texPath>
+      <drawSize>(3.3,3.3)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(219,78,35,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_LabCacheBase">
+    <defName>RC_DraedonSkyArchive</defName>
+    <label>low-orbit archive</label>
+    <description>A security chest containing Draedon's survey log and Planetoid schematic.</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/SunkenSeaLab/LabSecurityChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_EmptyStateGraphic">
+        <graphicData>
+          <texPath>Things/SunkenSeaLab/LabSecurityChestOpen</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(1,1)</drawSize>
+          <drawRotated>false</drawRotated>
+        </graphicData>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabCacheBase">
+    <defName>RC_DraedonSkySupplies</defName>
+    <label>low-orbit supply crate</label>
+    <description>A sealed crate of spare fittings and circuitry.</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/Building/Ruins/AncientHermeticCrate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <color>(0.86,0.76,0.70)</color>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_EmptyStateGraphic">
+        <graphicData>
+          <texPath>Things/Building/Ruins/AncientHermeticCrateOpen</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>(1,1)</drawSize>
+          <color>(0.86,0.76,0.70)</color>
+        </graphicData>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_LowOrbitStudyLog</defName>
+    <label>Draedon research log: low orbit</label>
+    <description>A survey recovered from the low-orbit lab. It can be read repeatedly.</description>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/LowOrbitStudyLog</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="RimCalamity.CompProperties_LabDocument">
+        <title>Low-orbit study log</title>
+        <text>The samples here share several mineral layers with the surface, even though the island hangs far above it. An ancient impact could account for both the rock fragments in orbit and their absence below.
+
+The cultivation cabinet remains sealed. The next comparison will tell me whether the seedlings respond to the local soil or the light above the clouds.
+
+— Draedon</text>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_SchematicPlanetoid</defName>
+    <label>encrypted schematic: Planetoid</label>
+    <description>An encrypted record recovered from Draedon's low-orbit lab. Select a colonist and right-click the schematic to decrypt it at a powered Draedon codebreaker with a decryption computer installed and 50 power cells loaded.</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/Lab/Schematic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(1,0.82,0.60)</color>
+    </graphicData>
+    <comps>
+      <li Class="RimCalamity.CompProperties_LabDocument">
+        <title>Encrypted schematic: Planetoid</title>
+        <text>The archive reports a valid signature. The equipment plans require a Draedon codebreaker with a basic decryption computer. The Sunken Sea schematic contains the design for that equipment.</text>
+      </li>
+      <li Class="RimCalamity.CompProperties_EncryptedDraedonSchematic"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_DraedonSkyTurret</defName>
+    <label>low-orbit laser turret</label>
+    <description>A compact defense turret that guards the cinderplate core with brief yellow laser beams.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/SunkenSea/Lab/TurretBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.65,1.65)</drawSize>
+      <color>(0.94,0.83,0.65)</color>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases>
+      <MaxHitPoints>95</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>9</Mass>
+      <Beauty>-3</Beauty>
+      <ShootingAccuracyTurret>0.65</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <turretGunDef>RC_Gun_DraedonSkyTurret</turretGunDef>
+      <turretTopDrawSize>1.65</turretTopDrawSize>
+      <turretBurstWarmupTime>0.9</turretBurstWarmupTime>
+      <turretBurstCooldownTime>2.8</turretBurstCooldownTime>
+      <turretInitialCooldownTime>2</turretInitialCooldownTime>
+      <claimable>false</claimable>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>RC_Gun_DraedonSkyTurret</defName>
+    <label>laser emitter</label>
+    <description>A short-range emitter for the low-orbit lab's defense turrets.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(1,0.66,0.43)</color>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.78</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>2.8</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>4</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>RC_Projectile_DraedonPulse</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>13</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_Projectile_DraedonPulse</defName>
+    <label>yellow laser</label>
+    <thingClass>RimCalamity.Bullet_DraedonSkyLaser</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.38,0.72)</drawSize>
+      <color>(1,0.57,0.27)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.06</armorPenetrationBase>
+      <speed>2000</speed>
+      <stoppingPower>0.1</stoppingPower>
+      <beamMoteDef>RC_Mote_DraedonSkyLaser</beamMoteDef>
+      <beamStartOffset>0.38</beamStartOffset>
+    </projectile>
+  </ThingDef>
+</Defs>

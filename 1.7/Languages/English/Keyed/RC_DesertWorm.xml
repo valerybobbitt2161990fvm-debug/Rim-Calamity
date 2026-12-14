@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DesertWorm_NoTile>There is no suitable tile for the scourge dunes nearby.</RC_DesertWorm_NoTile>
+  <RC_DesertWorm_SiteFound>Scourge dunes located</RC_DesertWorm_SiteFound>
+  <RC_DesertWorm_SiteFoundText>A distant, mysterious rumble answers the bait's scent. You seem to have picked up the trail of an enormous creature.\n\nIts territory has been marked on the world map. Take the bait there with a caravan, place it on the ground and use it to lure the creature out.</RC_DesertWorm_SiteFoundText>
+  <RC_DesertWorm_MysteriousSound>Mysterious sound</RC_DesertWorm_MysteriousSound>
+  <RC_DesertWorm_BaitNeedsArena>Place the bait on the ground first.</RC_DesertWorm_BaitNeedsArena>
+  <RC_DesertWorm_BaitUsed>Movement beneath the sand</RC_DesertWorm_BaitUsed>
+  <RC_DesertWorm_BaitUsedText>The bait has caught the attention of something beneath the sand. The tremors are getting closer. In ten seconds, it will emerge somewhere in the dunes.</RC_DesertWorm_BaitUsedText>
+  <RC_DesertWorm_SummonPending>Something beneath the sand is already approaching.</RC_DesertWorm_SummonPending>
+  <RC_DesertWorm_AlreadyPresent>The desert scourge is already here.</RC_DesertWorm_AlreadyPresent>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HORG_Tale_Crimson.label>猩红之地</HORG_Tale_Crimson.label>
+  <HORG_Tale_Crimson.description>克苏鲁之脑留下的一段关于猩红之地的记忆，选中后点击「阅读」按钮查看</HORG_Tale_Crimson.description>
+  <HORG_Tale_BrainOfCthulhu.label>克苏鲁之脑</HORG_Tale_BrainOfCthulhu.label>
+  <HORG_Tale_BrainOfCthulhu.description>克苏鲁之脑被击败后留下的传颂之物</HORG_Tale_BrainOfCthulhu.description>
+  <HORG_Tale_Corruption.label>腐化之地</HORG_Tale_Corruption.label>
+  <HORG_Tale_Corruption.description>世界吞噬者留下的一段关于腐化之地的记忆，选中后点击「阅读」按钮查看</HORG_Tale_Corruption.description>
+  <HORG_Tale_EaterOfWorlds.label>世界吞噬者</HORG_Tale_EaterOfWorlds.label>
+  <HORG_Tale_EaterOfWorlds.description>世界吞噬者被击败后留下的传颂之物，选中后点击「阅读」按钮查看</HORG_Tale_EaterOfWorlds.description>
+  <RC_BrainRelic.label>克苏鲁之脑圣物</RC_BrainRelic.label>
+  <RC_BrainRelic.description>记录克苏鲁之脑被击败的纪念摆件</RC_BrainRelic.description>
+  <RC_EaterRelic.label>世界吞噬者圣物</RC_EaterRelic.label>
+  <RC_EaterRelic.description>记录世界吞噬者被击败的纪念摆件</RC_EaterRelic.description>
+  <RC_TissueSample.label>组织样本</RC_TissueSample.label>
+  <RC_TissueSample.description>取自克苏鲁之脑的纤维组织</RC_TissueSample.description>
+  <RC_ShadowScale.label>暗影鳞片</RC_ShadowScale.label>
+  <RC_ShadowScale.description>从世界吞噬者身上剥落的暗色鳞片</RC_ShadowScale.description>
+</LanguageData>

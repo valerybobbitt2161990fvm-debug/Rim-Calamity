@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SummonSlimeLabel>Summon slime ({0}/{1})</RC_SummonSlimeLabel>
+  <RC_SummonSlimeDescription>Summon a baby slime at your side. One minion slot is required. It follows you after you switch weapons and prioritizes your ordered attack target.</RC_SummonSlimeDescription>
+  <RC_DismissSummons>Dismiss summons ({0})</RC_DismissSummons>
+  <RC_DismissSummonsDescription>Release all minions belonging to this colonist and free their slots.</RC_DismissSummonsDescription>
+  <RC_SummonNoFreeSlot>No free minion slot. Wear capacity equipment or dismiss the current minions.</RC_SummonNoFreeSlot>
+  <RC_SummonUnavailable>The owner must be conscious, controllable, and present on this map.</RC_SummonUnavailable>
+  <RC_SummonCoolingDown>The staff is recovering.</RC_SummonCoolingDown>
+</LanguageData>

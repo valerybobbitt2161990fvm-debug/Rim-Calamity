@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_WormScarf</defName>
+    <label>worm scarf</label>
+    <description>A scarf woven from overlapping segments of the Eater of Worlds. It reduces the wearer's incoming injury damage by 17% after armor. It occupies the accessory layer.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/WormScarf_south</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+      <useWornGraphicMask>false</useWornGraphicMask>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Worm scarf</debugLabel>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <nodeClass>RimCalamity.PawnRenderNode_WormScarf</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_WormScarf</workerClass>
+          <texPath>RimCalamity/EvilRewards/WormScarf</texPath>
+          <baseLayer>58</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+</Defs>

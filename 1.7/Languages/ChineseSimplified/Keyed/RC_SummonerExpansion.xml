@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BewitchClaimFirst>需要先占领施法桌</RC_BewitchClaimFirst>
+  <RC_BewitchGain>获得施法桌祝福（召唤栏位+1）</RC_BewitchGain>
+  <RC_BewitchRemove>取消施法桌祝福（召唤栏位-1）</RC_BewitchRemove>
+</LanguageData>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_QueenBee</defName>
+    <label>queen bee</label>
+    <description>A memory of the queen and the settlements that once flourished around her hive. Select this item and click Read to open the tale it and unlock crafting bee grenades.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Tales/QueenBee</texPath>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_QueenBee</research>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ResearchProjectDef>
+    <defName>HORG_Research_QueenBee</defName>
+    <label>queen bee</label>
+    <description>Defeat the Queen Bee in the giant hive and read her lore to unlock crafting bee grenades.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>2.50</researchViewX>
+    <researchViewY>0.30</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_QueenBeeRelic</defName>
+    <label>queen bee relic</label>
+    <description>A gilded likeness of the giant hive's queen. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/QueenBee/Relic</texPath></graphicData>
+  </ThingDef>
+</Defs>

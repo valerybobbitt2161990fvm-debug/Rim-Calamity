@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="RC_StatigelSetBase" Abstract="True">
+    <hediffClass>RimCalamity.Hediff_StatigelArmorSet</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+
+  <HediffDef ParentName="RC_StatigelSetBase">
+    <defName>RC_StatigelMeleeSet</defName>
+    <label>statigel armor (warrior)</label>
+    <description>The complete statigel warrior set grants 14% more melee damage and 8% more move speed.</description>
+    <defaultLabelColor>(1,0.72,0.38)</defaultLabelColor>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>1.14</MeleeDamageFactor>
+          <MoveSpeed>1.08</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="RC_StatigelSetBase">
+    <defName>RC_StatigelRangedSet</defName>
+    <label>statigel armor (marksman)</label>
+    <description>The complete statigel marksman set grants 15% less aiming time and 8% more move speed.</description>
+    <defaultLabelColor>(0.38,0.89,0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.85</AimingDelayFactor>
+          <MoveSpeed>1.08</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="RC_StatigelSetBase">
+    <defName>RC_StatigelRogueSet</defName>
+    <label>statigel armor (rogue)</label>
+    <description>The complete statigel rogue set unlocks 100 base maximum rogue stealth and grants 12% more rogue weapon damage, 10% less aiming time and 8% more move speed.</description>
+    <defaultLabelColor>(0.84,0.50,0.98)</defaultLabelColor>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.90</AimingDelayFactor>
+          <MoveSpeed>1.08</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

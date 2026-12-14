@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_SlimeGodSpearCastBase" Abstract="True">
+    <thingClass>RimCalamity.SlimeGodSpearCast</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+  <ThingDef ParentName="RC_SlimeGodSpearCastBase">
+    <defName>RC_CrimulanGelPierce</defName>
+    <label>crimulan gel impalement</label>
+    <description>A trembling pool of crimson gel erupts into a cluster of spears.</description>
+    <modExtensions><li Class="RimCalamity.SlimeGodSpearSettings">
+      <count>3</count><splitCount>2</splitCount>
+      <warmupTicks>62</warmupTicks><staggerTicks>3</staggerTicks>
+      <reach>4.7</reach><splitReach>3.2</splitReach>
+      <radius>1.85</radius><splitRadius>1.2</splitRadius>
+      <damage>10</damage><splitDamage>6</splitDamage>
+    </li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_SlimeGodSpearCastBase">
+    <defName>RC_EbonianGelLanceCast</defName>
+    <label>forming ebonian gel lance</label>
+    <description>A lance of black gel hangs beside its guardian and turns toward its prey.</description>
+    <modExtensions><li Class="RimCalamity.SlimeGodSpearSettings">
+      <count>3</count><splitCount>3</splitCount>
+      <aimLockTicks>44</aimLockTicks><warmupTicks>60</warmupTicks><staggerTicks>6</staggerTicks>
+      <reach>2.8</reach><splitReach>1.7</splitReach>
+    </li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_EbonianGelLance</defName>
+    <label>ebonian gel lance</label>
+    <description>A long point of black gel launched by an Ebonian Paladin.</description>
+    <thingClass>RimCalamity.SlimeGodFlyingSpear</thingClass>
+    <graphicData>
+      <texPath>Developer/danmaku_orb_purple</texPath><graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Stab</damageDef><damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase><speed>25</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

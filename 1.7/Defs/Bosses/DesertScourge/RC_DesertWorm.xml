@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>HORG_DesertWormAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_DesertWorm" />
+  </ThinkTreeDef>
+  <ThinkTreeDef>
+    <defName>HORG_DesertWormConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority" />
+  </ThinkTreeDef>
+
+  <ThingDef Name="RC_DesertWormHitboxBase">
+    <defName>HORG_DesertWormHitbox</defName>
+    <label>desert scourge body segment</label>
+    <description>A segment of the desert scourge. Attacks against it damage the creature.</description>
+    <thingClass>RimCalamity.DesertWormHitbox</thingClass>
+    <category>Item</category>
+    <selectable>true</selectable>
+    <isAutoAttackableMapObject>true</isAutoAttackableMapObject>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <size>(3,3)</size>
+    <useHitPoints>false</useHitPoints>
+    <passability>Standable</passability>
+    <graphicData>
+      <texPath>Things/Pawn/DesertWorm/Body</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_DesertWormHitboxBase">
+    <defName>HORG_DesertWormMinionHitbox</defName>
+    <label>lesser desert scourge segment</label>
+    <size>(2,2)</size>
+  </ThingDef>
+
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>HORG_DesertWormRace</defName>
+    <label>desert scourge</label>
+    <description>An armored desert worm that roams the dunes and lunges at intruders with its mandibles.</description>
+    <thingClass>RimCalamity.DesertWorm</thingClass>
+    <statBases>
+      <MoveSpeed>7.5</MoveSpeed>
+      <ComfyTemperatureMin>-20</ComfyTemperatureMin>
+      <ComfyTemperatureMax>75</ComfyTemperatureMax>
+      <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      <LeatherAmount>0</LeatherAmount>
+      <MeatAmount>0</MeatAmount>
+      <Wildness>1</Wildness>
+    </statBases>
+    <race>
+      <body>BeetleLike</body>
+      <thinkTreeMain>HORG_DesertWormAI</thinkTreeMain>
+      <thinkTreeConstant>HORG_DesertWormConstant</thinkTreeConstant>
+      <fleshType>Insectoid</fleshType>
+      <bloodDef>Filth_BloodInsect</bloodDef>
+      <foodType>None</foodType>
+      <hasGenders>false</hasGenders>
+      <needsRest>false</needsRest>
+      <canBecomeShambler>false</canBecomeShambler>
+      <baseBodySize>2.0</baseBodySize>
+      <baseHealthScale>3.0</baseHealthScale>
+      <lifeExpectancy>80</lifeExpectancy>
+      <lifeStageAges>
+        <li><def>AnimalAdult</def><minAge>0</minAge></li>
+      </lifeStageAges>
+    </race>
+    <tools>
+      <li>
+        <label>mandibles</label>
+        <capacities><li>Bite</li></capacities>
+        <power>16</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>HORG_DesertWorm</defName>
+    <label>desert scourge</label>
+    <race>HORG_DesertWormRace</race>
+    <combatPower>180</combatPower>
+    <defaultFactionDef>Insect</defaultFactionDef>
+    <canArriveManhunter>false</canArriveManhunter>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <modExtensions>
+      <li Class="RimCalamity.DefModExtension_OldGodKind">
+      </li>
+    </modExtensions>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/Pawn/DesertWorm/Head</texPath>
+          <drawSize>(1.60,2.12)</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/Pawn/DesertWorm/Head</texPath>
+          <drawSize>(1.60,2.12)</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>HORG_DesertWormSandMissile</defName>
+    <label>sand blast</label>
+    <thingClass>RimCalamity.DesertSandMissile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/DesertWorm/Sandstone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(1,1,1,1)</color>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>11</speed>
+      <stoppingPower>0.2</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>HORG_DesertWormMinion</defName>
+    <label>lesser desert scourge</label>
+    <race>HORG_DesertWormRace</race>
+    <combatPower>80</combatPower>
+    <defaultFactionDef>Insect</defaultFactionDef>
+    <canArriveManhunter>false</canArriveManhunter>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <modExtensions>
+      <li Class="RimCalamity.DefModExtension_OldGodKind">
+      </li>
+    </modExtensions>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/Pawn/DesertWorm/Head</texPath>
+          <drawSize>(0.88,1.166)</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>Things/Pawn/DesertWorm/Head</texPath>
+          <drawSize>(0.88,1.166)</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>HORG_DesertWormBait</defName>
+    <label>scourge bait</label>
+    <description>Place this bait on the ground outside the dunes and choose Mysterious sound to discover the site without consuming it. At the dunes, scatter one portion to summon the scourge after ten seconds.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Kibble</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <Mass>0.5</Mass>
+      <MarketValue>30</MarketValue>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Flammability>1</Flammability>
+    </statBases>
+    <comps>
+      <li Class="RimCalamity.CompProperties_DesertWormUsable">
+        <useJob>UseItem</useJob>
+        <useLabel>Scatter scourge bait</useLabel>
+        <useDuration>1</useDuration>
+      </li>
+      <li Class="RimCalamity.CompProperties_DesertWormBait" />
+    </comps>
+  </ThingDef>
+  <RecipeDef>
+    <defName>HORG_MakeDesertWormBait</defName>
+    <label>make scourge bait</label>
+    <description>Mix 10 raw meat and 10 raw plant food into one portion of scourge bait.</description>
+    <jobString>Making scourge bait.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_DesertWormBait</workerClass>
+    <workAmount>450</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter><categories><li>MeatRaw</li></categories></filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter><categories><li>PlantFoodRaw</li></categories></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><categories><li>MeatRaw</li><li>PlantFoodRaw</li></categories></fixedIngredientFilter>
+    <products><HORG_DesertWormBait>1</HORG_DesertWormBait></products>
+  </RecipeDef>
+
+  <WorldObjectDef ParentName="Site">
+    <defName>HORG_DesertWormSite</defName>
+    <label>scourge dunes</label>
+    <description>A dry stretch of dunes where a great armored worm patrols.</description>
+    <worldObjectClass>RimCalamity.DesertWormSite</worldObjectClass>
+    <mapGenerator>HORG_DesertWormArena</mapGenerator>
+    <overrideMapSize>(80,1,80)</overrideMapSize>
+    <texture>Things/Pawn/DesertWorm/Head</texture>
+    <expandingIconTexture>Things/Pawn/DesertWorm/Head</expandingIconTexture>
+    <comps Inherit="False">
+      <li Class="WorldObjectCompProperties_FormCaravan" />
+      <li Class="WorldObjectCompProperties_EnterCooldown" />
+      <li Class="WorldObjectCompProperties_TimedDetectionRaids" />
+    </comps>
+  </WorldObjectDef>
+  <SitePartDef>
+    <defName>HORG_DesertWormSitePart</defName>
+    <label>scourge dunes</label>
+    <description>An expanse of sand and exposed sandstone.</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>Things/Pawn/DesertWorm/Head</siteTexture>
+    <expandingIconTexture>Things/Pawn/DesertWorm/Head</expandingIconTexture>
+    <minMapSize>(80,1,80)</minMapSize>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+  </SitePartDef>
+  <MapGeneratorDef>
+    <defName>HORG_DesertWormArena</defName>
+    <defaultUnderGridTerrain>Sand</defaultUnderGridTerrain>
+    <genSteps><li>ElevationFertility</li><li>HORG_DesertWormArenaFloor</li></genSteps>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>HORG_DesertWormArenaFloor</defName>
+    <order>10000</order>
+    <genStep Class="RimCalamity.GenStep_DesertWormArena" />
+  </GenStepDef>
+</Defs>

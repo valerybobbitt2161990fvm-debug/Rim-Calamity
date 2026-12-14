@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Starfury.label>星怒</RC_Starfury.label>
+  <RC_Starfury.description>向敌人挥剑时，若星辰已经就绪，会落下一颗流星</RC_Starfury.description>
+  <RC_Starfury.tools.0.label>剑锋</RC_Starfury.tools.0.label>
+  <RC_StarfuryFallingStar.label>落星</RC_StarfuryFallingStar.label>
+</LanguageData>

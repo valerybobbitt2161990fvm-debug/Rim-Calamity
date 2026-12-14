@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_ShinyRedBalloon.label>闪亮红气球</RC_ShinyRedBalloon.label>
+  <RC_ShinyRedBalloon.description>从天域箱中寻得的轻盈气球，佩戴后可进行气球跳跃</RC_ShinyRedBalloon.description>
+  <RC_FledglingWings.label>雏翼</RC_FledglingWings.label>
+  <RC_FledglingWings.description>从天域箱中寻得的一对小翅膀，佩戴后获得短程飞行</RC_FledglingWings.description>
+  <RC_BalloonFlyer.label>气球跳跃</RC_BalloonFlyer.label>
+  <RC_FledglingFlyer.label>短程飞行</RC_FledglingFlyer.label>
+</LanguageData>

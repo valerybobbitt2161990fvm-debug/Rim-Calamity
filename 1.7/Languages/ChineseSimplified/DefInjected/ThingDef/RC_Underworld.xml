@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_ObsidianBrickWall.label>黑曜石砖墙</RC_ObsidianBrickWall.label>
+  <RC_ObsidianBrickWall.description>黑曜石砖墙</RC_ObsidianBrickWall.description>
+  <RC_HellstoneBrickWall.label>狱石砖墙</RC_HellstoneBrickWall.label>
+  <RC_HellstoneBrickWall.description>狱石砖墙</RC_HellstoneBrickWall.description>
+  <RC_BrimstoneSlabWall.label>硫火石板墙</RC_BrimstoneSlabWall.label>
+  <RC_BrimstoneSlabWall.description>硫火石板墙</RC_BrimstoneSlabWall.description>
+  <RC_UnderworldRock.label>地狱岩层</RC_UnderworldRock.label>
+  <RC_UnderworldRock.description>地狱岩层</RC_UnderworldRock.description>
+  <RC_HellstoneDeposit.label>狱石矿脉</RC_HellstoneDeposit.label>
+  <RC_HellstoneDeposit.description>地狱岩层中的暗红色矿脉，矿石裂隙透出橙色的微光</RC_HellstoneDeposit.description>
+  <RC_HellstoneRaw.label>狱石</RC_HellstoneRaw.label>
+  <RC_HellstoneRaw.description>从地狱采出的暗红色矿物</RC_HellstoneRaw.description>
+  <RC_SpineTree.label>脊骨树</RC_SpineTree.label>
+  <RC_SpineTree.description>仿佛由脊椎和肋骨构成的苍白枯树，根部深扎在焦黑的硫火熔渣中</RC_SpineTree.description>
+  <RC_CinderBlossom.label>灰烬花丛</RC_CinderBlossom.label>
+  <RC_CinderBlossom.description>灰烬花丛</RC_CinderBlossom.description>
+  <RC_UnderworldHellforge.label>地狱熔炉</RC_UnderworldHellforge.label>
+  <RC_UnderworldHellforge.description>黑曜石炉膛内仍翻涌着橙红的火光，厚重的砖石承受着长久的炙烤</RC_UnderworldHellforge.description>
+  <RC_UnderworldAshenPillar.label>灰烬废墟残柱</RC_UnderworldAshenPillar.label>
+  <RC_UnderworldAshenPillar.description>带有暗红雕带的焦黑残柱，上端早已断裂</RC_UnderworldAshenPillar.description>
+  <RC_AshenChest.label>灰烬宝箱</RC_AshenChest.label>
+  <RC_AshenChest.description>灰烬宝箱</RC_AshenChest.description>
+  <RC_UnderworldShadowChest.label>暗影宝箱</RC_UnderworldShadowChest.label>
+  <RC_UnderworldShadowChest.description>暗影宝箱</RC_UnderworldShadowChest.description>
+  <RC_UnderworldLabCore.label>灾劫镀层核心</RC_UnderworldLabCore.label>
+  <RC_UnderworldLabCore.description>灾劫镀层核心</RC_UnderworldLabCore.description>
+  <RC_UnderworldLavaTank.label>熔岩储罐</RC_UnderworldLavaTank.label>
+  <RC_UnderworldLavaTank.description>熔岩储罐</RC_UnderworldLavaTank.description>
+  <RC_UnderworldDemonBrazier.label>恶魔火盆</RC_UnderworldDemonBrazier.label>
+  <RC_UnderworldDemonBrazier.description>恶魔火盆</RC_UnderworldDemonBrazier.description>
+  <RC_UnderworldObsidianTable.label>黑曜石桌</RC_UnderworldObsidianTable.label>
+  <RC_UnderworldObsidianTable.description>黑曜石桌</RC_UnderworldObsidianTable.description>
+  <RC_UnderworldObsidianChair.label>黑曜石椅</RC_UnderworldObsidianChair.label>
+  <RC_UnderworldObsidianChair.description>黑曜石椅</RC_UnderworldObsidianChair.description>
+  <RC_UnderworldLabTurret.label>休眠的实验室炮塔</RC_UnderworldLabTurret.label>
+  <RC_UnderworldLabTurret.description>休眠的实验室炮塔</RC_UnderworldLabTurret.description>
+  <RC_UnderworldLabArchive.label>地狱实验室安全箱</RC_UnderworldLabArchive.label>
+  <RC_UnderworldLabArchive.description>密封的嘉登安全箱</RC_UnderworldLabArchive.description>
+</LanguageData>

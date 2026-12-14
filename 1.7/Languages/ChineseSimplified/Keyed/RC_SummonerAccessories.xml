@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SummonLightLabel>召唤物照明</RC_SummonLightLabel>
+  <RC_SummonLightDesc>开启或关闭召唤物发出的淡绿色照明，不影响伤害加成或额外碎片的回收概率</RC_SummonLightDesc>
+  <RC_SummonJellySharedSlot>灵胶共享栏位（不叠加）：-{0}</RC_SummonJellySharedSlot>
+</LanguageData>

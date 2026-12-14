@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonPylon.label>地牢晶塔</RC_DungeonPylon.label>
+  <RC_DungeonPylon.description>激活后，殖民者就能前往地牢入口</RC_DungeonPylon.description>
+  <RC_DungeonPylon.portal.enteredLetterLabel>抵达地牢</RC_DungeonPylon.portal.enteredLetterLabel>
+  <RC_DungeonPylon.portal.enteredLetterText>探索队抵达了地牢，返程晶塔就在地牢入口外</RC_DungeonPylon.portal.enteredLetterText>
+  <RC_DungeonPylonExit.label>地牢返程晶塔</RC_DungeonPylonExit.label>
+  <RC_DungeonPylonExit.description>地牢返程晶塔</RC_DungeonPylonExit.description>
+</LanguageData>

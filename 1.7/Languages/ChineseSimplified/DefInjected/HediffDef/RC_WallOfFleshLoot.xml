@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RC_DemonHeartCapacity.label>恶魔之心：饰品栏位 +1</RC_DemonHeartCapacity.label>
+  <RC_DemonHeartCapacity.description>RC 饰品栏位上限永久提高 1 个，每人只能通过恶魔之心提升一次</RC_DemonHeartCapacity.description>
+  <RC_CarnageBleeding.label>重度出血</RC_CarnageBleeding.label>
+  <RC_CarnageBleeding.description>血腥屠戮造成的短暂持续损伤</RC_CarnageBleeding.description>
+  <RC_WallHellfire.label>狱火</RC_WallHellfire.label>
+  <RC_WallHellfire.description>爆破桶碎片造成的短暂持续灼烧</RC_WallHellfire.description>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonBlueBrickWall.label>地牢蓝砖墙</RC_DungeonBlueBrickWall.label>
+  <RC_DungeonBlueBrickWall.description>地牢蓝砖墙</RC_DungeonBlueBrickWall.description>
+  <RC_DungeonCrackedBrickWall.label>开裂的地牢砖</RC_DungeonCrackedBrickWall.label>
+  <RC_DungeonCrackedBrickWall.description>砖缝里的灰浆几乎落尽，几块泛白的砖已然松动，敲击它们也许能打开一条路</RC_DungeonCrackedBrickWall.description>
+  <RC_DungeonDoor.label>地牢廊门</RC_DungeonDoor.label>
+  <RC_DungeonDoor.description>地牢廊门</RC_DungeonDoor.description>
+  <RC_DungeonArchiveShelf.label>地牢藏书架</RC_DungeonArchiveShelf.label>
+  <RC_DungeonArchiveShelf.description>地牢藏书架</RC_DungeonArchiveShelf.description>
+  <RC_DungeonGoldChest.label>封闭的金箱</RC_DungeonGoldChest.label>
+  <RC_DungeonGoldChest.description>封闭的金箱</RC_DungeonGoldChest.description>
+  <RC_DungeonLamp.label>地牢火盆</RC_DungeonLamp.label>
+  <RC_DungeonLamp.description>地牢火盆</RC_DungeonLamp.description>
+  <RC_DungeonWeaponRack.label>地牢兵器架</RC_DungeonWeaponRack.label>
+  <RC_DungeonWeaponRack.description>地牢兵器架</RC_DungeonWeaponRack.description>
+  <RC_DungeonBars.label>地牢铁栅</RC_DungeonBars.label>
+  <RC_DungeonBars.description>地牢铁栅</RC_DungeonBars.description>
+  <RC_DungeonCrenel.label>地牢城垛</RC_DungeonCrenel.label>
+  <RC_DungeonCrenel.description>地牢城垛</RC_DungeonCrenel.description>
+  <RC_DungeonPot.label>地牢陶罐</RC_DungeonPot.label>
+  <RC_DungeonPot.description>地牢陶罐</RC_DungeonPot.description>
+  <RC_DungeonArchiveCandle.label>档案室蓝烛</RC_DungeonArchiveCandle.label>
+  <RC_DungeonArchiveCandle.description>档案室蓝烛</RC_DungeonArchiveCandle.description>
+</LanguageData>

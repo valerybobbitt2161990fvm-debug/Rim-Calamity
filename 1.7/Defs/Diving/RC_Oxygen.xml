@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>RC_OxygenAirStation</defName>
+    <label>underwater air station</label>
+    <description>A fixed air supply installed near a diving entrance. It restores oxygen within four tiles where the outlet is visible and cannot be moved or dismantled. The Sunken Sea laboratory restores oxygen under its own roof without an outlet; it is not a return-for-air destination.</description>
+    <thingClass>RimCalamity.OxygenAirStation</thingClass>
+    <category>Building</category><altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshOnly</drawerType><tickerType>Never</tickerType>
+    <graphicData><texPath>RimCalamity/Diving/AirStation</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.5,1.5)</drawSize></graphicData>
+    <size>(1,1)</size><rotatable>false</rotatable><selectable>true</selectable>
+    <useHitPoints>false</useHitPoints><destroyable>false</destroyable>
+    <passability>Standable</passability><fillPercent>0.15</fillPercent>
+    <statBases><Flammability>0</Flammability><Beauty>0</Beauty></statBases>
+    <building><deconstructible>false</deconstructible><isInert>true</isInert><isTargetable>false</isTargetable></building>
+  </ThingDef>
+  <JobDef>
+    <defName>RC_OxygenRecover</defName><driverClass>RimCalamity.JobDriver_OxygenRecover</driverClass>
+    <reportString>Restoring oxygen.</reportString><playerInterruptible>true</playerInterruptible>
+    <casualInterruptible>false</casualInterruptible><sleepCanInterrupt>false</sleepCanInterrupt>
+    <dropThingBeforeJob>false</dropThingBeforeJob><carryThingAfterJob>true</carryThingAfterJob>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+  </JobDef>
+  <HediffDef>
+    <defName>RC_OxygenDeprivation</defName><label>oxygen deprivation</label>
+    <description>A shortage of oxygen gradually impairs consciousness and movement. Without air it eventually becomes fatal. Returning to an air station or the surface restores oxygen and reverses this condition.</description>
+    <hediffClass>RimCalamity.Hediff_OxygenDeprivation</hediffClass><isBad>true</isBad>
+    <initialSeverity>0.0001</initialSeverity><maxSeverity>1</maxSeverity><lethalSeverity>1</lethalSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li><label>short of breath</label></li>
+      <li><minSeverity>0.25</minSeverity><label>dizzy</label><capMods><li><capacity>Consciousness</capacity><offset>-0.1</offset></li><li><capacity>Moving</capacity><offset>-0.1</offset></li></capMods></li>
+      <li><minSeverity>0.5</minSeverity><label>severe</label><capMods><li><capacity>Consciousness</capacity><offset>-0.35</offset></li><li><capacity>Moving</capacity><offset>-0.35</offset></li></capMods></li>
+      <li><minSeverity>0.75</minSeverity><label>critical</label><capMods><li><capacity>Consciousness</capacity><offset>-0.8</offset></li><li><capacity>Moving</capacity><offset>-0.6</offset></li></capMods></li>
+    </stages>
+  </HediffDef>
+</Defs>

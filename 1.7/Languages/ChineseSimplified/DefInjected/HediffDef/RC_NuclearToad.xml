@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_NuclearToadIrradiation.label>辐射灼伤</RC_NuclearToadIrradiation.label>
+  <RC_NuclearToadIrradiation.description>辐射黏液在十二秒内持续灼伤皮肤，再次命中会刷新持续时间</RC_NuclearToadIrradiation.description>
+</LanguageData>

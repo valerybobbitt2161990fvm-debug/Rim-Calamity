@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssAquaticUrchin.label>aquatic urchin</RC_AbyssAquaticUrchin.label>
+  <RC_AbyssAquaticUrchin.description>A neutral inhabitant of Abyss layer 1. It rests on the upper sea floor and only pricks its actual attacker within reach.</RC_AbyssAquaticUrchin.description>
+  <RC_AbyssBabyCannonballJellyfish.label>baby cannonball jellyfish</RC_AbyssBabyCannonballJellyfish.label>
+  <RC_AbyssBabyCannonballJellyfish.description>A neutral inhabitant of Abyss layer 1. This small jellyfish flees when hurt and cannot attack or explode.</RC_AbyssBabyCannonballJellyfish.description>
+  <RC_AbyssBoxJellyfish.label>box jellyfish</RC_AbyssBoxJellyfish.label>
+  <RC_AbyssBoxJellyfish.description>A neutral inhabitant of Abyss layer 1. It retaliates with a close venomous sting after being hurt.</RC_AbyssBoxJellyfish.description>
+  <RC_AbyssCannonballJellyfish.label>cannonball jellyfish</RC_AbyssCannonballJellyfish.label>
+  <RC_AbyssCannonballJellyfish.description>A neutral inhabitant of Abyss layer 1. It stings when attacked. A violent death leaves a one-second red warning, then a short burst directed only at its attacker.</RC_AbyssCannonballJellyfish.description>
+  <RC_AbyssMorayEel.label>moray eel</RC_AbyssMorayEel.label>
+  <RC_AbyssMorayEel.description>A neutral inhabitant of Abyss layer 1. When provoked it makes a brief, telegraphed lunge and venomous bite.</RC_AbyssMorayEel.description>
+  <RC_AbyssSlabCrab.label>slab crab</RC_AbyssSlabCrab.label>
+  <RC_AbyssSlabCrab.description>A neutral inhabitant of Abyss layer 1. Its closed shell cushions the first hit. It leaves cover and defends itself with slow pincers only after being attacked.</RC_AbyssSlabCrab.description>
+  <RC_AbyssSulflounder.label>sulflounder</RC_AbyssSulflounder.label>
+  <RC_AbyssSulflounder.description>A neutral inhabitant of Abyss layer 1. A camouflaged flatfish that flees when hurt. It does not deal contact damage.</RC_AbyssSulflounder.description>
+  <RC_AbyssToxicatfish.label>toxicatfish</RC_AbyssToxicatfish.label>
+  <RC_AbyssToxicatfish.description>A neutral inhabitant of Abyss layer 1. A neutral catfish that briefly pursues its attacker and uses a venomous bite.</RC_AbyssToxicatfish.description>
+  <RC_AbyssToxicMinnow.label>toxic minnow</RC_AbyssToxicMinnow.label>
+  <RC_AbyssToxicMinnow.description>A neutral inhabitant of Abyss layer 1 and 2. It never chases visitors. A close attacker can be bitten; after a violent death, its brief poison cloud only affects that attacker. When killed in layer 2: 1% chance to drop a bezoar.</RC_AbyssToxicMinnow.description>
+  <RC_AbyssCuttlefish.label>cuttlefish</RC_AbyssCuttlefish.label>
+  <RC_AbyssCuttlefish.description>A neutral inhabitant of Abyss layer 2. It blends into the seabed until provoked. Its defensive bite coats the attacker with ink, briefly reducing sight. When killed in layer 2: 1% blindfold, 10% ink bomb.</RC_AbyssCuttlefish.description>
+  <RC_AbyssLuminousCorvina.label>luminous corvina</RC_AbyssLuminousCorvina.label>
+  <RC_AbyssLuminousCorvina.description>A neutral inhabitant of Abyss layer 2. A softly glowing fish. It makes a short defensive rush when hurt, without calling innocent neighbours into combat. When killed in layer 2: drops 8-15 voidstone.</RC_AbyssLuminousCorvina.description>
+  <RC_AbyssLaserfish.label>laserfish</RC_AbyssLaserfish.label>
+  <RC_AbyssLaserfish.description>A neutral inhabitant of Abyss layer 2. It has no contact attack. After being hurt it charges a visible warning and shoots a laser at its attacker; walls and shields can stop the shot. When killed in layer 2: 50% chance to drop 1-2 mysterious circuitry.</RC_AbyssLaserfish.description>
+  <RC_AbyssOarfish.label>oarfish</RC_AbyssOarfish.label>
+  <RC_AbyssOarfish.description>A neutral inhabitant of Abyss layer 2. A rare large ribbon-shaped fish, with at most one naturally established individual in this Abyss. It bites only in self-defense.</RC_AbyssOarfish.description>
+  <RC_AbyssViperfish.label>viperfish</RC_AbyssViperfish.label>
+  <RC_AbyssViperfish.description>A neutral inhabitant of Abyss layer 2. Its long fangs deliver a short, telegraphed defensive dash toward the creature that hurt it. When killed in layer 2: 10% chance to drop a depth crusher.</RC_AbyssViperfish.description>
+</LanguageData>

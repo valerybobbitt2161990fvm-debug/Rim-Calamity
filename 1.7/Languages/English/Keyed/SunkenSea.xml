@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_Sea_Enter>Enter Sunken Sea</RC_Sea_Enter>
+  <RC_Sea_Cancel>Cancel transit</RC_Sea_Cancel>
+  <RC_Sea_Entering>Entering Sunken Sea</RC_Sea_Entering>
+  <RC_Sea_Return>Return to colony</RC_Sea_Return>
+  <RC_Sea_Returning>Returning to colony</RC_Sea_Returning>
+  <RC_Sea_Open>Passage open: {0}×{1} Sunken Sea. Preserved when you leave.</RC_Sea_Open>
+  <RC_Sea_Ready>Ready to begin a new expedition.</RC_Sea_Ready>
+  <RC_Sea_Cooldown>Recalibrating. Time remaining: {0}</RC_Sea_Cooldown>
+  <RC_Sea_Close>Close diving passage</RC_Sea_Close>
+  <RC_Sea_CloseDesc>Close this exploration area after evacuating people and cargo. Recalibration takes 24 hours. The next expedition creates a new area.</RC_Sea_CloseDesc>
+  <RC_Sea_CloseConfirm>Closing permanently deletes this Sunken Sea map and any remaining items or buildings. Bring back any supplies you want to keep first. Recalibration takes 24 hours before a fresh area can be opened. Close the passage?</RC_Sea_CloseConfirm>
+  <RC_Sea_PawnsRemain>People, prisoners, colony animals or mechs remain in the area. Bring them back first.</RC_Sea_PawnsRemain>
+  <RC_Sea_TransitBusy>A transit task is still active. Complete or cancel it first.</RC_Sea_TransitBusy>
+  <RC_Sea_Closed>The passage is closed. The exploration map is removed and 24-hour recalibration has begun.</RC_Sea_Closed>
+  <RC_Sea_CloseBeforeDismantle>Close the diving passage before dismantling the apparatus.</RC_Sea_CloseBeforeDismantle>
+</LanguageData>
+

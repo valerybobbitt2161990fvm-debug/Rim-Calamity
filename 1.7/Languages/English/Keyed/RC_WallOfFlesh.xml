@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Wof_Hover>Spanning the map, holding the center</RC_Wof_Hover>
+  <RC_Wof_Entry>Advancing toward the center</RC_Wof_Entry>
+  <RC_Wof_Health>Shared health: {0} / {1}</RC_Wof_Health>
+  <RC_Wof_Arrival>The Wall of Flesh is approaching.</RC_Wof_Arrival>
+  <RC_WofDoll_NeedGround>Place the voodoo doll on the ground, then have a colonist destroy it.</RC_WofDoll_NeedGround>
+  <RC_WofDoll_Already>A Wall of Flesh is already on this map.</RC_WofDoll_Already>
+  <RC_Wof_LetterSouls_Title>The ancient souls of light and dark have been released</RC_Wof_LetterSouls_Title>
+  <RC_Wof_LetterSouls_Text>The ancient souls of light and dark have been released.</RC_Wof_LetterSouls_Text>
+  <RC_Wof_LetterStar_Title>A star has fallen from the heavens</RC_Wof_LetterStar_Title>
+  <RC_Wof_LetterStar_Text>A star has fallen from the heavens.</RC_Wof_LetterStar_Text>
+  <RC_Wof_LetterWitness_Title>The nameless transcendent intelligence's creations have noticed your colony</RC_Wof_LetterWitness_Title>
+  <RC_Wof_LetterWitness_Text>The nameless transcendent intelligence's creations have noticed your colony.</RC_Wof_LetterWitness_Text>
+  <RC_Wof_Victory>The Wall of Flesh has fallen. This world has entered Hardmode.</RC_Wof_Victory>
+  <RC_WofDoll_NotUnderworld>The Wall of Flesh can only be summoned in the Underworld.</RC_WofDoll_NotUnderworld>
+</LanguageData>

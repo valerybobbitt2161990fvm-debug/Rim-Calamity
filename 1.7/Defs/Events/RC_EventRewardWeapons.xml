@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_Toxibow</defName><label>Toxibow</label>
+    <description>A slow toxic-arrow bow. Arrows deal 12 damage and splash 6 radiation damage within 1.2 cells. Flesh targets suffer eight seconds of irradiation (0.5 damage each second); repeated hits refresh it. The splash does not harm allies or structures. Crafted from 15 Acidwood and 12 Sulphuric Scales at a smithy.</description>
+    <graphicData><texPath>RimCalamity/EventRewards/Toxibow</texPath><drawSize>(0.476,1.3)</drawSize></graphicData>
+    <statBases><MarketValue>240</MarketValue><RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_ToxibowArrow</defaultProjectile><range>25</range><warmupTime>1.0</warmupTime><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Ranged</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_ParasiticScepter</defName><label>Parasitic Scepter</label>
+    <description>Fires three radioactive water leeches as an ordinary ranged weapon, without mana. Each deals 4 impact damage and latches onto flesh targets for three seconds, dealing 1 radiation damage per second. At most three leeches can attach to one target; new hits replace the oldest leech. Toxic resistance reduces the radiation damage. Crafted from 15 Acidwood and 12 Sulphuric Scales at a smithy.</description>
+    <graphicData><texPath>RimCalamity/EventRewards/ParasiticScepter</texPath><drawSize>1.2</drawSize></graphicData><equippedAngleOffset>45</equippedAngleOffset>
+    <statBases><MarketValue>260</MarketValue><RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_ParasiticLeechProjectile</defaultProjectile><range>22</range><warmupTime>0.8</warmupTime><burstShotCount>3</burstShotCount><ticksBetweenBurstShots>5</ticksBetweenBurstShots><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Ranged</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_Harpoon</defName><label>Harpoon</label>
+    <description>A chain-bound spear launcher. The spear deals 18 damage, pierces up to three targets and then retracts. Walls and maximum range also force a harmless return. Only one spear can be extended per wielder. Flesh targets suffer eight seconds of lingering bleeding, dealing 0.5 damage per second and suppressing natural healing. Goblin invaders have a 2% chance to drop it.</description>
+    <graphicData><texPath>RimCalamity/EventRewards/Harpoon</texPath><drawSize>(1.4,0.7)</drawSize></graphicData>
+    <statBases><MarketValue>330</MarketValue><Mass>3</Mass><RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>RimCalamity.Verb_Harpoon</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_HarpoonProjectile</defaultProjectile><range>23</range><warmupTime>0.8</warmupTime><soundCast>Bow_Large</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Ranged</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeapon">
+    <defName>RC_SpikyBall</defName><label>spiky balls</label><thingClass>RimCalamity.Thing_SpikyBalls</thingClass>
+    <description>Reusable throwable caltrops that are never consumed. Right-click a stack and choose Equip stack of spiky balls to carry it as one weapon. Each thrown ball remains for 80 seconds or seven enemy contacts, dealing 6 damage each time without slowing or stunning enemies. Allies are safe. Balls in the same cell replace each other; at most 64 remain on a map, and a target can be hit once every 0.75 seconds. Goblins drop 1–5 balls with a 5% chance.</description>
+    <stackLimit>75</stackLimit><techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><tradeability>None</tradeability><smeltable>false</smeltable><relicChance>0</relicChance>
+    <weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/><recipeMaker IsNull="True"/>
+    <graphicData><texPath>RimCalamity/EventRewards/SpikyBall</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.55</drawSize></graphicData>
+    <soundInteract>Interact_Grenade</soundInteract><weaponClasses><li>Ranged</li></weaponClasses><thingCategories><li>Grenades</li></thingCategories>
+    <statBases><MaxHitPoints>70</MaxHitPoints><Mass>0.12</Mass><MarketValue>4</MarketValue><RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown><AccuracyTouch>1</AccuracyTouch><AccuracyShort>1</AccuracyShort><AccuracyMedium>1</AccuracyMedium><AccuracyLong>1</AccuracyLong></statBases>
+    <verbs><li><verbClass>RimCalamity.Verb_SpikyBall</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_SpikyBallProjectile</defaultProjectile><range>12</range><warmupTime>0.6</warmupTime><soundCast>ThrowGrenade</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams><rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Ranged</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ToxibowArrow</defName><label>toxic arrow</label><thingClass>RimCalamity.ToxibowArrow</thingClass>
+    <graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.7,0.8,0.34)</color><drawSize>0.9</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>12</damageAmountBase><armorPenetrationBase>0.14</armorPenetrationBase><speed>25</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ParasiticLeechProjectile</defName><label>radioactive leech</label><thingClass>RimCalamity.ParasiticLeechProjectile</thingClass>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.56,0.72,0.2)</color><drawSize>(0.3,0.7)</drawSize></graphicData>
+    <projectile><damageDef>RC_BeaconRadiationDamage</damageDef><damageAmountBase>4</damageAmountBase><armorPenetrationBase>0.08</armorPenetrationBase><speed>23</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HarpoonProjectile</defName><label>chained harpoon</label><thingClass>RimCalamity.HarpoonProjectile</thingClass>
+    <graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.8,0.82,0.85)</color><drawSize>1.3</drawSize></graphicData>
+    <projectile><damageDef>RC_HarpoonImpact</damageDef><damageAmountBase>18</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>30</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SpikyBallProjectile</defName><label>thrown spiky ball</label><thingClass>RimCalamity.SpikyBallProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/EventRewards/SpikyBall</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.5</drawSize></graphicData>
+    <projectile><damageDef>RC_SpikyBallDamage</damageDef><damageAmountBase>0</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>15</speed><arcHeightFactor>0.3</arcHeightFactor></projectile>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_ParasiticLeechLatch</defName><label>attached water leeches</label><thingClass>RimCalamity.ParasiticLeechLatch</thingClass><category>Ethereal</category><altitudeLayer>Projectile</altitudeLayer><drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.56,0.72,0.2)</color><drawSize>0.4</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_SpikyBallField</defName><label>deployed spiky ball</label><thingClass>RimCalamity.SpikyBallField</thingClass><category>Ethereal</category><altitudeLayer>Item</altitudeLayer><drawerType>MapMeshAndRealTime</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable>
+    <graphicData><texPath>RimCalamity/EventRewards/SpikyBall</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.6</drawSize></graphicData>
+  </ThingDef>
+  <HediffDef><defName>RC_ToxibowIrradiated</defName><label>irradiated</label><description>Toxic-arrow radiation slowly damages flesh. Toxic resistance reduces the damage; repeated hits refresh the duration.</description><hediffClass>RimCalamity.Hediff_EventRewardAffliction</hediffClass><initialSeverity>1</initialSeverity><isBad>true</isBad><scenarioCanAdd>false</scenarioCanAdd></HediffDef>
+  <HediffDef><defName>RC_HarpoonBleeding</defName><label>harpoon bleeding</label><description>The harpoon wound prevents natural healing and deals lingering damage for eight seconds. Repeated hits refresh the duration.</description><hediffClass>RimCalamity.Hediff_EventRewardAffliction</hediffClass><initialSeverity>1</initialSeverity><isBad>true</isBad><scenarioCanAdd>false</scenarioCanAdd><stages><li><naturalHealingFactor>0</naturalHealingFactor></li></stages></HediffDef>
+  <HediffDef><defName>RC_HarpoonBleedInjury</defName><label>harpoon tear</label><description>A small tear left by the harpoon wound. It can be treated and heals normally once the lingering bleeding stops.</description><hediffClass>Hediff_Injury</hediffClass><isBad>true</isBad><tendable>true</tendable><injuryProps><painPerSeverity>0.006</painPerSeverity><bleedRate>0</bleedRate></injuryProps></HediffDef>
+  <DamageDef ParentName="Arrow"><defName>RC_HarpoonImpact</defName><label>harpoon</label><hediff>Stab</hediff><isRanged>true</isRanged><deathMessage>{0} was killed by a harpoon.</deathMessage></DamageDef>
+  <DamageDef><defName>RC_HarpoonBleedDamage</defName><label>harpoon bleeding</label><workerClass>DamageWorker_AddInjury</workerClass><hediff>RC_HarpoonBleedInjury</hediff><externalViolence>false</externalViolence><hasForcefulImpact>false</hasForcefulImpact><makesBlood>true</makesBlood><canInterruptJobs>false</canInterruptJobs><makesAnimalsFlee>false</makesAnimalsFlee><ignoreShields>true</ignoreShields><deathMessage>{0} bled out from a harpoon wound.</deathMessage></DamageDef>
+  <DamageDef><defName>RC_SpikyBallDamage</defName><label>spiky ball</label><workerClass>DamageWorker_AddInjury</workerClass><hediff>Stab</hediff><armorCategory>Sharp</armorCategory><externalViolence>true</externalViolence><hasForcefulImpact>false</hasForcefulImpact><makesBlood>true</makesBlood><canInterruptJobs>false</canInterruptJobs><makesAnimalsFlee>false</makesAnimalsFlee><deathMessage>{0} died from spiky ball wounds.</deathMessage></DamageDef>
+  <JobDef><defName>RC_EquipSpikyBallStack</defName><driverClass>RimCalamity.JobDriver_EquipSpikyBallStack</driverClass><reportString>Equipping a stack of spiky balls.</reportString></JobDef>
+  <RecipeDef>
+    <defName>RC_MakeToxibow</defName><label>make Toxibow</label><description>Make a Toxibow from 15 Acidwood and 12 Sulphuric Scales.</description><jobString>Making Toxibow.</jobString><workAmount>5000</workAmount><workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>RC_Acidwood</li></thingDefs></filter><count>15</count></li><li><filter><thingDefs><li>RC_SulphuricScale</li></thingDefs></filter><count>12</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_Acidwood</li><li>RC_SulphuricScale</li></thingDefs></fixedIngredientFilter><products><RC_Toxibow>1</RC_Toxibow></products><skillRequirements><Crafting>4</Crafting></skillRequirements><recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_MakeParasiticScepter</defName><label>make Parasitic Scepter</label><description>Make a Parasitic Scepter from 15 Acidwood and 12 Sulphuric Scales.</description><jobString>Making Parasitic Scepter.</jobString><workAmount>5000</workAmount><workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>RC_Acidwood</li></thingDefs></filter><count>15</count></li><li><filter><thingDefs><li>RC_SulphuricScale</li></thingDefs></filter><count>12</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_Acidwood</li><li>RC_SulphuricScale</li></thingDefs></fixedIngredientFilter><products><RC_ParasiticScepter>1</RC_ParasiticScepter></products><skillRequirements><Crafting>4</Crafting></skillRequirements><recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+</Defs>

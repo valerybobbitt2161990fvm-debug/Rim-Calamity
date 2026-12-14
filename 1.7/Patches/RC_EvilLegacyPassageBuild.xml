@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[@Name="RC_EvilPassageBase"]/researchPrerequisites</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RC_CrimsonPassage"]/portal/enteredLetterText</xpath>
+    <value><enteredLetterText>赤红的岩层在入口前分出一道道支洞，矿物藏在洞壁里，深处传来沉闷的搏动声</enteredLetterText></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RC_CorruptionPassage"]/portal/enteredLetterText</xpath>
+    <value><enteredLetterText>幽暗的裂隙向前延伸，横向洞道穿过黑檀岩层，紫色矿脉和静默的暗影珠等待着探索者</enteredLetterText></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Beenade.label>蜜蜂手雷</RC_Beenade.label>
+  <RC_Beenade.description>装有蜂蜜和蜜蜂的手雷，放出的三只小蜜蜂会在短时间内蜇刺附近的敌对目标</RC_Beenade.description>
+  <RC_Beenade.verbs.0.label>投掷蜜蜂手雷</RC_Beenade.verbs.0.label>
+  <RC_BeenadeProjectile.label>蜜蜂手雷</RC_BeenadeProjectile.label>
+  <RC_BeenadeBee.label>手雷蜜蜂</RC_BeenadeBee.label>
+  <RC_BeenadeBee.description>从蜜蜂手雷中飞出的小蜜蜂，它会帮投掷者攻击敌对目标</RC_BeenadeBee.description>
+  <RC_BeenadeBee.tools.0.label>蜂刺</RC_BeenadeBee.tools.0.label>
+</LanguageData>

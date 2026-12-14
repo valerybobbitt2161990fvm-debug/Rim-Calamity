@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RottenBrain.label>腐烂之脑</RC_RottenBrain.label>
+  <RC_RottenBrain.description>被敌人击伤时，在攻击者附近召唤一只沼泽之眼，持续5秒，它每秒向范围内的一名敌人降下暗影雨，并在造成伤害时施加脑腐，冷却12秒</RC_RottenBrain.description>
+  <RC_RottenBrainSwampEye.label>沼泽之眼</RC_RottenBrainSwampEye.label>
+</LanguageData>

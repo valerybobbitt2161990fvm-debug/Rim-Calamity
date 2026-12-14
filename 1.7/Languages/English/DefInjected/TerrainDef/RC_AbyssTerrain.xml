@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssUpperBed.label>sulphuric depths seabed</RC_AbyssUpperBed.label>
+  <RC_AbyssUpperBed.description>A submerged passage through the first layer of the Abyss. Expeditions can traverse this seabed.</RC_AbyssUpperBed.description>
+  <RC_AbyssLowerBed.label>murky abyss seabed</RC_AbyssLowerBed.label>
+  <RC_AbyssLowerBed.description>A dark submerged passage through the second layer of the Abyss. Expeditions can traverse this seabed.</RC_AbyssLowerBed.description>
+  <RC_AbyssUpperShelf.label>submerged shale shelf</RC_AbyssUpperShelf.label>
+  <RC_AbyssUpperShelf.description>Silt gathered against the fractured ledges of the Sulphuric Depths.</RC_AbyssUpperShelf.description>
+  <RC_AbyssLowerShelf.label>submerged abyss gravel shelf</RC_AbyssLowerShelf.label>
+  <RC_AbyssLowerShelf.description>Coarse dark sediment gathered against the ledges of the Murky Waters.</RC_AbyssLowerShelf.description>
+  <RC_AbyssShaleFloor.label>sulphurous shale bedrock</RC_AbyssShaleFloor.label>
+  <RC_AbyssShaleFloor.description>Muted grey-olive stone beneath the upper Abyss.</RC_AbyssShaleFloor.description>
+  <RC_AbyssGravelFloor.label>abyss gravel bedrock</RC_AbyssGravelFloor.label>
+  <RC_AbyssGravelFloor.description>Dense blue-grey stone beneath the Murky Waters.</RC_AbyssGravelFloor.description>
+</LanguageData>

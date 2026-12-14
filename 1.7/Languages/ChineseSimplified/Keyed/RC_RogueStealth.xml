@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RogueStealthReady>潜伏打击就绪 · 低仇恨隐匿</RC_RogueStealthReady>
+  <RC_RogueStealthCharging>充能中 {0}%</RC_RogueStealthCharging>
+  <RC_RogueStealthStrikeText>潜伏打击!</RC_RogueStealthStrikeText>
+  <RC_RogueStealthHediffTip>激活套装：{0}\n当前潜伏值：{1} / {2}（{3}）\n潜伏回复：站立 {4}/秒 · 移动 {5}/秒（回复倍率 {6}）\n满潜伏打击：专属特殊攻击 + 伤害 ×{7} · 穿甲 +{8} · 命中率 +25%（仅随最大潜伏值提高，回复速度不降伤）\n仇恨减免：潜伏越高敌方越难优先集火该殖民者，满潜伏大幅降低仇恨</RC_RogueStealthHediffTip>
+  <RC_RogueStealthBarTip>{0} 的潜伏值：{1} / {2}（{3}）\n满潜伏打击：专属特殊攻击 + 伤害 ×{4} · 穿甲 +{5} · 命中率 +25%\n回复速度：站立 {6}/秒 · 移动 {7}/秒</RC_RogueStealthBarTip>
+  <RC_RogueHoldStealthLabel>潜伏蓄力</RC_RogueHoldStealthLabel>
+  <RC_RogueHoldStealthDesc>开启后，盗贼武器会等到潜伏满再打出潜伏打击，关闭则正常攻击</RC_RogueHoldStealthDesc>
+</LanguageData>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_UnderworldBurningSphere.label>燃烧球</RC_UnderworldBurningSphere.label>
+  <RC_UnderworldDemonScythe.label>恶魔镰刀</RC_UnderworldDemonScythe.label>
+  <RC_UnderworldBrimstoneDart.label>硫火飞镖</RC_UnderworldBrimstoneDart.label>
+
+  <RC_Hellbat.label>地狱蝙蝠</RC_Hellbat.label>
+  <RC_Hellbat.description>盘踞地狱上空的全敌对蝙蝠，会高速扑击闯入者</RC_Hellbat.description>
+
+  <RC_FireImp.label>火焰小鬼</RC_FireImp.label>
+  <RC_FireImp.description>地狱中的全敌对施法魔物，会发射穿墙燃烧球并瞬移闪避</RC_FireImp.description>
+
+  <RC_UnderworldDemon.label>恶魔</RC_UnderworldDemon.label>
+  <RC_UnderworldDemon.description>在岩浆湖上空盘旋的地狱恶魔，会凝聚三把恶魔镰刀依次射出</RC_UnderworldDemon.description>
+
+  <RC_VoodooDemon.label>巫毒恶魔</RC_VoodooDemon.label>
+  <RC_VoodooDemon.description>爪下倒拎着向导巫毒娃娃的稀有恶魔，击败必定掉落娃娃</RC_VoodooDemon.description>
+
+  <RC_BoneSerpent.label>骨蛇</RC_BoneSerpent.label>
+  <RC_BoneSerpent.description>穿行于灰烬与岩浆的白骨巨蛇，会高速突袭闯入者</RC_BoneSerpent.description>
+
+  <RC_SoulSlurper.label>噬魂者</RC_SoulSlurper.label>
+  <RC_SoulSlurper.description>游荡在硫火之崖的暗曜构装魔物，会发射硫火飞镖并近身猛撞</RC_SoulSlurper.description>
+
+  <RC_DespairStone.label>绝望之石</RC_DespairStone.label>
+  <RC_DespairStone.description>盘踞硫火之崖的厚重石轮怪，会高速翻滚弹跳冲撞闯入者并附加硫磺火</RC_DespairStone.description>
+
+  <RC_Scryllar.label>斯克瑞拉</RC_Scryllar.label>
+  <RC_Scryllar.description>徘徊在硫火之崖的猩红斗篷翼灵，无视地形与岩浆俯冲挥斩，受创后进入暴走疾冲</RC_Scryllar.description>
+
+  <RC_HeatSpirit.label>热能之灵</RC_HeatSpirit.label>
+  <RC_HeatSpirit.description>拖曳着炽烈硫火彗尾的高速焦骸，血量偏低但扑击迅猛，命中会附加硫磺火</RC_HeatSpirit.description>
+
+  <RC_CalamityEye.label>灾厄眼</RC_CalamityEye.label>
+  <RC_CalamityEye.description>身披暗曜石护爪的硫火魔眼，在空中划弧冲撞闯入者，半血以下会显著加速</RC_CalamityEye.description>
+
+  <RC_Hellbat.tools.0.label>炼狱打击</RC_Hellbat.tools.0.label>
+  <RC_FireImp.tools.0.label>炼狱打击</RC_FireImp.tools.0.label>
+  <RC_UnderworldDemon.tools.0.label>炼狱打击</RC_UnderworldDemon.tools.0.label>
+  <RC_VoodooDemon.tools.0.label>炼狱打击</RC_VoodooDemon.tools.0.label>
+  <RC_BoneSerpent.tools.0.label>炼狱打击</RC_BoneSerpent.tools.0.label>
+  <RC_SoulSlurper.tools.0.label>炼狱打击</RC_SoulSlurper.tools.0.label>
+  <RC_DespairStone.tools.0.label>炼狱打击</RC_DespairStone.tools.0.label>
+  <RC_Scryllar.tools.0.label>炼狱打击</RC_Scryllar.tools.0.label>
+  <RC_HeatSpirit.tools.0.label>炼狱打击</RC_HeatSpirit.tools.0.label>
+  <RC_CalamityEye.tools.0.label>炼狱打击</RC_CalamityEye.tools.0.label>
+</LanguageData>

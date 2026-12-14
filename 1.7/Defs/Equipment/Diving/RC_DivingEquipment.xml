@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_DivingHelmet</defName>
+    <label>diving helmet</label>
+    <description>A sealed brass diving helmet. Uses one accessory slot and can be worn alongside headgear. It does not provide head armor. Reduces oxygen consumption in the Sunken Sea and Abyss to one third. Diving equipment breathing bonuses do not stack. Made at the Tinkerer’s Workshop.</description>
+    <thingClass>Apparel</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/DivingHelmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>1.8</Mass>
+      <MarketValue>180</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <smeltable>false</smeltable>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>0.3333333</oxygenUseFactor>
+        <underwaterMoveFactor>1</underwaterMoveFactor>
+        <lightRadius>0</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_Flipper</defName>
+    <label>flippers</label>
+    <description>Reinforced swimming fins. Increases movement speed by 18% in submerged parts of the Sunken Sea and Abyss. Does not supply oxygen. Uses one accessory slot. Movement bonuses from its diving upgrades do not stack.</description>
+    <thingClass>Apparel</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/Flipper</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <MarketValue>70</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>1</oxygenUseFactor>
+        <underwaterMoveFactor>1.18</underwaterMoveFactor>
+        <lightRadius>0</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_DivingGear</defName>
+    <label>diving gear</label>
+    <description>Combines a diving helmet and flippers into one accessory. Reduces underwater oxygen consumption to one third and increases underwater movement by 18%. Combines the two components into a single accessory slot. Same-family effects do not stack.</description>
+    <thingClass>Apparel</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/DivingGear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>1.4</Mass>
+      <MarketValue>260</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>0.3333333</oxygenUseFactor>
+        <underwaterMoveFactor>1.18</underwaterMoveFactor>
+        <lightRadius>0</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_JellyfishNecklace</defName>
+    <label>jellyfish necklace</label>
+    <description>A prism-lit jellyfish charm. Provides three tiles of local light in submerged parts of the Sunken Sea and Abyss. Uses one accessory slot. Does not change oxygen consumption or remove environmental darkness.</description>
+    <thingClass>RimCalamity.Apparel_DivingLight</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/JellyfishNecklace</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>0.3</Mass>
+      <MarketValue>120</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>1</oxygenUseFactor>
+        <underwaterMoveFactor>1</underwaterMoveFactor>
+        <lightRadius>3</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_JellyfishDivingGear</defName>
+    <label>jellyfish diving gear</label>
+    <description>Combines diving gear and a jellyfish necklace. Underwater: oxygen consumption is reduced to one third, movement is increased by 18%, and local light reaches 4.5 tiles. Uses one accessory slot; same-family effects do not stack.</description>
+    <thingClass>RimCalamity.Apparel_DivingLight</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/JellyfishDivingGear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>1.6</Mass>
+      <MarketValue>420</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>0.3333333</oxygenUseFactor>
+        <underwaterMoveFactor>1.18</underwaterMoveFactor>
+        <lightRadius>4.5</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_OceanCrest</defName>
+    <label>ocean crest</label>
+    <description>A crest recovered from the Desert Scourge. After standing still underwater for two seconds, restores 1.5% oxygen per second in the Sunken Sea; in the Abyss it instead halves ongoing oxygen consumption. Underwater mining speed +15%. Uses one accessory slot.</description>
+    <thingClass>Apparel</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/OceanCrest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>0.3</Mass>
+      <MarketValue>350</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>1</oxygenUseFactor>
+        <underwaterMoveFactor>1</underwaterMoveFactor>
+        <lightRadius>0</lightRadius>
+        <oceanCrest>true</oceanCrest>
+        <depthsCharm>false</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_DepthsCharm</defName>
+    <label>depths charm</label>
+    <description>A charm sealed in an ancient chest in the second layer of the Abyss. Halves the progression of oxygen-starvation harm in the Abyss, buying time to retreat or rescue a companion. Does not supply oxygen or cancel environmental darkness. Uses one accessory slot.</description>
+    <thingClass>Apparel</thingClass>
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <texPath>RimCalamity/Diving/DepthsCharm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>0.3</Mass>
+      <MarketValue>380</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>1</oxygenUseFactor>
+        <underwaterMoveFactor>1</underwaterMoveFactor>
+        <lightRadius>0</lightRadius>
+        <oceanCrest>false</oceanCrest>
+        <depthsCharm>true</depthsCharm>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

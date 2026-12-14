@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SlimeGodArrived>史莱姆之神降临</RC_SlimeGodArrived>
+  <RC_SlimeGodArrivalText>史莱姆之神回应了淤泥的呼唤</RC_SlimeGodArrivalText>
+  <RC_SlimeGodVictory>两尊圣卫已被击溃，史莱姆之神的核心从残余的凝胶中升起，消失在远处</RC_SlimeGodVictory>
+  <RC_SlimeGodWithdraws>失去了追击的目标，史莱姆之神带着它的守卫撤走了</RC_SlimeGodWithdraws>
+  <RC_SlimeGodBossBar>史莱姆之神</RC_SlimeGodBossBar>
+  <RC_OverloadedSludgeNeedColonist>需要由同一地图上的殖民者使用</RC_OverloadedSludgeNeedColonist>
+  <RC_OverloadedSludgeAlreadyActive>史莱姆之神已出现</RC_OverloadedSludgeAlreadyActive>
+  <RC_OverloadedSludgeNoSpace>附近没有足够的空间供双圣卫现身</RC_OverloadedSludgeNoSpace>
+</LanguageData>

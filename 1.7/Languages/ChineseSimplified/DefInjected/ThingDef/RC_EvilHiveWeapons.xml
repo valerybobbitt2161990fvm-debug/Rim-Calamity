@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_PerfectDark.label>完美黑暗</RC_PerfectDark.label>
+  <RC_PerfectDark.description>一把被腐巢意志侵染的剑，剑锋会引发脑腐，持剑者也可以瞄准视野内的敌人，挥出一颗短距离追踪的暗影球</RC_PerfectDark.description>
+  <RC_PerfectDark.tools.0.label>剑锋</RC_PerfectDark.tools.0.label>
+  <RC_PerfectDarkOrb.label>暗影球</RC_PerfectDarkOrb.label>
+  <RC_VeinBurster.label>静脉爆裂</RC_VeinBurster.label>
+  <RC_VeinBurster.description>一把从血肉宿主巢穴里扯出的剑，剑锋会使敌人的血液灼烧，持剑者也可以挥出一团猩红血球，让它在撞击时或落地片刻后炸开</RC_VeinBurster.description>
+  <RC_VeinBurster.tools.0.label>剑锋</RC_VeinBurster.tools.0.label>
+  <RC_VeinBursterBloodBall.label>猩红血球</RC_VeinBursterBloodBall.label>
+</LanguageData>

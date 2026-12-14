@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SparkSprayer.label>spark sprayer</RC_SparkSprayer.label>
+  <RC_SparkSprayer.description>A compact gel-fed sprayer that fires three small sparks in a rapid burst. Each spark inflicts light burns and can continue through creatures, igniting flammable targets along its path. Walls and shields stop the sparks. Gel is used during construction; no separate ammunition is required.</RC_SparkSprayer.description>
+  <RC_SparkSprayer.tools.0.label>grip</RC_SparkSprayer.tools.0.label>
+  <RC_GelSpark.label>gel spark</RC_GelSpark.label>
+</LanguageData>

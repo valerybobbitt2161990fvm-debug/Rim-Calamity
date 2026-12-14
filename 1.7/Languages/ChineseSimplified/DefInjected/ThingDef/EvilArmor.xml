@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_CrimsonHelmet.label>猩红头盔</RC_CrimsonHelmet.label>
+  <RC_CrimsonHelmet.description>一件由猩红鳞片层层叠合而成的猩红头盔\n\n每件猩红装备使攻击伤害提高3%，穿齐三件后，伤口自然愈合速度提高50%</RC_CrimsonHelmet.description>
+  <RC_CrimsonScalemail.label>猩红胸甲</RC_CrimsonScalemail.label>
+  <RC_CrimsonScalemail.description>一件由猩红鳞片层层叠合而成的胸甲\n\n每件猩红装备使攻击伤害提高3%，穿齐三件后，伤口自然愈合速度提高50%</RC_CrimsonScalemail.description>
+  <RC_CrimsonGreaves.label>猩红护腿</RC_CrimsonGreaves.label>
+  <RC_CrimsonGreaves.description>一件由猩红鳞片层层叠合而成的猩红护腿，\n\n每件猩红装备使攻击伤害提高3%，穿齐套装后，伤口自然愈合速度提高50%</RC_CrimsonGreaves.description>
+  <RC_ShadowHelmet.label>暗影头盔</RC_ShadowHelmet.label>
+  <RC_ShadowHelmet.description>暗影鳞片制成的头盔</RC_ShadowHelmet.description>
+  <RC_ShadowScalemail.label>暗影胸甲</RC_ShadowScalemail.label>
+  <RC_ShadowScalemail.description>暗影鳞片制成的胸甲</RC_ShadowScalemail.description>
+  <RC_ShadowGreaves.label>暗影护腿</RC_ShadowGreaves.label>
+  <RC_ShadowGreaves.description>暗影鳞片制成的护腿</RC_ShadowGreaves.description>
+</LanguageData>

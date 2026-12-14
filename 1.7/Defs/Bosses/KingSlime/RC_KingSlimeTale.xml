@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_KingSlime</defName>
+    <label>king slime</label>
+    <description>A floating fragment of blue gel left behind by King Slime. A distant account lingers within it. Select this item and click Read to open the tale.</description>
+    <graphicData>
+      <texPath>Things/Tales/KingSlime</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases><MarketValue>0</MarketValue></statBases>
+    <tradeability>None</tradeability>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_KingSlime</research>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

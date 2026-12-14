@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_LivingMahoganyTree</defName>
+    <label>giant living mahogany</label>
+    <description>This immense mahogany towers over the jungle canopy. A hollow between its buttress roots leads to a giant bee hive below. Select a colonist and right-click the trunk to go down.</description>
+    <thingClass>RimCalamity.LivingMahoganyPortal</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/Jungle/LivingMahoganyTree</texPath>
+      <drawSize>(20,20)</drawSize>
+      <drawOffset>(0,0,6)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <size>(5,3)</size>
+    <rotatable>false</rotatable>
+    <passability>Impassable</passability>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>false</destroyable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+    </building>
+    <portal>
+      <pocketMapGenerator>RC_LivingBeeHiveMap</pocketMapGenerator>
+      <pocketMapSize>120</pocketMapSize>
+      <exitDef>RC_LivingBeeHiveExit</exitDef>
+    </portal>
+  </ThingDef>
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_LivingBeeHiveExit</defName>
+    <label>mahogany root passage</label>
+    <description>The trunk hollow opens between the roots of the giant living mahogany on the jungle surface.</description>
+    <thingClass>RimCalamity.LivingBeeHiveExit</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/Jungle/Hive/RootExit</texPath>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <portal />
+  </ThingDef>
+</Defs>

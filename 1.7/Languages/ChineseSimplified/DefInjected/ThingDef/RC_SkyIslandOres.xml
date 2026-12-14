@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_UnenchantedAerialiteOreRock.label>未注魔的天蓝矿</RC_UnenchantedAerialiteOreRock.label>
+  <RC_UnenchantedAerialiteOreRock.description>埋在空岛里的棕黄色矿脉，矿脉尚未注魔</RC_UnenchantedAerialiteOreRock.description>
+  <RC_AerialiteOreRock.label>天蓝矿脉</RC_AerialiteOreRock.label>
+  <RC_AerialiteOreRock.description>开采可获得天蓝矿</RC_AerialiteOreRock.description>
+  <RC_AerialiteOre.label>天蓝矿</RC_AerialiteOre.label>
+  <RC_AerialiteOre.description>从重新注魔的空岛矿脉中开采出的轻质青蓝色矿石</RC_AerialiteOre.description>
+</LanguageData>

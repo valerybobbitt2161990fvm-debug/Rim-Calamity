@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>RC_WulfrumChargeEffect</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RC_WulfrumCharge.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RC_WulfrumCharge.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>SrcAlpha</blendSrcFactor>
+      <blendDstFactor>OneMinusSrcAlpha</blendDstFactor>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3050</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+</Defs>

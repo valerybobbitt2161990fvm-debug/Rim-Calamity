@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>RC_CrimsonRodCloud</defName>
+    <label>blood cloud</label>
+    <thingClass>RimCalamity.CrimsonRodCloud</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <graphicData>
+      <texPath>RimCalamity/Weapons/CrimsonRodCloud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1.8,0.9)</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

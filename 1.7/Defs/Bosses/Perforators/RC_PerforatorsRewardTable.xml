@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_Perforators</defName>
+    <drops>
+      <li><item>HORG_Tale_PerforatorHive</item></li>
+      <li><item>RC_PerforatorHiveRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_BloodyWormTooth</item></li>
+      <li><item>RC_VeinBurster</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

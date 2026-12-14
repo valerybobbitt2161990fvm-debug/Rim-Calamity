@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_HellbatKind.label>地狱蝙蝠</RC_HellbatKind.label>
+  <RC_FireImpKind.label>火焰小鬼</RC_FireImpKind.label>
+  <RC_UnderworldDemonKind.label>恶魔</RC_UnderworldDemonKind.label>
+  <RC_VoodooDemonKind.label>巫毒恶魔</RC_VoodooDemonKind.label>
+  <RC_BoneSerpentKind.label>骨蛇</RC_BoneSerpentKind.label>
+  <RC_SoulSlurperKind.label>噬魂者</RC_SoulSlurperKind.label>
+  <RC_DespairStoneKind.label>绝望之石</RC_DespairStoneKind.label>
+  <RC_ScryllarKind.label>斯克瑞拉</RC_ScryllarKind.label>
+  <RC_HeatSpiritKind.label>热能之灵</RC_HeatSpiritKind.label>
+  <RC_CalamityEyeKind.label>灾厄眼</RC_CalamityEyeKind.label>
+</LanguageData>

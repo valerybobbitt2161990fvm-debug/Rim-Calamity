@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_ObsidianOutlawHat</defName>
+    <label>obsidian outlawhat</label>
+    <description>Part of the obsidian summoner outfit. The complete outfit provides 3 minion slots, +30% minion damage, +15% whip damage, +15% whip speed and +30% whip range, including individual piece bonuses.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/ObsidianHat_Item</texPath>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>180</MarketValue>
+      <Mass>0.6</Mass>
+      <WorkToMake>3000</WorkToMake>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>RimCalamity/SummonerExpansion/ObsidianHat</wornGraphicPath>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonDamageFactor>0.08</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <costList>
+      <BlocksSlate>15</BlocksSlate>
+      <Cloth>10</Cloth>
+      <RC_ShadowScale>5</RC_ShadowScale>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_ObsidianLongcoat</defName>
+    <label>obsidian longcoat</label>
+    <description>Part of the obsidian summoner outfit. The complete outfit provides 3 minion slots, +30% minion damage, +15% whip damage, +15% whip speed and +30% whip range, including individual piece bonuses.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/ObsidianCoat_Item</texPath>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>280</MarketValue>
+      <Mass>1.8</Mass>
+      <WorkToMake>5000</WorkToMake>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>14</Insulation_Cold>
+      <Insulation_Heat>22</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>Torso</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Obsidian Longcoat</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Body</workerClass>
+          <texPath>RimCalamity/SummonerExpansion/ObsidianCoat</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>24</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonCapacity>1</RC_SummonCapacity>
+    </equippedStatOffsets>
+    <costList>
+      <BlocksSlate>25</BlocksSlate>
+      <Cloth>20</Cloth>
+      <RC_ShadowScale>10</RC_ShadowScale>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_ObsidianPants</defName>
+    <label>obsidian pants</label>
+    <description>Part of the obsidian summoner outfit. The complete outfit provides 3 minion slots, +30% minion damage, +15% whip damage, +15% whip speed and +30% whip range, including individual piece bonuses.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/ObsidianPants_Item</texPath>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>200</MarketValue>
+      <Mass>1</Mass>
+      <WorkToMake>3600</WorkToMake>
+      <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Obsidian Pants</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_AerialiteGreaves</workerClass>
+          <texPath>RimCalamity/SummonerExpansion/ObsidianPants</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>21.5</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonDamageFactor>0.07</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <costList>
+      <BlocksSlate>20</BlocksSlate>
+      <Cloth>15</Cloth>
+      <RC_ShadowScale>5</RC_ShadowScale>
+    </costList>
+  </ThingDef>
+  <RimCalamity.Framework.Equipment.EquipmentSetDef>
+    <defName>RC_ObsidianSummonerSet</defName>
+    <label>黑曜石套装</label>
+    <description>黑曜石套装</description>
+    <requiredApparel>
+      <li>RC_ObsidianOutlawHat</li>
+      <li>RC_ObsidianLongcoat</li>
+      <li>RC_ObsidianPants</li>
+    </requiredApparel>
+    <statOffsets>
+      <RC_SummonCapacity>1</RC_SummonCapacity>
+      <RC_SummonDamageFactor>0.15</RC_SummonDamageFactor>
+      <RC_WhipDamageFactor>0.15</RC_WhipDamageFactor>
+      <RC_WhipSpeedFactor>0.15</RC_WhipSpeedFactor>
+      <RC_WhipRangeFactor>0.3</RC_WhipRangeFactor>
+    </statOffsets>
+    <statusHediff>RC_ObsidianSummonerSetStatus</statusHediff>
+  </RimCalamity.Framework.Equipment.EquipmentSetDef>
+  <HediffDef>
+    <defName>RC_ObsidianSummonerSetStatus</defName>
+    <label>obsidian summoner set</label>
+    <description>All three obsidian summoner pieces are worn.\n\nSummon capacity: +1\nSummon damage factor: +15%\nWhip damage factor: +15%\nWhip speed factor: +15%\nWhip range factor: +30%</description>
+    <hediffClass>RimCalamity.Framework.Equipment.Hediff_EquipmentSetReadout</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+</Defs>

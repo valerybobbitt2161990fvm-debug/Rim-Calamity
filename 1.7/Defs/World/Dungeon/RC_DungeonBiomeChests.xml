@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_DungeonBiomeChestBase" ParentName="CrateBase" Abstract="True">
+    <thingClass>RimCalamity.DungeonBiomeChest</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <fillPercent>0.4</fillPercent>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.32,1.22)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases><MaxHitPoints>220</MaxHitPoints><Flammability>0</Flammability><Beauty>4</Beauty></statBases>
+    <building><claimable>false</claimable><deconstructible>false</deconstructible></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef Name="RC_DungeonBiomeKeyBase" ParentName="ResourceBase" Abstract="True">
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/Dungeon/BiomeKey</texPath>
+      <drawSize>0.78</drawSize>
+    </graphicData>
+    <statBases><Mass>0.08</Mass><MaxHitPoints>105</MaxHitPoints><MarketValue>100</MarketValue><Flammability>0</Flammability></statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeability>None</tradeability>
+    <stackLimit>10</stackLimit>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonGoldKey</defName>
+    <label>golden key</label>
+    <description>A small gold key found on the stone floors of the Dungeon. Its teeth fit the locks on the Dungeon's golden chests. The key is consumed when used.</description>
+    <graphicData><color>(246,198,69)</color></graphicData>
+  </ThingDef>
+  <JobDef>
+    <defName>RC_UnlockDungeonChest</defName>
+    <driverClass>RimCalamity.JobDriver_UnlockDungeonChest</driverClass>
+    <reportString>opening TargetA.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonJungleChest</defName>
+    <label>jungle chest</label>
+    <description>Vines wrap around the broad green lid. A tooth-shaped clasp protects the lock.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/JungleChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonJungleKey</key>
+        <signatureReward>RC_PiranhaGun</signatureReward>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonJungleKey</defName>
+    <label>jungle key</label>
+    <description>A key for the jungle chest in the Dungeon. These keys appear on the Dungeon floors when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(120,205,98)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonCorruptionChest</defName>
+    <label>corruption chest</label>
+    <description>Dark scales overlap around the purple lid. The narrow gap between them resembles a mouth.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/CorruptionChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonCorruptionKey</key>
+        <signatureReward>RC_ScourgeOfTheCorruptor</signatureReward>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonCorruptionKey</defName>
+    <label>corruption key</label>
+    <description>A key for the corruption chest in the Dungeon. These keys appear on the Dungeon floors when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(166,117,230)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonCrimsonChest</defName>
+    <label>crimson chest</label>
+    <description>Red plates gather around the lock like a rib cage. A dull pulse stirs beneath them.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/CrimsonChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonCrimsonKey</key>
+        <signatureReward>RC_VampireKnives</signatureReward>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonCrimsonKey</defName>
+    <label>crimson key</label>
+    <description>A key for the crimson chest in the Dungeon. These keys appear on the Dungeon floors when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(243,100,102)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonHallowedChest</defName>
+    <label>hallowed chest</label>
+    <description>Pale metal and gold surround a prism clasp. Light splits into bands across the lid.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/HallowedChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonHallowedKey</key>
+        <signatureReward>RC_RainbowGun</signatureReward>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonHallowedKey</defName>
+    <label>hallowed key</label>
+    <description>A key for the hallowed chest in the Dungeon. These keys appear on the Dungeon floors when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(240,199,101)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonIceChest</defName>
+    <label>ice chest</label>
+    <description>Ridges of blue ice frame a lock that stays cold long after a hand leaves it.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/IceChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonFrozenKey</key>
+        <retired>true</retired>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonFrozenKey</defName>
+    <label>frozen key</label>
+    <description>A key for the ice chest in the Dungeon. Its curse lifts when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(134,218,250)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonDesertChest</defName>
+    <label>desert chest</label>
+    <description>Wind-worn sandstone plates and tarnished metal guard the lock beneath its heavy lid.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/DesertChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <key>RC_DungeonDesertKey</key>
+        <retired>true</retired>
+        <gold>4~10</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeKeyBase">
+    <defName>RC_DungeonDesertKey</defName>
+    <label>desert key</label>
+    <description>A key for the desert chest in the Dungeon. Its curse lifts when Plantera falls. Opening the chest consumes one key.</description>
+    <graphicData><color>(232,168,96)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_DungeonBiomeChestBase">
+    <defName>RC_DungeonAstralChest</defName>
+    <label>astral chest</label>
+    <description>Blue and amber light flicker along the seam. The lid has no keyhole: it is bound to Astrum Aureus.</description>
+    <graphicData><texPath>RimCalamity/Dungeon/AstralChest</texPath></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.DungeonChestProperties">
+        <signatureReward>RC_HeavenfallenStardisk</signatureReward>
+        <gold>12~30</gold>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

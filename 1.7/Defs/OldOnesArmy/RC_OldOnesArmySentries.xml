@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_FlameburstRod</defName><label>flameburst rod</label><description>Fires fireballs that damage enemies around their impact. Uses one personal sentry slot outside the event, lasts ten minutes, and requires the first Old One's Army victory. During the event, each deployment costs 10 shared Etherian mana and uses the shared four-tower limit instead. Unequipped whip: damage reduced by 75%.</description>
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><tradeability>None</tradeability>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/FlameburstRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.25,0.42)</drawSize></graphicData>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Mass>0.8</Mass><MarketValue>200</MarketValue></statBases>
+    <recipeMaker IsNull="True"/><tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_FlameburstSentryDefinition</sentry></li><li Class="RimCalamity.OldOnesArmySentryPolicy"/></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_FlameburstTower</defName><label>flameburst sentry</label><description>Fires fireballs that damage enemies around their impact. Select to dismiss.</description>
+    <thingClass>RimCalamity.OldOnesArmySentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/FlameburstTower</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.OldOnesArmySentrySettings"><kind>Flameburst</kind><damage>12</damage><cooldownTicks>90</cooldownTicks><areaRadius>1.25</areaRadius><armorPenetration>0.08</armorPenetration><projectile>RC_OOAFlameburstShot</projectile></li></modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_FlameburstSentryDefinition</defName><label>flameburst sentry</label><description>Fires fireballs that damage enemies around their impact.</description><thingDef>RC_FlameburstTower</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>12</attackRange><requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_BallistaRod</defName><label>ballista rod</label><description>Fires straight bolts that pierce up to three enemies. Uses one personal sentry slot outside the event, lasts ten minutes, and requires the first Old One's Army victory. During the event, each deployment costs 10 shared Etherian mana and uses the shared four-tower limit instead. Unequipped whip: damage reduced by 75%.</description>
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><tradeability>None</tradeability>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/BallistaRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.25,0.42)</drawSize></graphicData>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Mass>0.8</Mass><MarketValue>200</MarketValue></statBases>
+    <recipeMaker IsNull="True"/><tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_BallistaSentryDefinition</sentry></li><li Class="RimCalamity.OldOnesArmySentryPolicy"/></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_BallistaTower</defName><label>ballista sentry</label><description>Fires straight bolts that pierce up to three enemies. Select to dismiss.</description>
+    <thingClass>RimCalamity.OldOnesArmySentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/BallistaTower</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.OldOnesArmySentrySettings"><kind>Ballista</kind><damage>20</damage><cooldownTicks>180</cooldownTicks><areaRadius>0</areaRadius><armorPenetration>0.15</armorPenetration><projectile>RC_OOABallistaShot</projectile></li></modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_BallistaSentryDefinition</defName><label>ballista sentry</label><description>Fires straight bolts that pierce up to three enemies.</description><thingDef>RC_BallistaTower</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>16</attackRange><requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_ExplosiveTrapRod</defName><label>explosive trap rod</label><description>Triggers when an enemy approaches, damages nearby enemies, then rearms. Uses one personal sentry slot outside the event, lasts ten minutes, and requires the first Old One's Army victory. During the event, each deployment costs 10 shared Etherian mana and uses the shared four-tower limit instead. Unequipped whip: damage reduced by 75%.</description>
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><tradeability>None</tradeability>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/ExplosiveTrapRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.25,0.42)</drawSize></graphicData>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Mass>0.8</Mass><MarketValue>200</MarketValue></statBases>
+    <recipeMaker IsNull="True"/><tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_ExplosiveTrapSentryDefinition</sentry></li><li Class="RimCalamity.OldOnesArmySentryPolicy"/></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_ExplosiveTrapTower</defName><label>explosive trap sentry</label><description>Triggers when an enemy approaches, damages nearby enemies, then rearms. Select to dismiss.</description>
+    <thingClass>RimCalamity.OldOnesArmySentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/ExplosiveTrapTower</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.9</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.OldOnesArmySentrySettings"><kind>ExplosiveTrap</kind><damage>18</damage><cooldownTicks>150</cooldownTicks><areaRadius>2.3</areaRadius><armorPenetration>0.08</armorPenetration></li></modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_ExplosiveTrapSentryDefinition</defName><label>explosive trap sentry</label><description>Triggers when an enemy approaches, damages nearby enemies, then rearms.</description><thingDef>RC_ExplosiveTrapTower</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>1.4</attackRange><requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_LightningAuraRod</defName><label>lightning aura rod</label><description>Periodically shocks enemies within its radius. Uses one personal sentry slot outside the event, lasts ten minutes, and requires the first Old One's Army victory. During the event, each deployment costs 10 shared Etherian mana and uses the shared four-tower limit instead. Unequipped whip: damage reduced by 75%.</description>
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><tradeability>None</tradeability>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/LightningAuraRod</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.25,0.42)</drawSize></graphicData>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Mass>0.8</Mass><MarketValue>200</MarketValue></statBases>
+    <recipeMaker IsNull="True"/><tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_LightningAuraSentryDefinition</sentry></li><li Class="RimCalamity.OldOnesArmySentryPolicy"/></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_LightningAuraTower</defName><label>lightning aura sentry</label><description>Periodically shocks enemies within its radius. Select to dismiss.</description>
+    <thingClass>RimCalamity.OldOnesArmySentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/LightningAuraTower</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.OldOnesArmySentrySettings"><kind>LightningAura</kind><damage>4</damage><cooldownTicks>45</cooldownTicks><areaRadius>3.2</areaRadius><armorPenetration>0.08</armorPenetration></li></modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_LightningAuraSentryDefinition</defName><label>lightning aura sentry</label><description>Periodically shocks enemies within its radius.</description><thingDef>RC_LightningAuraTower</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>3.2</attackRange><requireDeploymentLineOfSight>true</requireDeploymentLineOfSight>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_OOAFlameburstShot</defName><label>flameburst shot</label><thingClass>RimCalamity.OldOnesArmyShot</thingClass><graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><projectile><damageDef>Burn</damageDef><damageAmountBase>12</damageAmountBase><speed>15</speed></projectile></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_OOABallistaShot</defName><label>ballista shot</label><thingClass>RimCalamity.OldOnesArmyShot</thingClass><graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><projectile><damageDef>Stab</damageDef><damageAmountBase>20</damageAmountBase><speed>24</speed></projectile></ThingDef>
+</Defs>

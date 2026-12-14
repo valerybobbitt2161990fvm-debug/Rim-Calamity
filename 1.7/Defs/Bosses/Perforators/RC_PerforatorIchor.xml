@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_PerforatorIchorGlob</defName>
+    <label>ichor glob</label>
+    <thingClass>RimCalamity.PerforatorIchorGlob</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/EvilCaverns/PerforatorIchorGlob</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>11.666667</speed>
+      <arcHeightFactor>2.2</arcHeightFactor>
+      <shadowSize>0.4</shadowSize>
+    </projectile>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_PerforatorIchorPool</defName>
+    <label>ichor puddle</label>
+    <thingClass>RimCalamity.PerforatorIchorPool</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Filth</altitudeLayer>
+    <passability>Standable</passability>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <graphicData>
+      <texPath>RimCalamity/EvilCaverns/PerforatorIchorGlob</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SummonCompanionLabel>召唤{0}（{1}/{2}）</RC_SummonCompanionLabel>
+  <RC_SummonCompanionDescription>召唤一只随从，跟随主人，优先攻击主人指定或鞭子标记的敌人</RC_SummonCompanionDescription>
+  <RC_DeploySentry>部署{0}（{1}/{2}）</RC_DeploySentry>
+  <RC_DeploySentryDesc>选择{0}格内可见的空地部署，持续{1}秒，使用独立哨兵栏位，满额后替换最旧的哨兵，离开地图时收回</RC_DeploySentryDesc>
+  <RC_SentryInspect>主人：{0}
+剩余时间：{1}秒</RC_SentryInspect>
+  <RC_DismissThisSentry>收回此哨兵</RC_DismissThisSentry>
+  <RC_DismissThisSentryDesc>收回此哨兵，释放它占用的哨兵栏位</RC_DismissThisSentryDesc>
+  <RC_SentryNoCapacity>没有可用的哨兵栏位上限</RC_SentryNoCapacity>
+  <RC_DismissSentries>收回哨兵（{0}）</RC_DismissSentries>
+  <RC_DismissSentriesDesc>收回该殖民者的全部哨兵</RC_DismissSentriesDesc>
+  <RC_DroidSupportMode>机器人支援模式</RC_DroidSupportMode>
+  <RC_DroidSupportModeDesc>将自己的全部钨钢机器人切换为攻击或支援，支援时停止射击，在3格内提供护甲与治疗</RC_DroidSupportModeDesc>
+  <RC_StarGuardMode>脆海星护卫模式</RC_StarGuardMode>
+  <RC_StarGuardModeDesc>将自己的全部脆海星切换为冲刺攻击或环绕护卫，护卫时近距离提供护甲，接触伤害翻倍</RC_StarGuardModeDesc>
+</LanguageData>

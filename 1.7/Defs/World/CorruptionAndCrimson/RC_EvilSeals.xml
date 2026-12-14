@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_EvilSealBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>RimCalamity.EvilCavernSeal</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(1,1)</size><rotatable>false</rotatable><selectable>true</selectable>
+    <useHitPoints>true</useHitPoints><altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability><fillPercent>0.2</fillPercent>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>60</MaxHitPoints><Flammability>0</Flammability><Beauty>-5</Beauty></statBases>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType><drawSize>1.4</drawSize></graphicData>
+    <building><isInert>true</isInert><claimable>false</claimable><deconstructible>false</deconstructible></building>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>TriggerObject</useJob><useLabel>砸碎 {0_label}（第三个将召唤 Boss）</useLabel><useDuration>120</useDuration></li>
+      <li Class="RimCalamity.CompProperties_BreakEvilSeal"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSealBase">
+    <defName>RC_CrimsonHeart</defName><label>猩红之心</label>
+    <description>在猩红洞窟中搏动的心脏，可让殖民者砸碎</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CrimsonHeart</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(255,68,92,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSealBase">
+    <defName>RC_ShadowOrb</defName><label>暗影珠</label>
+    <description>深埋于腐化洞窟的暗紫色球体</description>
+    <graphicData><texPath>RimCalamity/EvilCaverns/ShadowOrb</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(172,96,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

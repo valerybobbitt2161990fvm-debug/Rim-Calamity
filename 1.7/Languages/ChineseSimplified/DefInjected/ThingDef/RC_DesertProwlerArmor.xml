@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DesertProwlerHat.label>沙漠巡游者帽</RC_DesertProwlerHat.label>
+  <RC_DesertProwlerHat.description>缀有暗红羽饰的荒漠宽檐帽与防沙面巾，轻便耐热，适合前期盗贼开荒使用\n\n穿戴完整沙漠巡游者套装：解锁盗贼潜伏机制（基础最大潜伏值50，满潜伏打击额外获得+12%护甲穿透），并提高5%盗贼武器伤害</RC_DesertProwlerHat.description>
+  <RC_DesertProwlerShirt.label>沙漠巡游者衫</RC_DesertProwlerShirt.label>
+  <RC_DesertProwlerShirt.description>由多层防风披肩与皮革束带缝制而成的荒漠盗贼上衣，兼顾遮阳与灵活机动\n\n穿戴完整沙漠巡游者套装：解锁盗贼潜伏机制（基础最大潜伏值50，满潜伏打击额外获得+12%护甲穿透），并提高5%盗贼武器伤害</RC_DesertProwlerShirt.description>
+  <RC_DesertProwlerPants.label>沙漠巡游者裤</RC_DesertProwlerPants.label>
+  <RC_DesertProwlerPants.description>布料与皮革加固缝制的荒漠长裤，便于在炎热沙地中潜行穿行\n\n穿戴完整沙漠巡游者套装：解锁盗贼潜伏机制（基础最大潜伏值50，满潜伏打击额外获得+12%护甲穿透），并提高5%盗贼武器伤害</RC_DesertProwlerPants.description>
+</LanguageData>

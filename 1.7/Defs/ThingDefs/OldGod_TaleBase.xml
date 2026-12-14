@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+      ==================== 传颂之物通用模板 ====================
+
+      每个旧神一篇，击败后掉在尸体旁，右键「阅读」弹出正文
+
+      新加一篇只需要：
+
+        <ThingDef ParentName="OldGod_TaleBase">
+            <defName>XX_OldGodTale</defName>
+            <label>旧神的名字</label>              ← label 直接用 boss 的名字
+            <description>...</description>
+            <graphicData>...</graphicData>         ← 图标由画师出
+        </ThingDef>
+
+      正文写在种族 mod 的语言文件里，Keyed 键默认 <defName>_Tale
+      （要换键就在 comp 里写 <taleKey>）
+    -->
+  <ThingDef Abstract="True" Name="OldGod_TaleBase">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <altitudeLayer>Item</altitudeLayer>
+    <thingCategories>
+      <li>HORG_Tales</li>
+    </thingCategories>
+    <selectable>true</selectable>
+    <stackLimit>75</stackLimit>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- 烧不烂也打不碎：传颂之物是概念性的掉落，
+             玩家不该因为一场火灾把整篇传说丢掉 -->
+    <useHitPoints>false</useHitPoints>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>false</burnableByRecipe>
+    <statBases>
+      <Mass>0.5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <comps>
+      <li Class="RimCalamity.CompProperties_ReadableTale" />
+    </comps>
+    <alwaysHaulable>true</alwaysHaulable>
+    <modExtensions>
+      <li Class="RimCalamity.TaleProtectionExtension" />
+    </modExtensions>
+  </ThingDef>
+</Defs>

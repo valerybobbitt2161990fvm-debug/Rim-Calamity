@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SummonSlimeLabel>召唤小史莱姆（{0}/{1}）</RC_SummonSlimeLabel>
+  <RC_SummonSlimeDescription>在身旁召唤一只小史莱姆，占用一个召唤栏位，优先攻击指定的敌人</RC_SummonSlimeDescription>
+  <RC_DismissSummons>收回召唤物（{0}）</RC_DismissSummons>
+  <RC_DismissSummonsDescription>收回这名殖民者的所有召唤物，释放召唤栏位</RC_DismissSummonsDescription>
+  <RC_SummonNoFreeSlot>召唤栏位已满，请穿戴增加栏位的装备，或先收回现有召唤物</RC_SummonNoFreeSlot>
+  <RC_SummonUnavailable>主人需要位于地图内且能够正常行动</RC_SummonUnavailable>
+  <RC_SummonCoolingDown>法杖正在恢复</RC_SummonCoolingDown>
+</LanguageData>

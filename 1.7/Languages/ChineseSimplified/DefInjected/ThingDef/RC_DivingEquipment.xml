@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DivingHelmet.label>潜水头盔</RC_DivingHelmet.label>
+  <RC_DivingHelmet.description>密封的黄铜潜水头盔，在沉沦之海与深渊中的耗氧降低至三分之一，与上位饰品效果不叠加</RC_DivingHelmet.description>
+  <RC_Flipper.label>脚蹼</RC_Flipper.label>
+  <RC_Flipper.description>在沉沦之海与深渊的水下区域移动速度提高18%，与上位饰品效果不叠加</RC_Flipper.description>
+  <RC_DivingGear.label>潜水装备</RC_DivingGear.label>
+  <RC_DivingGear.description>水下耗氧降低至三分之一，移动速度提高18%，与下位饰品效果不叠加</RC_DivingGear.description>
+  <RC_JellyfishNecklace.label>水母项链</RC_JellyfishNecklace.label>
+  <RC_JellyfishNecklace.description>在沉沦之海与深渊水下区域提供3格局部照明</RC_JellyfishNecklace.description>
+  <RC_JellyfishDivingGear.label>水母潜水装备</RC_JellyfishDivingGear.label>
+  <RC_JellyfishDivingGear.description>水下耗氧降低至三分之一，移动速度提高18%，提供4.5格局部照明，与下位饰品效果不叠加</RC_JellyfishDivingGear.description>
+  <RC_OceanCrest.label>海洋纹章</RC_OceanCrest.label>
+  <RC_OceanCrest.description>沙漠灾虫掉落的海洋纹章，水下静止2秒后，在沉沦之海每秒恢复1.5%氧气；在深渊将持续耗氧减半，水下采矿速度提高15%</RC_OceanCrest.description>
+  <RC_DepthsCharm.label>深渊咒符</RC_DepthsCharm.label>
+  <RC_DepthsCharm.description>封存在深渊第二层远古宝箱中的咒符，在深渊中将缺氧恶化速度减半</RC_DepthsCharm.description>
+</LanguageData>

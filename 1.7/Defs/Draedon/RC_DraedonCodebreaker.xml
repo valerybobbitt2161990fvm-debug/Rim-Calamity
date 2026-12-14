@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_DraedonCodebreakerBase</defName>
+    <label>Draedon codebreaker base</label>
+    <description>A modular station for deciphering Draedon's schematics. Select a colonist and right-click the base to install each successive module. Connect the upgraded station to the power grid. The Planetoid schematic costs 50 power cells to decrypt and the Jungle schematic costs 95.</description>
+    <thingClass>RimCalamity.Building_DraedonCodebreaker</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/CodebreakerBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <!-- Shared 256x384 stage canvas. The chassis stays on the same ground baseline. -->
+      <drawSize>(2.4,3.6)</drawSize>
+      <drawOffset>(0,0,0.75)</drawOffset>
+    </graphicData>
+    <uiIconPath>RimCalamity/DraedonLab/CodebreakerBaseIcon</uiIconPath>
+    <designationCategory>RC_Architect</designationCategory>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <tickerType>Normal</tickerType>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <RC_DubiousPlating>6</RC_DubiousPlating>
+      <RC_MysteriousCircuitry>4</RC_MysteriousCircuitry>
+    </costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>120</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>loaded cells</fuelLabel>
+        <fuelGizmoLabel>power cells</fuelGizmoLabel>
+        <outOfFuelMessage>needs Draedon power cells</outOfFuelMessage>
+        <fuelFilter><thingDefs><li>RC_DraedonPowerCell</li></thingDefs></fuelFilter>
+        <fuelIconPath>RimCalamity/DraedonLab/PowerCell</fuelIconPath>
+        <fuelCapacity>1000</fuelCapacity>
+        <targetFuelLevelConfigurable>true</targetFuelLevelConfigurable>
+        <initialConfigurableTargetFuelLevel>50</initialConfigurableTargetFuelLevel>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <initialAllowAutoRefuel>true</initialAllowAutoRefuel>
+        <showFuelGizmo>true</showFuelGizmo>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DraedonDecryptionComputer</defName>
+    <label>decryption computer</label>
+    <description>A basic computer for Draedon's codebreaker base. Select a colonist and right-click the base to have them install it. A powered base with this computer and 50 power cells can decrypt the Planetoid schematic.</description>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/DecryptionComputer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.85,0.85)</drawSize>
+    </graphicData>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <MarketValue>110</MarketValue>
+      <Mass>1.0</Mass>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DraedonPowerCell</defName>
+    <label>Draedon power cell</label>
+    <description>A sealed energy cartridge that powers the codebreaker's decryption cycle.</description>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/PowerCell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <stackLimit>75</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <MarketValue>5</MarketValue>
+      <Mass>0.10</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_MakeDraedonDecryptionComputer</defName>
+    <label>assemble decryption computer</label>
+    <description>Build a decryption computer that can be installed on a Draedon codebreaker base.</description>
+    <jobString>Assembling a decryption computer.</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements><Crafting>4</Crafting></skillRequirements>
+    <researchPrerequisite>RC_Research_SunkenSeaSchematic</researchPrerequisite>
+    <recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>RC_DubiousPlating</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>RC_MysteriousCircuitry</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>ComponentIndustrial</li><li>RC_DubiousPlating</li><li>RC_MysteriousCircuitry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><RC_DraedonDecryptionComputer>1</RC_DraedonDecryptionComputer></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RC_MakeDraedonPowerCells</defName>
+    <label>assemble Draedon power cells ×5</label>
+    <description>Assemble five energy cartridges from steel and salvaged lab parts.</description>
+    <jobString>Assembling Draedon power cells.</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements><Crafting>4</Crafting></skillRequirements>
+    <researchPrerequisite>RC_Research_SunkenSeaSchematic</researchPrerequisite>
+    <recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>RC_DubiousPlating</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RC_MysteriousCircuitry</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>RC_DubiousPlating</li><li>RC_MysteriousCircuitry</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><RC_DraedonPowerCell>5</RC_DraedonPowerCell></products>
+  </RecipeDef>
+
+  <JobDef>
+    <defName>RC_InstallDraedonDecryptionComputer</defName>
+    <driverClass>RimCalamity.JobDriver_InstallDraedonDecryptionComputer</driverClass>
+    <reportString>installing a decryption computer on TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+
+  <JobDef>
+    <defName>RC_DecryptPlanetoidSchematic</defName>
+    <driverClass>RimCalamity.JobDriver_DecryptDraedonSchematic</driverClass>
+    <reportString>decrypting the Planetoid schematic at TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+
+  <JobDef>
+    <defName>RC_TakeDraedonPowerCells</defName>
+    <driverClass>RimCalamity.JobDriver_TakeDraedonPowerCells</driverClass>
+    <reportString>collecting power cells from TargetA.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <neverShowWeapon>true</neverShowWeapon>
+  </JobDef>
+
+  <ResearchProjectDef>
+    <defName>RC_Research_PlanetoidSchematic</defName>
+    <label>Draedon schematic: Planetoid</label>
+    <description>Read the Sunken Sea schematic, then assemble a decryption computer and install it on a Draedon codebreaker base. Recover the encrypted Planetoid schematic from the low-orbit laboratory and decrypt it at the powered station with 50 power cells to unlock the long-range sensor array.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.35</researchViewX>
+    <researchViewY>4.6</researchViewY>
+    <prerequisites><li>RC_Research_SunkenSeaSchematic</li></prerequisites>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension"/></modExtensions>
+  </ResearchProjectDef>
+</Defs>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef>
+    <defName>RC_BeaconRadiationDamage</defName><label>beacon radiation</label>
+    <workerClass>DamageWorker_AddInjury</workerClass><hediff>AcidBurn</hediff><armorCategory>Heat</armorCategory><isRanged>true</isRanged>
+    <hasForcefulImpact>false</hasForcefulImpact><makesBlood>false</makesBlood><canInterruptJobs>false</canInterruptJobs>
+    <deathMessage>{0} died from radiation burns.</deathMessage>
+  </DamageDef>
+  <ThingDef Name="RC_CoastalSentryBase" Abstract="True">
+    <thingClass>RimCalamity.CoastalSentry</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>true</selectable><rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="RC_CoastalSentryBase">
+    <defName>RC_PolypSentry</defName><label>polyp bunch</label>
+    <description>A stationary coral sentry. Launches coral chunks that split into two or three smaller fragments on impact. Uses one independent sentry slot.</description>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/PolypSentry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.1,0.85)</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.CoastalSentrySettings"><damage>12</damage><armorPenetration>0.05</armorPenetration><cooldownTicks>75</cooldownTicks><projectile>RC_CoralChunk</projectile></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_CoastalSentryBase">
+    <defName>RC_RustyDrone</defName><label>rusty drone</label>
+    <description>A stationary hovering drone. Every two seconds it releases a short-range radiation pulse. Walls block the pulse, and unrelated neutral creatures are protected.</description>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/RustyDrone</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.95</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.CoastalSentrySettings"><radiation>true</radiation><damage>4</damage><armorPenetration>0.03</armorPenetration><cooldownTicks>120</cooldownTicks><irradiationTicks>120</irradiationTicks><irradiationPerSecond>1.5</irradiationPerSecond></li></modExtensions>
+  </ThingDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_PolypSentryDefinition</defName><label>polyp bunch</label><thingDef>RC_PolypSentry</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>12</attackRange>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <RimCalamity.Framework.Summoning.SentryDef>
+    <defName>RC_RustyDroneDefinition</defName><label>rusty drone</label><thingDef>RC_RustyDrone</thingDef>
+    <slotCost>1</slotCost><lifetimeTicks>36000</lifetimeTicks><deploymentCooldownTicks>60</deploymentCooldownTicks><deploymentRange>12</deploymentRange><attackRange>4.5</attackRange>
+  </RimCalamity.Framework.Summoning.SentryDef>
+  <ThingDef Name="RC_CoastalSentryWeaponBase" ParentName="BaseMeleeWeapon_Blunt" Abstract="True">
+    <techLevel>Neolithic</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><recipeMaker IsNull="True" />
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.8</Mass><MarketValue>220</MarketValue></statBases>
+    <tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_CoastalSentryWeaponBase">
+    <defName>RC_PolypLauncher</defName><label>polyp launcher</label>
+    <description>Deploy a coral sentry for ten minutes. It throws coral chunks every 1.25 seconds at targets within 12 cells. A hit splits into two or three fragments, each dealing half damage; fragments cannot hit the original victim again. Uses one sentry slot; at capacity, replaces the oldest sentry. All damage is reduced by 75% without an equipped whip. Giant Clam has a 25% chance to drop this weapon. Cannot be crafted.</description>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/PolypLauncher</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.95</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_PolypSentryDefinition</sentry></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_CoastalSentryWeaponBase">
+    <defName>RC_RustyBeaconPrototype</defName><label>rusty beacon prototype</label>
+    <description>Deploy a stationary rusty drone for ten minutes. Every two seconds it releases a radiation pulse within 4.5 cells, dealing minor damage and irradiating flesh targets for two seconds. Irradiation refreshes instead of stacking and is reduced by toxic resistance. The pulse cannot pass through walls. Uses one sentry slot; at capacity, replaces the oldest sentry. All damage is reduced by 75% without an equipped whip. Found in rusty chests along the Sulphurous Sea shore. Cannot be crafted.</description>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/RustyBeaconPrototype</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.Framework.Summoning.SentryWeaponSettings"><sentry>RC_RustyDroneDefinition</sentry></li></modExtensions>
+  </ThingDef>
+  <ThingDef Name="RC_CoralShotBase" ParentName="BaseBullet" Abstract="True">
+    <thingClass>RimCalamity.CoralShot</thingClass>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/PolypSentry</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.3</drawSize></graphicData>
+    <projectile><damageDef>Stab</damageDef><damageAmountBase>12</damageAmountBase><armorPenetrationBase>0.05</armorPenetrationBase><speed>15</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="RC_CoralShotBase"><defName>RC_CoralChunk</defName><label>coral chunk</label></ThingDef>
+  <ThingDef ParentName="RC_CoralShotBase"><defName>RC_CoralFragment</defName><label>coral fragment</label><projectile><damageAmountBase>6</damageAmountBase><speed>18</speed></projectile></ThingDef>
+  <HediffDef>
+    <defName>RC_BeaconIrradiation</defName><label>beacon irradiation</label>
+    <description>Radiation from a rusty drone burns the skin for two seconds. Repeated pulses refresh the duration instead of stacking. Toxic resistance reduces this damage.</description>
+    <hediffClass>RimCalamity.Hediff_BeaconIrradiation</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <ThingDef ParentName="CrateBase">
+    <defName>RC_SulphurousRustyChest</defName><label>rusty chest</label>
+    <description>An abandoned chest on the Sulphurous Sea shore. Select a colonist and right-click to open it and recover a rusty beacon prototype. Each chest has one item and never refills.</description>
+    <thingClass>RimCalamity.SulphurousRustyChest</thingClass><rotatable>false</rotatable><size>(1,1)</size><fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability><Beauty>0</Beauty></statBases>
+    <graphicData><texPath>RimCalamity/Summoner/Coastal/RustyChest</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.1,0.85)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <building><claimable>false</claimable></building><leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SummonerOpenManagementTip>Click to manage summons, change behavior, or select a focus target.</RC_SummonerOpenManagementTip>
+  <RC_SummonerManagementTitle>{0}: Summon management</RC_SummonerManagementTitle>
+  <RC_SummonerShowSources>Show slot sources</RC_SummonerShowSources>
+  <RC_SummonerHideSources>Hide slot sources</RC_SummonerHideSources>
+  <RC_SummonerSourcesTip>Show the stat breakdown for minion and sentry slots, including equipment, set bonuses, and health conditions.</RC_SummonerSourcesTip>
+  <RC_SummonerOrders>Minion behavior</RC_SummonerOrders>
+  <RC_SummonerModeAggressive>Aggressive</RC_SummonerModeAggressive>
+  <RC_SummonerModeGuard>Close guard</RC_SummonerModeGuard>
+  <RC_SummonerModePassive>Follow / hold fire</RC_SummonerModePassive>
+  <RC_SummonerModeAggressiveTip>Attack enemies within each minion's normal control range. Neutral targets require an explicit attack or focus order from their owner.</RC_SummonerModeAggressiveTip>
+  <RC_SummonerModeGuardTip>Only attack targets within {0} cells of the owner. Stop pursuing targets that leave this area. Species-specific support modes remain independent.</RC_SummonerModeGuardTip>
+  <RC_SummonerModePassiveTip>Follow the owner without starting new attacks and clear the focus order. Projectiles already in flight continue moving. Species-specific support abilities remain available.</RC_SummonerModePassiveTip>
+  <RC_SummonerModeScope>These orders control following minions. Deployed sentries defend their positions independently.</RC_SummonerModeScope>
+  <RC_SummonerNoFocus>None</RC_SummonerNoFocus>
+  <RC_SummonerFocusCurrent>Manual focus: {0}</RC_SummonerFocusCurrent>
+  <RC_SummonerWhipTarget>Whip-directed target: {0} ({1} s remaining)</RC_SummonerWhipTarget>
+  <RC_SummonerFocusChoose>Choose focus target</RC_SummonerFocusChoose>
+  <RC_SummonerFocusClear>Clear focus</RC_SummonerFocusClear>
+  <RC_SummonerFocusTip>Close the panel and click an enemy or neutral target. Allied units, player units, and downed units cannot be targeted. Close guard only accepts targets within {0} cells of the owner; hold fire prevents focus orders. Right-click or press Esc to cancel.</RC_SummonerFocusTip>
+  <RC_SummonerFocusClearTip>Clear manual focus and the whip-directed target, then resume target selection for the current behavior. Existing damage marks are not removed. The owner's existing attack order can still direct minions, and later whip hits can select a target again.</RC_SummonerFocusClearTip>
+  <RC_SummonerFocusCommand>Focus command</RC_SummonerFocusCommand>
+  <RC_SummonerFocusCommandTip>Click to open the focus menu. Current focus: {0}. A designated target is attacked first; clearing restores automatic targeting.</RC_SummonerFocusCommandTip>
+  <RC_SummonerFocusClearMenu>Clear designated target</RC_SummonerFocusClearMenu>
+  <RC_SummonerFocusPassive>Cannot set focus while holding fire</RC_SummonerFocusPassive>
+  <RC_SummonerFocusNoSummons>No summons available to command</RC_SummonerFocusNoSummons>
+  <RC_SummonerTutorialHint>Click here to configure detailed summon commands</RC_SummonerTutorialHint>
+  <RC_SummonerSpecialMode>{0}: {1}</RC_SummonerSpecialMode>
+  <RC_SummonerEnabled>On</RC_SummonerEnabled>
+  <RC_SummonerDisabled>Off</RC_SummonerDisabled>
+  <RC_SummonerTeam>Following minions and carried staves</RC_SummonerTeam>
+  <RC_SummonerCooldownSeconds>Summon cooldown: {0} s</RC_SummonerCooldownSeconds>
+  <RC_SummonerReady>Summon cooldown is ready.</RC_SummonerReady>
+  <RC_SummonerSwapTip>Summon using a staff equipped or carried in the owner's inventory. Each minion uses 1 slot. If full, recall the species you want to replace, then summon a new member.</RC_SummonerSwapTip>
+  <RC_SummonerNoTeamOrStaves>No active minions or carried summon staves.</RC_SummonerNoTeamOrStaves>
+  <RC_SummonerCarriedStaff>Carried staff: {0}</RC_SummonerCarriedStaff>
+  <RC_SummonerShowUnits>Show units</RC_SummonerShowUnits>
+  <RC_SummonerHideUnits>Hide units</RC_SummonerHideUnits>
+  <RC_SummonerAddOne>Summon 1</RC_SummonerAddOne>
+  <RC_SummonerAddOneTip>Summon 1 using the carried {0}. Normal cooldown and slot limits apply. The primary weapon does not need to be switched.</RC_SummonerAddOneTip>
+  <RC_SummonerRecallOne>Recall 1</RC_SummonerRecallOne>
+  <RC_SummonerRecallOneTip>Recall the most recently summoned member of this species. Expand Show units to choose a specific member.</RC_SummonerRecallOneTip>
+  <RC_SummonerRecallType>Recall species</RC_SummonerRecallType>
+  <RC_SummonerRecallTypeTip>Recall all {0} minions and free their occupied minion slots.</RC_SummonerRecallTypeTip>
+  <RC_SummonerUnitNumber>Unit {0}</RC_SummonerUnitNumber>
+  <RC_SummonerUnitWaiting>Waiting to reappear</RC_SummonerUnitWaiting>
+  <RC_SummonerLocate>Locate</RC_SummonerLocate>
+  <RC_SummonerRecall>Recall</RC_SummonerRecall>
+  <RC_SummonerDeployedSentries>Deployed sentries</RC_SummonerDeployedSentries>
+  <RC_SummonerSentryManageTip>Locate or recall an existing sentry individually. To deploy a new sentry, equip its staff and choose a position on the ground.</RC_SummonerSentryManageTip>
+  <RC_SummonerNoSentries>No sentries are currently deployed.</RC_SummonerNoSentries>
+  <RC_SummonStaffNotCarried>The colonist must have the corresponding summon staff equipped or in their inventory.</RC_SummonStaffNotCarried>
+</LanguageData>

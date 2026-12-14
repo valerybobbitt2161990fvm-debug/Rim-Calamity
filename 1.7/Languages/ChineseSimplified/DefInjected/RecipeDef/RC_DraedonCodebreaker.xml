@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MakeDraedonDecryptionComputer.label>组装解密计算机</RC_MakeDraedonDecryptionComputer.label>
+  <RC_MakeDraedonDecryptionComputer.description>可安装到嘉登密码破译基站的解密计算机</RC_MakeDraedonDecryptionComputer.description>
+  <RC_MakeDraedonDecryptionComputer.jobString>正在组装解密计算机</RC_MakeDraedonDecryptionComputer.jobString>
+  <RC_MakeDraedonPowerCells.label>组装嘉登能源电池 ×5</RC_MakeDraedonPowerCells.label>
+  <RC_MakeDraedonPowerCells.description>使用钢铁和从嘉登实验室回收的零件组装五枚能源电池</RC_MakeDraedonPowerCells.description>
+  <RC_MakeDraedonPowerCells.jobString>正在组装嘉登能源电池</RC_MakeDraedonPowerCells.jobString>
+</LanguageData>

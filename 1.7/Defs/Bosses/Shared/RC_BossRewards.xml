@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ApparelLayerDef>
+    <defName>RC_Accessory</defName>
+    <label>配饰</label>
+    <drawOrder>350</drawOrder>
+  </ApparelLayerDef>
+
+  <!-- No quality, stuff, recipe or apparel-generation tags: these are boss rewards. -->
+  <ThingDef Name="RC_BossAccessoryBase" ParentName="ApparelNoQualityBase" Abstract="True">
+    <tickerType>Normal</tickerType>
+    <techLevel>Medieval</techLevel>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>false</burnableByRecipe>
+    <tradeability>None</tradeability>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>0.4</Mass>
+      <MarketValue>250</MarketValue>
+      <Flammability>0.1</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Beauty>0</Beauty>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_AmidiasPendant</defName>
+    <label>阿米迪亚斯之垂饰</label>
+    <description>佩戴者征召或战斗时，每6秒向22格内的敌人发射3枚追踪棱晶；每枚造成8点锐器伤害，并使命中目标的移动速度降低20%，持续3秒</description>
+    <thingClass>RimCalamity.Apparel_AmidiasPendant</thingClass>
+    <graphicData><texPath>RimCalamity/Rewards/AmidiasPendant</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_GiantPearl</defName>
+    <label>大珍珠</label>
+    <description>巨像蛤孕育的巨大珍珠，佩戴时持续照亮周围，并免除黑暗对射击命中率的负面影响</description>
+    <thingClass>RimCalamity.Apparel_GiantPearl</thingClass>
+    <graphicData><texPath>RimCalamity/Rewards/GiantPearl</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_PrismSlow</defName>
+    <label>棱晶迟滞</label>
+    <description>棱晶的余辉使动作变得迟缓，移动速度暂时降低20%</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>0.8</MoveSpeed></statFactors></li></stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_AmidiasPrism</defName>
+    <label>追踪棱晶</label>
+    <thingClass>RimCalamity.AmidiasPrismProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Rewards/AmidiasPrism</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.45</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.1</armorPenetrationBase>
+      <speed>24</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- Display trophies, not Ideology relics. Delivered minified and installed normally. -->
+  <ThingDef Name="RC_BossRelicBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsArt</li></thingCategories>
+    <tradeability>None</tradeability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+    <costList>
+      <Gold>20</Gold>
+      <Silver>100</Silver>
+    </costList>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <Beauty>15</Beauty>
+      <MarketValue>250</MarketValue>
+      <Flammability>0</Flammability>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <claimable>true</claimable>
+      <uninstallWork>300</uninstallWork>
+      <expandHomeArea>false</expandHomeArea>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_DesertWormRelic</defName>
+    <label>荒漠灾虫圣物</label>
+    <description>记录荒漠灾虫被击败的纪念摆件</description>
+    <graphicData><texPath>RimCalamity/Rewards/DesertWormRelic</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_GiantClamRelic</defName>
+    <label>巨像蛤圣物</label>
+    <description>记录巨像蛤被击败的纪念摆件</description>
+    <graphicData><texPath>RimCalamity/Rewards/GiantClamRelic</texPath></graphicData>
+  </ThingDef>
+</Defs>

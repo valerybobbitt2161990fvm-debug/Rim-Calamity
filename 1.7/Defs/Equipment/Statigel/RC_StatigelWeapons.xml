@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_StatigelRangedWeaponBase" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>RC_SlimeGodTaleResearch</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_StatigelRangedWeaponBase">
+    <defName>RC_GunkShot</defName>
+    <label>gunk shot</label>
+    <description>A close-range scattergun built around a flexible gel chamber. Each shot sends out three or four pellets at once. Each pellet deals 8 base damage.</description>
+    <weaponClasses><li>ShortShots</li></weaponClasses>
+    <soundInteract>Interact_Shotgun</soundInteract>
+    <graphicData>
+      <texPath>RimCalamity/StatigelGear/GunkShot</texPath>
+      <drawSize>1.24</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>145</MaxHitPoints>
+      <Mass>2.4</Mass>
+      <MarketValue>330</MarketValue>
+      <WorkToMake>7500</WorkToMake>
+      <AccuracyTouch>0.88</AccuracyTouch>
+      <AccuracyShort>0.81</AccuracyShort>
+      <AccuracyMedium>0.63</AccuracyMedium>
+      <AccuracyLong>0.48</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_PurifiedGel>14</RC_PurifiedGel>
+      <RC_Gel>14</RC_Gel>
+      <Steel>30</Steel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_GunkPellet</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>14.9</range>
+        <soundCast>Shot_Shotgun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>5</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>7</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_StatigelRangedWeaponBase">
+    <defName>RC_GelDart</defName>
+    <label>gel dart</label>
+    <description>A reusable throwing weapon that forms new darts from a hardened gel core. Thrown darts rebound off walls and pierce enemies, with three continuations before the fourth impact breaks the dart. Each enemy can be hit once per throw.</description>
+    <graphicData>
+      <texPath>RimCalamity/StatigelGear/GelDart</texPath>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>0.38</Mass>
+      <MarketValue>285</MarketValue>
+      <WorkToMake>6000</WorkToMake>
+      <AccuracyTouch>0.90</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.70</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.60</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_PurifiedGel>14</RC_PurifiedGel>
+      <RC_Gel>14</RC_Gel>
+      <Steel>6</Steel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_GelDartProjectile</defaultProjectile>
+        <warmupTime>0.50</warmupTime>
+        <range>17.9</range>
+        <soundCast>Bow_Small</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>7</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Rogue</damageClass>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_GunkPellet</defName>
+    <label>gunk pellet</label>
+    <thingClass>RimCalamity.BoomstickPellet</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/StatigelGear/GunkPellet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.43</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <stoppingPower>0.55</stoppingPower>
+      <speed>52</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.ShotgunPelletSpread">
+        <angle>5</angle>
+        <fourthPelletChance>0.5</fourthPelletChance>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_GelDartProjectile</defName>
+    <label>thrown gel dart</label>
+    <thingClass>RimCalamity.RicochetProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/StatigelGear/GelDartProjectile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.67</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Arrow</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <stoppingPower>0.22</stoppingPower>
+      <speed>35</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.RicochetProjectileSettings">
+        <maxBounces>3</maxBounces>
+        <maxTargets>4</maxTargets>
+        <maxDistance>29</maxDistance>
+        <contactLimit>4</contactLimit>
+        <spinRate>0</spinRate>
+        <stopOnShield>true</stopOnShield>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

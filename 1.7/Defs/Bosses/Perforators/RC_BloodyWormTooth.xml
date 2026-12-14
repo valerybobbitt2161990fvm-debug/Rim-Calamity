@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_BloodyWormTooth</defName>
+    <label>bloody worm tooth</label>
+    <description>A bloodstained fang taken from the Perforator Hive. While worn, melee strikes deal 10% more damage and sharp, blunt and heat armor each increase by 4 percentage points. Uses one accessory slot and can be worn with a belt.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/BloodyWormTooth</texPath></graphicData>
+    <equippedStatOffsets>
+      <ArmorRating_Sharp>0.04</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.04</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.04</ArmorRating_Heat>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+</Defs>

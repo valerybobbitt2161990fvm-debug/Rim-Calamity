@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonChestSealed>已封印</RC_DungeonChestSealed>
+  <RC_DungeonChestAureus>击败白金星舰即可解除封印</RC_DungeonChestAureus>
+  <RC_DungeonChestPlanteraKey>击败世纪之花后，携带{0}前来开锁</RC_DungeonChestPlanteraKey>
+  <RC_DungeonChestMissingKey>需要{0}</RC_DungeonChestMissingKey>
+  <RC_DungeonChestUnlock>解锁并开启宝箱</RC_DungeonChestUnlock>
+  <RC_DungeonChestTest>开发：准备宝箱测试</RC_DungeonChestTest>
+  <RC_DungeonChestTestDesc>临时让这一个宝箱通过首领进度检查，有钥匙孔的箱子旁会出现一把匹配钥匙，选中殖民者，右键宝箱即可测试开锁</RC_DungeonChestTestDesc>
+  <RC_DungeonChestTestReady>测试条件已准备好，选中殖民者后右键宝箱即可开锁</RC_DungeonChestTestReady>
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssAquaticUrchin.label>水生海胆</RC_AbyssAquaticUrchin.label>
+  <RC_AbyssAquaticUrchin.description>深渊第1层的中立生物，固定栖息在上层海床，会刺伤靠近自己的攻击者</RC_AbyssAquaticUrchin.description>
+  <RC_AbyssBabyCannonballJellyfish.label>幼年炮弹水母</RC_AbyssBabyCannonballJellyfish.label>
+  <RC_AbyssBabyCannonballJellyfish.description>深渊第1层的中立生物，小型水母，受伤后逃离，不会反击或自爆</RC_AbyssBabyCannonballJellyfish.description>
+  <RC_AbyssBoxJellyfish.label>箱形水母</RC_AbyssBoxJellyfish.label>
+  <RC_AbyssBoxJellyfish.description>深渊第1层的中立生物，受到攻击后以近身毒刺自卫</RC_AbyssBoxJellyfish.description>
+  <RC_AbyssCannonballJellyfish.label>炮弹水母</RC_AbyssCannonballJellyfish.label>
+  <RC_AbyssCannonballJellyfish.description>深渊第1层的中立生物，受攻击后刺击自卫，遭到袭击死亡时留下1秒红光预警，爆炸会伤害附近的攻击者</RC_AbyssCannonballJellyfish.description>
+  <RC_AbyssMorayEel.label>海鳝</RC_AbyssMorayEel.label>
+  <RC_AbyssMorayEel.description>深渊第1层的中立生物，被激怒后短暂蓄势突袭</RC_AbyssMorayEel.description>
+  <RC_AbyssSlabCrab.label>板岩蟹</RC_AbyssSlabCrab.label>
+  <RC_AbyssSlabCrab.description>深渊第1层的中立生物，未受惊时缩在坚壳中减轻第一次攻击；被攻击后才伸出蟹钳反击</RC_AbyssSlabCrab.description>
+  <RC_AbyssSulflounder.label>硫磺比目鱼</RC_AbyssSulflounder.label>
+  <RC_AbyssSulflounder.description>深渊第1层的中立生物，受伤后逃跑</RC_AbyssSulflounder.description>
+  <RC_AbyssToxicatfish.label>剧毒鲶鱼</RC_AbyssToxicatfish.label>
+  <RC_AbyssToxicatfish.description>深渊第1层的中立生物，受伤后短暂追咬实际攻击者</RC_AbyssToxicatfish.description>
+  <RC_AbyssToxicMinnow.label>剧毒小鱼</RC_AbyssToxicMinnow.label>
+  <RC_AbyssToxicMinnow.description>深渊第1层与第2层的中立生物，咬击靠近的攻击者，死亡后留下短暂毒云</RC_AbyssToxicMinnow.description>
+  <RC_AbyssCuttlefish.label>墨鱼</RC_AbyssCuttlefish.label>
+  <RC_AbyssCuttlefish.description>深渊第2层的中立生物，平时伪装融入海床，受伤后显露真身；咬击会给攻击者附着墨汁，短暂降低视力，死亡时有1%概率掉落蒙眼布、10%概率掉落墨水炸弹</RC_AbyssCuttlefish.description>
+  <RC_AbyssLuminousCorvina.label>发光石首鱼</RC_AbyssLuminousCorvina.label>
+  <RC_AbyssLuminousCorvina.description>深渊第2层的中立生物，散发微光的鱼类，受伤后短暂冲刺</RC_AbyssLuminousCorvina.description>
+  <RC_AbyssLaserfish.label>激光鱼</RC_AbyssLaserfish.label>
+  <RC_AbyssLaserfish.description>深渊第2层的中立生物，没有接触攻击，受伤后蓄力，再向实际攻击者发射激光</RC_AbyssLaserfish.description>
+  <RC_AbyssOarfish.label>皇带鱼</RC_AbyssOarfish.label>
+  <RC_AbyssOarfish.description>深渊第2层的中立生物，稀有的大型带状鱼，本次深渊初始种群最多一条，仅用咬击自卫</RC_AbyssOarfish.description>
+  <RC_AbyssViperfish.label>蝰鱼</RC_AbyssViperfish.label>
+  <RC_AbyssViperfish.description>深渊第2层的中立生物，以长牙进行短暂蓄势冲刺，袭击攻击自己的攻击者，死亡时有10%概率掉落深渊碾碎者</RC_AbyssViperfish.description>
+  <RC_AbyssLaserShot.label>激光鱼光束</RC_AbyssLaserShot.label>
+  <RC_AbyssCannonballBurst.label>炮弹水母爆发预警</RC_AbyssCannonballBurst.label>
+  <RC_AbyssMinnowCloud.label>剧毒小鱼毒云</RC_AbyssMinnowCloud.label>
+</LanguageData>

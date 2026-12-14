@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Early summoner equipment. Capacity and damage are ordinary pawn stats;
+       attacks retain their existing damage types. -->
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_WulfrumHat</defName>
+    <label>wulfrum hat and goggles</label>
+    <description>A burgundy engineer's hat fitted with bright green wulfrum goggles. Its salvaged targeting circuit increases the damage dealt by the wearer's summons by 5%.</description>
+    <graphicData><texPath>RimCalamity/WulfrumArmor/Item_Hat</texPath><drawSize>0.7</drawSize></graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints><MarketValue>75</MarketValue><Mass>0.6</Mass>
+      <WorkToMake>1800</WorkToMake>
+      <ArmorRating_Sharp>0.16</ArmorRating_Sharp><ArmorRating_Blunt>0.10</ArmorRating_Blunt><ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold><Insulation_Heat>3</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets><RC_SummonDamageFactor>0.05</RC_SummonDamageFactor></equippedStatOffsets>
+    <costList><RC_WulfrumMetalScrap>10</RC_WulfrumMetalScrap><RC_EnergyCore>1</RC_EnergyCore></costList>
+    <apparel><wornGraphicPath>RimCalamity/WulfrumArmor/Hat</wornGraphicPath></apparel>
+    <recipeMaker><skillRequirements><Crafting>2</Crafting></skillRequirements></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_WulfrumJacket</defName>
+    <label>wulfrum jacket</label>
+    <description>A reinforced burgundy work jacket with cream sleeves and a small salvaged energy core. Its control harness allows the wearer to maintain one additional summon.</description>
+    <graphicData><texPath>RimCalamity/WulfrumArmor/Item_Jacket</texPath><drawSize>0.75</drawSize></graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints><MarketValue>130</MarketValue><Mass>1.8</Mass>
+      <WorkToMake>2600</WorkToMake>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp><ArmorRating_Blunt>0.14</ArmorRating_Blunt><ArmorRating_Heat>0.12</ArmorRating_Heat>
+      <Insulation_Cold>12</Insulation_Cold><Insulation_Heat>7</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets><RC_SummonCapacity>1</RC_SummonCapacity></equippedStatOffsets>
+    <costList><RC_WulfrumMetalScrap>20</RC_WulfrumMetalScrap><RC_EnergyCore>1</RC_EnergyCore></costList>
+    <apparel>
+      <bodyPartGroups Inherit="False"><li>Torso</li><li>Arms</li></bodyPartGroups>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Wulfrum jacket</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Body</workerClass>
+          <texPath>RimCalamity/WulfrumArmor/Jacket</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef><colorType>Custom</colorType><color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef><drawSize>(1,1)</drawSize><baseLayer>24</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker><skillRequirements><Crafting>2</Crafting></skillRequirements></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_WulfrumOveralls</defName>
+    <label>wulfrum overalls</label>
+    <description>Cream workwear with a rounded hem, reinforced pockets and wulfrum signal relays. The relays increase the damage dealt by the wearer's summons by 5%. Wearing the complete wulfrum outfit grants one additional summon and 10% more summon damage.</description>
+    <graphicData><texPath>RimCalamity/WulfrumArmor/Item_Overalls</texPath><drawSize>0.7</drawSize></graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints><MarketValue>100</MarketValue><Mass>1</Mass>
+      <WorkToMake>2100</WorkToMake>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp><ArmorRating_Blunt>0.10</ArmorRating_Blunt><ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold><Insulation_Heat>4</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets><RC_SummonDamageFactor>0.05</RC_SummonDamageFactor></equippedStatOffsets>
+    <costList><RC_WulfrumMetalScrap>15</RC_WulfrumMetalScrap><RC_EnergyCore>1</RC_EnergyCore></costList>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Wulfrum overalls</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_AerialiteGreaves</workerClass>
+          <texPath>RimCalamity/WulfrumArmor/Overalls</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef><colorType>Custom</colorType><color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef><drawSize>(1,1)</drawSize><baseLayer>21.5</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker><skillRequirements><Crafting>2</Crafting></skillRequirements></recipeMaker>
+  </ThingDef>
+</Defs>

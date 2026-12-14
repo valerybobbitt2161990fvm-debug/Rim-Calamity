@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_EyeOfCthulhu</defName>
+    <drops>
+      <li><item>RC_EyeRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>HORG_Tale_EyeOfCthulhu</item></li>
+      <li><item>RC_ShieldOfCthulhu</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

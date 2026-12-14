@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_WulfrumBattery.label>钨钢电池</RC_WulfrumBattery.label>
+  <RC_WulfrumBattery.description>从钨钢机器人中回收的小型电池，鞭子与召唤物伤害提高7%，并使召唤物发出可开关的淡绿色照明，佩戴者或其召唤物击毁钨钢机器人时，有50%概率额外回收一枚钨钢碎片</RC_WulfrumBattery.description>
+  <RC_VoltaicJelly.label>伏打凝胶</RC_VoltaicJelly.label>
+  <RC_VoltaicJelly.description>蕴藏着活跃电荷的凝胶，增加1个召唤栏位，召唤物命中时有20%概率使敌人带上持续1秒的静电</RC_VoltaicJelly.description>
+  <RC_JellyChargedBattery.label>凝胶充能电池</RC_JellyChargedBattery.label>
+  <RC_JellyChargedBattery.description>增加1个召唤栏位，鞭子与召唤物伤害提高7%，召唤物命中时有20%概率使敌人带上持续1秒的静电：静止时每秒受到2.5点灼伤，移动时为10点，每秒至多由一次召唤物命中触发，从佩戴者处发射一枚能量球，造成15点基础灼伤并施加1.5秒静电，重复放电刷新持续时间</RC_JellyChargedBattery.description>
+  <RC_SpiritGlyph.label>灵魂浮雕</RC_SpiritGlyph.label>
+  <RC_SpiritGlyph.description>与召唤物的攻击共鸣的古老浮雕，每次召唤物命中后，随机获得一种持续2秒的祝福：鞭子与召唤物伤害提高10%；利器、钝器和热能护甲各增加4%；每秒治愈0.5点普通伤口，祝福可以同时存在，同种祝福刷新持续时间</RC_SpiritGlyph.description>
+</LanguageData>

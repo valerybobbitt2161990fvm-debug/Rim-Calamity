@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_EvilHiveSwordBase" ParentName="BaseMeleeWeapon_Sharp" Abstract="True">
+    <recipeMaker IsNull="True" />
+    <smeltable>false</smeltable>
+    <weaponTags Inherit="False" />
+    <thingSetMakerTags Inherit="False" />
+    <relicChance>0</relicChance>
+    <equippedAngleOffset>0</equippedAngleOffset>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.28,1.28)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Mass>1.7</Mass>
+      <MarketValue>480</MarketValue>
+    </statBases>
+    <!-- The equippable ability replaces the normal CompEquippable. -->
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Styleable" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilHiveSwordBase">
+    <defName>RC_PerfectDark</defName>
+    <label>Perfect Dark</label>
+    <description>A blade tainted by the Hive Mind. Its edge inflicts brain rot, and its wielder can aim a short-range orb of shadow that follows a visible enemy.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/PerfectDark</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_EquippableAbility"><abilityDef>RC_PerfectDarkShot</abilityDef></li>
+    </comps>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>19</power>
+        <armorPenetration>0.24</armorPenetration>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilHiveSwordBase">
+    <defName>RC_VeinBurster</defName>
+    <label>Vein Burster</label>
+    <description>A blade torn from the Perforators' nest. It inflicts burning blood and can fling a crimson clot that bursts on impact or shortly after landing.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/VeinBurster</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_EquippableAbility"><abilityDef>RC_VeinBursterShot</abilityDef></li>
+    </comps>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>20</power>
+        <armorPenetration>0.23</armorPenetration>
+        <cooldownTime>1.9</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <AbilityDef Name="RC_EvilHiveSwordShotBase" Abstract="True">
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
+    <showOnCharacterCard>false</showOnCharacterCard>
+    <aiCanUse>false</aiCanUse>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+  </AbilityDef>
+
+  <AbilityDef ParentName="RC_EvilHiveSwordShotBase">
+    <defName>RC_PerfectDarkShot</defName>
+    <label>cast shadow orb</label>
+    <description>Send a homing orb at an enemy within eight tiles. A hit inflicts brain rot for four seconds.</description>
+    <iconPath>RimCalamity/EvilRewards/PerfectDark</iconPath>
+    <cooldownTicksRange>180</cooldownTicksRange>
+    <verbProperties>
+      <range>8</range>
+      <warmupTime>0.35</warmupTime>
+    </verbProperties>
+    <comps>
+      <li Class="RimCalamity.CompProperties_EvilSwordShot"><projectile>RC_PerfectDarkOrb</projectile></li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="RC_EvilHiveSwordShotBase">
+    <defName>RC_VeinBursterShot</defName>
+    <label>cast blood clot</label>
+    <description>Fling a crimson clot up to seven tiles. It bursts on impact or shortly after landing and inflicts burning blood on enemies within the splash.</description>
+    <iconPath>RimCalamity/EvilRewards/VeinBurster</iconPath>
+    <cooldownTicksRange>210</cooldownTicksRange>
+    <verbProperties>
+      <range>7</range>
+      <warmupTime>0.4</warmupTime>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="RimCalamity.CompProperties_EvilSwordShot">
+        <projectile>RC_VeinBursterBloodBall</projectile>
+        <allowGround>true</allowGround>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_PerfectDarkOrb</defName>
+    <label>shadow orb</label>
+    <thingClass>RimCalamity.PerfectDarkOrb</thingClass>
+    <graphicData>
+      <texPath>Developer/danmaku_orb_purple</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.52</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>23</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_VeinBursterBloodBall</defName>
+    <label>crimson clot</label>
+    <thingClass>RimCalamity.VeinBursterBloodBall</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.56</drawSize>
+      <color>(224,32,66)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>21</speed>
+    </projectile>
+  </ThingDef>
+
+  <HediffDef Name="RC_EvilHiveDamageStatusBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <isBad>true</isBad>
+  </HediffDef>
+
+  <HediffDef ParentName="RC_EvilHiveDamageStatusBase">
+    <defName>RC_BrainRot</defName>
+    <label>brain rot</label>
+    <description>A lingering shadow inflicts damage once per second.</description>
+    <comps>
+      <li Class="RimCalamity.HediffCompProperties_EvilWeaponDamage">
+        <damageDef>Blunt</damageDef>
+        <damageAmount>1</damageAmount>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="RC_EvilHiveDamageStatusBase">
+    <defName>RC_BurningBlood</defName>
+    <label>burning blood</label>
+    <description>The victim's blood burns, inflicting damage once per second.</description>
+    <comps>
+      <li Class="RimCalamity.HediffCompProperties_EvilWeaponDamage">
+        <damageDef>Burn</damageDef>
+        <damageAmount>2</damageAmount>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

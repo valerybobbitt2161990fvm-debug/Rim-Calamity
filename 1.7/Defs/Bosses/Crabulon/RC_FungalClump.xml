@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_FungalClump</defName>
+    <label>fungal clump</label>
+    <description>A living fungal colony that latches onto one visible enemy within 12 tiles. It deals 4 sharp damage every 2 seconds and uses 30% of the damage inflicted to heal one of its wearer's injuries. The link breaks when the target leaves range or sight. Occupies the accessory slot.</description>
+    <thingClass>RimCalamity.Apparel_FungalClump</thingClass>
+    <graphicData><texPath>RimCalamity/GlowingMushroom/FungalClump</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <DamageDef>
+    <defName>RC_FungalClumpDrain</defName>
+    <label>fungal drain</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} succumbed to a fungal parasite.</deathMessage>
+    <hediff>Cut</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <armorCategory>Sharp</armorCategory>
+    <canInterruptJobs>false</canInterruptJobs>
+    <makesBlood>false</makesBlood>
+    <hasForcefulImpact>false</hasForcefulImpact>
+  </DamageDef>
+</Defs>

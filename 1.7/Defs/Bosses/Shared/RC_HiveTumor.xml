@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_EvilSurfaceSummonBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>RimCalamity.HiveTumor</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Flammability>0</Flammability><Beauty>-5</Beauty></statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>1.75</drawSize>
+    </graphicData>
+    <building>
+      <isInert>true</isInert>
+      <claimable>false</claimable>
+      <deconstructible>false</deconstructible>
+      <isTargetable>true</isTargetable>
+      <draftAttackNonDeconstructable>true</draftAttackNonDeconstructable>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfaceSummonBase">
+    <defName>RC_HiveTumor</defName>
+    <label>hive tumor</label>
+    <description>A mass of pulsing tissue sometimes found on the surface of the Corruption. Have a colonist rupture it or destroy it with an attack to summon the Hive Mind.</description>
+    <graphicData><texPath>RimCalamity/HiveMind/HiveTumor</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>TriggerObject</useJob><useLabel>Rupture the hive tumor (summons the Hive Mind)</useLabel><useDuration>120</useDuration></li>
+      <li Class="RimCalamity.CompProperties_RuptureHiveTumor" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfaceSummonBase">
+    <defName>RC_PerforatorCyst</defName>
+    <label>Perforator Cyst</label>
+    <description>A swollen blood-red cyst sometimes found on the surface of the Crimson. Have a colonist rupture it or destroy it with an attack to summon the Perforator Hive.</description>
+    <graphicData><texPath>RimCalamity/EvilWorld/PerforatorCyst</texPath></graphicData>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>TriggerObject</useJob><useLabel>Rupture the Perforator Cyst (summons the Perforator Hive)</useLabel><useDuration>120</useDuration></li>
+      <li Class="RimCalamity.CompProperties_RuptureHiveTumor" />
+    </comps>
+  </ThingDef>
+</Defs>

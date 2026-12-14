@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_LivingHive_Enter>沿树洞进入巨型蜂巢</RC_LivingHive_Enter>
+  <RC_LivingHive_CancelEnter>取消下行</RC_LivingHive_CancelEnter>
+  <RC_LivingHive_Entering>正在沿树洞进入巨型蜂巢</RC_LivingHive_Entering>
+  <RC_LivingHive_Return>沿红木根道返回雨林</RC_LivingHive_Return>
+  <RC_LivingHive_CancelReturn>取消返回雨林</RC_LivingHive_CancelReturn>
+  <RC_LivingHive_Returning>正在沿红木根道返回雨林</RC_LivingHive_Returning>
+  <RC_LivingHive_EntranceUnavailable>红木根道现在无法通行</RC_LivingHive_EntranceUnavailable>
+  <RC_LivingHive_OpenFailed>树洞未能连通巨型蜂巢</RC_LivingHive_OpenFailed>
+  <RC_LivingHive_Close>关闭蜂巢地图</RC_LivingHive_Close>
+  <RC_LivingHive_CloseDesc>所有人退回雨林后可以卸载蜂巢地图，留在下面的东西会丢失</RC_LivingHive_CloseDesc>
+  <RC_LivingHive_CloseConfirm>关闭蜂巢地图？留在下面的东西会丢失</RC_LivingHive_CloseConfirm>
+  <RC_LivingHive_TransitBusy>仍有人正在穿越红木根道</RC_LivingHive_TransitBusy>
+  <RC_LivingHive_PawnsRemain>请先让所有队员撤回雨林</RC_LivingHive_PawnsRemain>
+  <RC_LivingHive_Closed>巨型蜂巢地图已关闭</RC_LivingHive_Closed>
+  <RC_LivingHive_CloseBeforeJungle>请先在巨型红木树处关闭蜂巢地图，再断开丛林晶塔</RC_LivingHive_CloseBeforeJungle>
+</LanguageData>

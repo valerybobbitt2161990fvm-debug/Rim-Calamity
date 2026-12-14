@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="Wall">
+    <defName>RC_ObsidianBrickWall</defName>
+    <label>obsidian brick wall</label>
+    <description>黑曜石砖垒成的暗色墙壁，是地狱旧建筑残存的骨架</description>
+    <designationCategory IsNull="True" />
+    <drawStyleCategory IsNull="True" />
+    <stuffCategories IsNull="True" />
+    <costStuffCount>0</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList Inherit="False" />
+    <graphicData>
+      <color>(48,41,58)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+      <relatedBuildCommands Inherit="False" />
+    </building>
+    <comps Inherit="False" />
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="Wall">
+    <defName>RC_HellstoneBrickWall</defName>
+    <label>hellstone brick wall</label>
+    <description>暗红色狱石砖墙，饱经灼烧的表面遍布细小裂痕</description>
+    <designationCategory IsNull="True" />
+    <drawStyleCategory IsNull="True" />
+    <stuffCategories IsNull="True" />
+    <costStuffCount>0</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList Inherit="False" />
+    <graphicData>
+      <color>(117,50,33)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+      <relatedBuildCommands Inherit="False" />
+    </building>
+    <comps Inherit="False" />
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="Wall">
+    <defName>RC_BrimstoneSlabWall</defName>
+    <label>brimstone slab wall</label>
+    <description>古城的硫火石板墙，破裂的墙角见证了那场毁灭性的灾难</description>
+    <designationCategory IsNull="True" />
+    <drawStyleCategory IsNull="True" />
+    <stuffCategories IsNull="True" />
+    <costStuffCount>0</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList Inherit="False" />
+    <graphicData>
+      <color>(76,39,45)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+      <relatedBuildCommands Inherit="False" />
+    </building>
+    <comps Inherit="False" />
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="RockBase">
+    <defName>RC_UnderworldRock</defName>
+    <label>underworld rock</label>
+    <description>覆盖灰烬与熔渣的坚硬地层</description>
+    <graphicData>
+      <color>(58,49,54)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>900</MaxHitPoints>
+    </statBases>
+    <building>
+      <mineablePreventNaturalRockOnSurface>true</mineablePreventNaturalRockOnSurface>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RockBase">
+    <defName>RC_HellstoneDeposit</defName>
+    <label>hellstone deposit</label>
+    <description>地狱岩层中的暗红色矿脉，矿石裂隙透出橙色的微光</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(65,43,47)</color>
+      <colorTwo>(242,101,35)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1100</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>RC_HellstoneRaw</mineableThing>
+      <mineableYield>12</mineableYield>
+      <mineableScatterCommonality>0</mineableScatterCommonality>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_HellstoneRaw</defName>
+    <label>hellstone</label>
+    <description>从地狱采出的暗红色矿物，焦黑的外壳下仍残留着火焰般的光泽</description>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/Hellstone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8,0.8)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <MarketValue>3.2</MarketValue>
+      <Flammability>0</Flammability>
+    </statBases>
+    <stackLimit>75</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Name="RC_UnderworldFixtureBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <pathCost>20</pathCost>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <claimable>false</claimable>
+      <deconstructible>true</deconstructible>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_SpineTree</defName>
+    <label>spine tree</label>
+    <description>仿佛由脊椎和肋骨构成的苍白枯树，根部深扎在焦黑的硫火熔渣中</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/SpineTree</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.7,3.5)</drawSize>
+      <drawOffset>(0,0,1.15)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <pathCost>40</pathCost>
+    <fillPercent>0.35</fillPercent>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_CinderBlossom</defName>
+    <label>cinder blossom</label>
+    <description>从焦灼遗土中伸出的暗红花草，细长的叶片如同未熄的余烬</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/CinderBlossom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2,1.5)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldHellforge</defName>
+    <label>hellforge</label>
+    <description>黑曜石炉膛内仍翻涌着橙红的火光，厚重的砖石承受着长久的炙烤</description>
+    <size>(2,1)</size>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/Hellforge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2,1.5)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>25</Mass>
+      <MarketValue>120</MarketValue>
+    </statBases>
+    <building>
+      <isInert>false</isInert>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <uninstallWork>600</uninstallWork>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(237,116,38,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldAshenPillar</defName>
+    <label>ashen ruin pillar</label>
+    <description>带有暗红雕带的焦黑残柱，上端早已断裂</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/AshenPillar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.9,2.7)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_AshenChest</defName>
+    <label>ashen chest</label>
+    <description>深红色箱盖被焦黑的边框包裹，温热的锁孔仍紧紧封闭着箱体</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/AshenChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.94,0.70)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <building>
+      <deconstructible>false</deconstructible>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldShadowChest</defName>
+    <label>shadow chest</label>
+    <description>镶有金色锁扣的紫黑色宝箱，厚重的箱盖牢牢闭合</description>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/ShadowChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.92,0.70)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <building>
+      <deconstructible>false</deconstructible>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLabCore</defName>
+    <label>havocplate reactor core</label>
+    <description>椭圆装甲包围着炽热的能源核心，管线将两侧熔岩储罐与这座实验室的中心连接起来</description>
+    <size>(9,9)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/HavocCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(9.5,7)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <passability>Impassable</passability>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>13</glowRadius>
+        <glowColor>(245,102,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLavaTank</defName>
+    <label>sealed lava reservoir</label>
+    <description>长条形密封储罐储存着从地狱熔岩湖抽取的热流，厚重的框架维持着内部压力</description>
+    <size>(5,15)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/LavaTank</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,15)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <passability>Impassable</passability>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>13</glowRadius>
+        <glowColor>(245,102,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldDemonBrazier</defName>
+    <label>demon brazier</label>
+    <description>遗迹中的黑铁火盆仍在燃烧，火光映照着灰烬与暗色砖石</description>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/Brazier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15,1.05)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Mass>12</Mass>
+      <MarketValue>60</MarketValue>
+    </statBases>
+    <building>
+      <isInert>false</isInert>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <uninstallWork>300</uninstallWork>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(230,117,66,0)</glowColor>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>0.48</fireSize>
+        <offset>(0,0,0.30)</offset>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldObsidianTable</defName>
+    <label>obsidian table</label>
+    <description>黑曜石制成的旧石桌，边角已被磨得发钝</description>
+    <size>(2,1)</size>
+    <surfaceType>Eat</surfaceType>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/Table</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.25)</drawSize>
+      <drawRotated>false</drawRotated>
+      <color>(65,59,87)</color>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>20</Mass>
+      <MarketValue>80</MarketValue>
+    </statBases>
+    <building>
+      <isInert>false</isInert>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <uninstallWork>400</uninstallWork>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldObsidianChair</defName>
+    <label>obsidian chair</label>
+    <description>遗留在地狱旧居中的暗色石椅</description>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>
+      <texPath>Things/Building/Furniture/DiningChair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawRotated>false</drawRotated>
+      <color>(62,54,78)</color>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <passability>Standable</passability>
+    <building>
+      <isInert>false</isInert>
+      <isSittable>true</isSittable>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <uninstallWork>200</uninstallWork>
+    </building>
+    <statBases>
+      <Comfort>0.45</Comfort>
+      <WorkToBuild>600</WorkToBuild>
+      <Mass>8</Mass>
+      <MarketValue>40</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLabTurret</defName>
+    <label>dormant lab turret</label>
+    <description>隔热装甲保护着实验室的自动防御炮座，炮口下方的指示灯已经熄灭</description>
+    <size>(2,2)</size>
+    <passability>Impassable</passability>
+    <graphicData>
+      <texPath>Things/SunkenSea/Lab/TurretBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+      <drawRotated>false</drawRotated>
+      <color>(235,185,155)</color>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLabArchive</defName>
+    <label>sealed underworld archive</label>
+    <description>密封的嘉登安全箱，耐热外壳上的编码锁仍保持关闭</description>
+    <graphicData>
+      <texPath>Things/SunkenSeaLab/LabSecurityChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2,1.2)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <building>
+      <deconstructible>false</deconstructible>
+    </building>
+  </ThingDef>
+</Defs>

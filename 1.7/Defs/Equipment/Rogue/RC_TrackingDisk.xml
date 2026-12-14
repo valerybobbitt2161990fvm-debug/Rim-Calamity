@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>RC_TrackingDisk</defName>
+    <label>P-LSR: tracking disk</label>
+    <description>A Draedon-engineered rogue throwing disk unlocked by the Sunken Sea schematic. Normal throws deploy a hovering disk that projects a continuous red targeting laser onto an enemy, dealing laser damage roughly every 0.7 seconds. Stealth strikes deploy two alternating disks capable of simultaneously locking onto up to 5 enemies.</description>
+    <techLevel>Industrial</techLevel>
+    <weaponTags Inherit="False">
+      <li>RC_RogueWeapon</li>
+    </weaponTags>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/TrackingDisk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>9500</WorkToMake>
+      <Mass>1.4</Mass>
+      <AccuracyTouch>0.84</AccuracyTouch>
+      <AccuracyShort>0.88</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.78</AccuracyLong>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_DubiousPlating>10</RC_DubiousPlating>
+      <RC_MysteriousCircuitry>8</RC_MysteriousCircuitry>
+      <RC_AerialiteOre>10</RC_AerialiteOre>
+      <RC_SeaPrism>10</RC_SeaPrism>
+      <Steel>25</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>RC_Research_SunkenSeaSchematic</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_TrackingDiskShot</defaultProjectile>
+        <warmupTime>0.75</warmupTime>
+        <range>24</range>
+        <soundCast>ThrowGrenade</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>rim</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.RogueWeaponExtension">
+        <isRogue>true</isRogue>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_TrackingDiskShot</defName>
+    <label>tracking disk</label>
+    <thingClass>RimCalamity.TrackingDiskProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/TrackingDisk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>26</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_TrackingDiskDrone</defName>
+    <label>tracking disk</label>
+    <thingClass>RimCalamity.TrackingDiskDrone</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+</Defs>

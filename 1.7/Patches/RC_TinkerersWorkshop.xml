@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RC_JellyChargedBattery"]/recipeMaker/recipeUsers</xpath>
+    <value>
+      <recipeUsers Inherit="False">
+        <li>RC_TinkerersWorkshop</li>
+      </recipeUsers>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RC_SpiritGlyph"]/recipeMaker/recipeUsers</xpath>
+    <value>
+      <recipeUsers Inherit="False">
+        <li>RC_TinkerersWorkshop</li>
+      </recipeUsers>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RimCalamity.BossRewardTableDef[defName="RC_Reward_DesertScourge"]/drops</xpath>
+    <value>
+      <li>
+        <item>RC_OceanCrest</item>
+        <count>1</count>
+      </li>
+    </value>
+  </Operation>
+</Patch>

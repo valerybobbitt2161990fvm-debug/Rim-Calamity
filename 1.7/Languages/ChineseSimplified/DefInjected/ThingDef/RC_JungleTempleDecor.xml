@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_TempleTable.label>丛林蜥蜴桌</RC_TempleTable.label>
+  <RC_TempleTable.description>丛林蜥蜴桌</RC_TempleTable.description>
+  <RC_TempleChair.label>丛林蜥蜴椅</RC_TempleChair.label>
+  <RC_TempleChair.description>丛林蜥蜴椅</RC_TempleChair.description>
+  <RC_TempleWorkBench.label>丛林蜥蜴工作台</RC_TempleWorkBench.label>
+  <RC_TempleWorkBench.description>丛林蜥蜴工作台</RC_TempleWorkBench.description>
+  <RC_TempleStatue.label>丛林蜥蜴雕像</RC_TempleStatue.label>
+  <RC_TempleStatue.description>丛林蜥蜴雕像</RC_TempleStatue.description>
+  <RC_TempleGuardianStatue.label>丛林蜥蜴守卫雕像</RC_TempleGuardianStatue.label>
+  <RC_TempleGuardianStatue.description>丛林蜥蜴守卫雕像</RC_TempleGuardianStatue.description>
+  <RC_TempleWatcherStatue.label>丛林蜥蜴看守雕像</RC_TempleWatcherStatue.label>
+  <RC_TempleWatcherStatue.description>丛林蜥蜴看守雕像</RC_TempleWatcherStatue.description>
+  <RC_TemplePot.label>丛林蜥蜴陶罐</RC_TemplePot.label>
+  <RC_TemplePot.description>丛林蜥蜴陶罐</RC_TemplePot.description>
+  <RC_TempleLizardKingMural.label>蜥蜴之王壁画</RC_TempleLizardKingMural.label>
+  <RC_TempleLizardKingMural.description>蜥蜴之王壁画</RC_TempleLizardKingMural.description>
+</LanguageData>

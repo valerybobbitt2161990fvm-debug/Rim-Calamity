@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SummonerMinionSlots>Minions</RC_SummonerMinionSlots>
+  <RC_SummonerSentrySlots>Sentries</RC_SummonerSentrySlots>
+  <RC_SummonerPanelTip>Minion slots: {0} / {1}
+Sentry slots: {2} / {3}
+
+Colored cells are occupied, gray cells are free. The two capacities are independent. Temporarily recalled minions retain their reserved slots.</RC_SummonerPanelTip>
+  <RC_SummonerWhipReady>Whip equipped: no additional summon damage penalty.</RC_SummonerWhipReady>
+  <RC_SummonerWhipPenalty>No whip equipped: summons and their damage effects deal {0}% damage. A whip in inventory does not count.</RC_SummonerWhipPenalty>
+  <RC_SummonerEffectiveDamage>Current summon damage multiplier: {0}% (gear and whip modifier; tag damage calculated separately)</RC_SummonerEffectiveDamage>
+  <RC_SentryRemainingShort>{0} seconds left</RC_SentryRemainingShort>
+</LanguageData>

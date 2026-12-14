@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_RogueStealthReady>Stealth Strike Ready · Low Aggro</RC_RogueStealthReady>
+  <RC_RogueStealthCharging>Charging {0}%</RC_RogueStealthCharging>
+  <RC_RogueStealthStrikeText>Stealth Strike!</RC_RogueStealthStrikeText>
+  <RC_RogueStealthHediffTip>Active set: {0}\nStealth: {1} / {2} ({3})\nRegen: {4}/s standing, {5}/s moving ({6} speed)\nStealth Strike: unique weapon attack + x{7} damage, +{8} armor penetration, +25% hit chance (scales only with max stealth)\nAggro reduction: enemies strongly prefer non-stealth targets while stealth is full</RC_RogueStealthHediffTip>
+  <RC_RogueStealthBarTip>{0}'s Stealth: {1} / {2} ({3})\nStealth Strike: unique weapon attack + x{4} damage, +{5} armor penetration, +25% hit chance\nRegen: {6}/s standing, {7}/s moving</RC_RogueStealthBarTip>
+  <RC_RogueHoldStealthLabel>Hold for stealth</RC_RogueHoldStealthLabel>
+  <RC_RogueHoldStealthDesc>When enabled, this colonist holds fire with rogue weapons until stealth reaches 100%, then automatically executes a Stealth Strike (x{0} damage, +{1} armor penetration).</RC_RogueHoldStealthDesc>
+</LanguageData>

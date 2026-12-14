@@ -1,0 +1,780 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef>
+    <defName>RC_UnderworldMonsterCore</defName>
+    <label>infernal core</label>
+    <hitPoints>100</hitPoints>
+    <bleedRate>0</bleedRate>
+    <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>
+    <frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags>
+      <li>ConsciousnessSource</li>
+      <li>MovingLimbCore</li>
+      <li>MovingLimbSegment</li>
+      <li>MovingLimbDigit</li>
+      <li>ManipulationLimbCore</li>
+      <li>ManipulationLimbSegment</li>
+      <li>ManipulationLimbDigit</li>
+      <li>BloodPumpingSource</li>
+      <li>BloodFiltrationSource</li>
+      <li>BreathingSource</li>
+      <li>MetabolismSource</li>
+      <li>SightSource</li>
+      <li>HearingSource</li>
+      <li>EatingSource</li>
+      <li>EatingPathway</li>
+    </tags>
+  </BodyPartDef>
+
+  <BodyDef>
+    <defName>RC_UnderworldMonsterBody</defName>
+    <label>underworld creature</label>
+    <corePart>
+      <def>RC_UnderworldMonsterCore</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+    </corePart>
+  </BodyDef>
+
+  <ThinkTreeDef>
+    <defName>RC_UnderworldMonsterAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_UnderworldMonster"/>
+  </ThinkTreeDef>
+
+  <HediffDef>
+    <defName>RC_BrimstoneFlames</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>brimstone flames</label>
+    <description>Volatile brimstone fire clings to the body, dealing steady burn damage and slowing movement for a short time. Repeated hits refresh the duration.</description>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>240</disappearsAfterTicks>
+      </li>
+      <li Class="RimCalamity.HediffCompProperties_BrimstoneFlames">
+        <tickInterval>30</tickInterval>
+        <burnDamage>1.6</burnDamage>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.08</painOffset>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_UnderworldBurningSphere</defName>
+    <label>burning sphere</label>
+    <thingClass>RimCalamity.UnderworldBurningSphere</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(1,0.45,0.12,1)</color>
+      <drawSize>0.65</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>8.5</speed>
+      <flyOverhead>false</flyOverhead>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_UnderworldDemonScythe</defName>
+    <label>demon scythe</label>
+    <thingClass>RimCalamity.UnderworldDemonScythe</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.28,0.96,1)</color>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>12</speed>
+      <flyOverhead>false</flyOverhead>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_UnderworldBrimstoneDart</defName>
+    <label>brimstone dart</label>
+    <thingClass>RimCalamity.UnderworldBrimstoneDart</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/Monsters/BrimstoneDart</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.82</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>18</speed>
+      <flyOverhead>false</flyOverhead>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef Name="RC_UnderworldMonsterBase" ParentName="AnimalThingBase" Abstract="True">
+    <thingClass>RimCalamity.UnderworldMonster</thingClass>
+    <statBases>
+      <MoveSpeed>3.2</MoveSpeed>
+      <Mass>14</Mass>
+      <MarketValue>0</MarketValue>
+      <ComfyTemperatureMin>-40</ComfyTemperatureMin>
+      <ComfyTemperatureMax>1500</ComfyTemperatureMax>
+      <Flammability>0</Flammability>
+      <LeatherAmount>0</LeatherAmount>
+      <MeatAmount>0</MeatAmount>
+      <Wildness>1</Wildness>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.8</ArmorRating_Heat>
+      <ToxicResistance>1</ToxicResistance>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <PainShockThreshold>999</PainShockThreshold>
+    </statBases>
+    <race>
+      <body>RC_UnderworldMonsterBody</body>
+      <fleshType>Normal</fleshType>
+      <bloodDef/>
+      <bloodSmearDef/>
+      <hasMeat>false</hasMeat>
+      <leatherDef/>
+      <foodType>None</foodType>
+      <hasGenders>false</hasGenders>
+      <needsRest>false</needsRest>
+      <gestationPeriodDays>0</gestationPeriodDays>
+      <disableMating>true</disableMating>
+      <canBecomeShambler>false</canBecomeShambler>
+      <baseBodySize>0.65</baseBodySize>
+      <baseHealthScale>0.75</baseHealthScale>
+      <lifeExpectancy>999</lifeExpectancy>
+      <manhunterOnDamageChance>1</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>1</manhunterOnTameFailChance>
+      <herdAnimal>false</herdAnimal>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
+      <trainability>None</trainability>
+      <isImmuneToInfections>true</isImmuneToInfections>
+      <wildBiomes Inherit="False"/>
+      <hediffGiverSets Inherit="False"/>
+      <thinkTreeMain>RC_UnderworldMonsterAI</thinkTreeMain>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+    </race>
+    <tools Inherit="False">
+      <li>
+        <label>infernal strike</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef Name="RC_UnderworldMonsterKindBase" ParentName="AnimalKindBase" Abstract="True">
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+  </PawnKindDef>
+
+  <!-- 1. Hellbat -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_Hellbat</defName>
+    <label>hellbat</label>
+    <description>A fast, hostile underworld bat that glides over lava and dives straight at intruders, biting with a chance to ignite its prey.</description>
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <Mass>7</Mass>
+      <ArmorRating_Sharp>0.06</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.42</baseBodySize>
+      <baseHealthScale>0.45</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Bat</role>
+        <detectionRadius>26</detectionRadius>
+        <territoryRadius>42</territoryRadius>
+        <drawSize>1.35</drawSize>
+        <flightSpeed>3.9</flightSpeed>
+        <contactDamage>8</contactDamage>
+        <contactCooldownTicks>84</contactCooldownTicks>
+        <igniteChance>0.28</igniteChance>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_HellbatKind</defName>
+    <label>hellbat</label>
+    <race>RC_Hellbat</race>
+    <combatPower>45</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Hellbat</texPath>
+          <drawSize>1.35</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Hellbat</texPath>
+          <drawSize>1.35</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 2. Fire Imp -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_FireImp</defName>
+    <label>fire imp</label>
+    <description>A hostile underworld spellcaster that launches three wall-phasing burning spheres in succession before teleporting to nearby dry ash. Taking damage forces an early retreat warp.</description>
+    <statBases>
+      <MoveSpeed>2.8</MoveSpeed>
+      <Mass>12</Mass>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.58</baseBodySize>
+      <baseHealthScale>0.65</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Imp</role>
+        <detectionRadius>25</detectionRadius>
+        <territoryRadius>40</territoryRadius>
+        <drawSize>1.45</drawSize>
+        <shotWarmupTicks>42</shotWarmupTicks>
+        <shotIntervalTicks>64</shotIntervalTicks>
+        <shotsPerCycle>3</shotsPerCycle>
+        <teleportWindupTicks>45</teleportWindupTicks>
+        <teleportRadius>13</teleportRadius>
+        <teleportTargetClearance>5</teleportTargetClearance>
+        <projectile>RC_UnderworldBurningSphere</projectile>
+        <hellstoneMin>0</hellstoneMin>
+        <hellstoneMax>2</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_FireImpKind</defName>
+    <label>fire imp</label>
+    <race>RC_FireImp</race>
+    <combatPower>65</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/FireImp</texPath>
+          <drawSize>1.45</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/FireImp</texPath>
+          <drawSize>1.45</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 3. Demon -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_UnderworldDemon</defName>
+    <label>demon</label>
+    <description>A winged underworld fiend that hovers over lava lakes and unleashes volleys of spinning demon scythes that start slow and accelerate sharply toward their target.</description>
+    <statBases>
+      <MoveSpeed>3.6</MoveSpeed>
+      <Mass>18</Mass>
+      <ArmorRating_Sharp>0.14</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.85</baseBodySize>
+      <baseHealthScale>1.0</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Demon</role>
+        <detectionRadius>28</detectionRadius>
+        <territoryRadius>46</territoryRadius>
+        <drawSize>1.75</drawSize>
+        <flightSpeed>3.4</flightSpeed>
+        <preferredRange>11</preferredRange>
+        <contactDamage>10</contactDamage>
+        <contactCooldownTicks>80</contactCooldownTicks>
+        <shotWarmupTicks>60</shotWarmupTicks>
+        <shotIntervalTicks>20</shotIntervalTicks>
+        <shotsPerCycle>3</shotsPerCycle>
+        <cycleCooldownTicks>210</cycleCooldownTicks>
+        <projectile>RC_UnderworldDemonScythe</projectile>
+        <hellstoneMin>1</hellstoneMin>
+        <hellstoneMax>3</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_UnderworldDemonKind</defName>
+    <label>demon</label>
+    <race>RC_UnderworldDemon</race>
+    <combatPower>85</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Demon</texPath>
+          <drawSize>1.75</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Demon</texPath>
+          <drawSize>1.75</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 4. Voodoo Demon -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_VoodooDemon</defName>
+    <label>voodoo demon</label>
+    <description>A rare underworld demon clutching an upside-down guide voodoo doll in its talons. Attacks with accelerating demon scythes and always drops the guide voodoo doll when slain.</description>
+    <statBases>
+      <MoveSpeed>3.6</MoveSpeed>
+      <Mass>19</Mass>
+      <ArmorRating_Sharp>0.16</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.9</baseBodySize>
+      <baseHealthScale>1.15</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Demon</role>
+        <detectionRadius>28</detectionRadius>
+        <territoryRadius>46</territoryRadius>
+        <drawSize>1.95</drawSize>
+        <flightSpeed>3.5</flightSpeed>
+        <preferredRange>11</preferredRange>
+        <contactDamage>11</contactDamage>
+        <contactCooldownTicks>80</contactCooldownTicks>
+        <shotWarmupTicks>56</shotWarmupTicks>
+        <shotIntervalTicks>20</shotIntervalTicks>
+        <shotsPerCycle>3</shotsPerCycle>
+        <cycleCooldownTicks>200</cycleCooldownTicks>
+        <projectile>RC_UnderworldDemonScythe</projectile>
+        <dropsVoodooDoll>true</dropsVoodooDoll>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_VoodooDemonKind</defName>
+    <label>voodoo demon</label>
+    <race>RC_VoodooDemon</race>
+    <combatPower>95</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/VoodooDemon</texPath>
+          <drawSize>1.95</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/VoodooDemon</texPath>
+          <drawSize>1.95</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 5. Bone Serpent -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_BoneSerpent</defName>
+    <label>bone serpent</label>
+    <description>A fast burrowing skeletal worm that weaves freely through ash, ruins and lava, surging out to ram intruders along its entire segmented body.</description>
+    <statBases>
+      <MoveSpeed>5.0</MoveSpeed>
+      <Mass>30</Mass>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>1.25</baseBodySize>
+      <baseHealthScale>1.7</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Serpent</role>
+        <detectionRadius>30</detectionRadius>
+        <territoryRadius>54</territoryRadius>
+        <drawSize>1.55</drawSize>
+        <flightSpeed>5.4</flightSpeed>
+        <contactDamage>14</contactDamage>
+        <bodyContactDamage>8</bodyContactDamage>
+        <contactCooldownTicks>65</contactCooldownTicks>
+        <segmentCount>9</segmentCount>
+        <segmentSpacing>0.95</segmentSpacing>
+        <hellstoneMin>2</hellstoneMin>
+        <hellstoneMax>4</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_BoneSerpentKind</defName>
+    <label>bone serpent</label>
+    <race>RC_BoneSerpent</race>
+    <combatPower>110</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/BoneSerpentHead</texPath>
+          <drawSize>1.55</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/BoneSerpentHead</texPath>
+          <drawSize>1.55</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 6. Soul Slurper (Brimstone Crag) -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_SoulSlurper</defName>
+    <label>soul slurper</label>
+    <description>An aggressive obsidian construct prowling the Brimstone Crag. Tracks intruders across brimstone lava, rams at close range, and fires brimstone darts that inflict lingering brimstone flames.</description>
+    <statBases>
+      <MoveSpeed>4.0</MoveSpeed>
+      <Mass>16</Mass>
+      <ArmorRating_Sharp>0.24</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.75</baseBodySize>
+      <baseHealthScale>1.25</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>SoulSlurper</role>
+        <detectionRadius>28</detectionRadius>
+        <territoryRadius>46</territoryRadius>
+        <drawSize>1.65</drawSize>
+        <flightSpeed>4.0</flightSpeed>
+        <preferredRange>9</preferredRange>
+        <contactDamage>13</contactDamage>
+        <contactCooldownTicks>70</contactCooldownTicks>
+        <shotWarmupTicks>45</shotWarmupTicks>
+        <shotIntervalTicks>16</shotIntervalTicks>
+        <shotsPerCycle>2</shotsPerCycle>
+        <cycleCooldownTicks>125</cycleCooldownTicks>
+        <projectile>RC_UnderworldBrimstoneDart</projectile>
+        <inflictsBrimstoneFlames>true</inflictsBrimstoneFlames>
+        <hellstoneMin>1</hellstoneMin>
+        <hellstoneMax>3</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_SoulSlurperKind</defName>
+    <label>soul slurper</label>
+    <race>RC_SoulSlurper</race>
+    <combatPower>105</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/SoulSlurper</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/SoulSlurper</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 7. Despair Stone (Brimstone Crag) -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_DespairStone</defName>
+    <label>despair stone</label>
+    <description>A heavy, jagged stone wheel forged in the Brimstone Crag. It rolls and bounces aggressively across crag ash to crush intruders and sear them with brimstone flames.</description>
+    <statBases>
+      <MoveSpeed>4.2</MoveSpeed>
+      <Mass>28</Mass>
+      <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.95</baseBodySize>
+      <baseHealthScale>1.55</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>DespairStone</role>
+        <detectionRadius>26</detectionRadius>
+        <territoryRadius>44</territoryRadius>
+        <drawSize>1.65</drawSize>
+        <flightSpeed>4.3</flightSpeed>
+        <contactDamage>14</contactDamage>
+        <contactCooldownTicks>68</contactCooldownTicks>
+        <inflictsBrimstoneFlames>true</inflictsBrimstoneFlames>
+        <hellstoneMin>1</hellstoneMin>
+        <hellstoneMax>3</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_DespairStoneKind</defName>
+    <label>despair stone</label>
+    <race>RC_DespairStone</race>
+    <combatPower>110</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/DespairStone</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/DespairStone</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 8. Scryllar (Brimstone Crag) -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_Scryllar</defName>
+    <label>scryllar</label>
+    <description>A crimson hooded wraith native to the Brimstone Crag. It phases effortlessly across lava and ruins to slash intruders with pale scythe claws, entering a furious rush when wounded.</description>
+    <statBases>
+      <MoveSpeed>4.5</MoveSpeed>
+      <Mass>15</Mass>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.80</baseBodySize>
+      <baseHealthScale>1.35</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>Scryllar</role>
+        <detectionRadius>28</detectionRadius>
+        <territoryRadius>46</territoryRadius>
+        <drawSize>1.80</drawSize>
+        <flightSpeed>4.2</flightSpeed>
+        <contactDamage>14</contactDamage>
+        <contactCooldownTicks>62</contactCooldownTicks>
+        <inflictsBrimstoneFlames>true</inflictsBrimstoneFlames>
+        <hellstoneMin>1</hellstoneMin>
+        <hellstoneMax>3</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_ScryllarKind</defName>
+    <label>scryllar</label>
+    <race>RC_Scryllar</race>
+    <combatPower>110</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Scryllar</texPath>
+          <drawSize>1.80</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/Scryllar</texPath>
+          <drawSize>1.80</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 9. Heat Spirit (Brimstone Crag) -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_HeatSpirit</defName>
+    <label>heat spirit</label>
+    <description>A fast-moving charred skull wreathed in streaming brimstone fire. Fragile yet relentless, it hurtles in sweeping comet dives to scorch intruders with brimstone flames.</description>
+    <statBases>
+      <MoveSpeed>5.4</MoveSpeed>
+      <Mass>9</Mass>
+      <ArmorRating_Sharp>0.08</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.06</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.52</baseBodySize>
+      <baseHealthScale>0.55</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>HeatSpirit</role>
+        <detectionRadius>30</detectionRadius>
+        <territoryRadius>48</territoryRadius>
+        <drawSize>1.45</drawSize>
+        <flightSpeed>5.4</flightSpeed>
+        <contactDamage>11</contactDamage>
+        <contactCooldownTicks>64</contactCooldownTicks>
+        <inflictsBrimstoneFlames>true</inflictsBrimstoneFlames>
+        <hellstoneMin>0</hellstoneMin>
+        <hellstoneMax>2</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_HeatSpiritKind</defName>
+    <label>heat spirit</label>
+    <race>RC_HeatSpirit</race>
+    <combatPower>75</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/HeatSpirit</texPath>
+          <drawSize>1.45</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/HeatSpirit</texPath>
+          <drawSize>1.45</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <!-- 10. Calamity Eye (Brimstone Crag) -->
+  <ThingDef ParentName="RC_UnderworldMonsterBase">
+    <defName>RC_CalamityEye</defName>
+    <label>calamity eye</label>
+    <description>An obsidian-armored burning eyeball patrolling the Brimstone Crag. It arcs through the air to ram intruders with brimstone flames, accelerating sharply once reduced below half health.</description>
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <Mass>16</Mass>
+      <ArmorRating_Sharp>0.24</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.16</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.78</baseBodySize>
+      <baseHealthScale>1.20</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.UnderworldMonsterProperties">
+        <role>CalamityEye</role>
+        <detectionRadius>29</detectionRadius>
+        <territoryRadius>46</territoryRadius>
+        <drawSize>1.65</drawSize>
+        <flightSpeed>4.5</flightSpeed>
+        <contactDamage>13</contactDamage>
+        <contactCooldownTicks>66</contactCooldownTicks>
+        <inflictsBrimstoneFlames>true</inflictsBrimstoneFlames>
+        <hellstoneMin>1</hellstoneMin>
+        <hellstoneMax>3</hellstoneMax>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_UnderworldMonsterKindBase">
+    <defName>RC_CalamityEyeKind</defName>
+    <label>calamity eye</label>
+    <race>RC_CalamityEye</race>
+    <combatPower>105</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/CalamityEye</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/Underworld/Monsters/CalamityEye</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <RimCalamity.UnderworldPopulationDef>
+    <defName>RC_UnderworldPopulation</defName>
+    <label>地狱敌对生物</label>
+    <description>殖民者在地狱时，维持主地狱区与硫火之崖的敌对生物</description>
+    <maxMainMonsters>20</maxMainMonsters>
+    <initialMainCount>16</initialMainCount>
+    <replenishMainCount>5</replenishMainCount>
+    <maxCragMonsters>10</maxCragMonsters>
+    <initialCragCount>8</initialCragCount>
+    <replenishCragCount>3</replenishCragCount>
+    <replenishIntervalTicks>24000</replenishIntervalTicks>
+    <retryTicks>1800</retryTicks>
+    <minimumPawnDistance>22</minimumPawnDistance>
+    <cragMaxX>84</cragMaxX>
+    <mainKinds>
+      <li>RC_HellbatKind</li>
+      <li>RC_HellbatKind</li>
+      <li>RC_HellbatKind</li>
+      <li>RC_FireImpKind</li>
+      <li>RC_FireImpKind</li>
+      <li>RC_UnderworldDemonKind</li>
+      <li>RC_UnderworldDemonKind</li>
+      <li>RC_BoneSerpentKind</li>
+      <li>RC_VoodooDemonKind</li>
+    </mainKinds>
+    <cragKinds>
+      <li>RC_SoulSlurperKind</li>
+      <li>RC_DespairStoneKind</li>
+      <li>RC_ScryllarKind</li>
+      <li>RC_HeatSpiritKind</li>
+      <li>RC_CalamityEyeKind</li>
+      <li>RC_SoulSlurperKind</li>
+      <li>RC_DespairStoneKind</li>
+      <li>RC_ScryllarKind</li>
+      <li>RC_HeatSpiritKind</li>
+      <li>RC_CalamityEyeKind</li>
+    </cragKinds>
+  </RimCalamity.UnderworldPopulationDef>
+</Defs>

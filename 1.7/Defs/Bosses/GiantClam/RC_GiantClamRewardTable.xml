@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_GiantClam</defName>
+    <drops>
+      <li><item>RC_SeaStoneBlocks</item><count>30~40</count></li>
+      <li><item>RC_GiantClamRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li>
+        <choices>
+          <li>RC_AmidiasPendant</li>
+          <li>RC_GiantPearl</li>
+        </choices>
+        <rollEachChance>0.33333334</rollEachChance>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

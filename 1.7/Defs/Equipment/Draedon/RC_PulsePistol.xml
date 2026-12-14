@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>RC_PulsePistol</defName>
+    <label>P-PLS: pulse pistol</label>
+    <description>A Draedon-engineered short-range magic pistol unlocked by the Sunken Sea schematic. Fires a homing violet energy orb that splits into two smaller orbs on hit with damage decay; if an orb kills or downs an enemy, it splits again to chain through nearby foes.</description>
+    <techLevel>Industrial</techLevel>
+    <weaponTags Inherit="False">
+      <li>RC_MagicWeapon</li>
+    </weaponTags>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/PulsePistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.92</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Autopistol</soundInteract>
+    <statBases>
+      <WorkToMake>10500</WorkToMake>
+      <Mass>1.3</Mass>
+      <AccuracyTouch>0.88</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.80</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.15</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_DubiousPlating>10</RC_DubiousPlating>
+      <RC_MysteriousCircuitry>8</RC_MysteriousCircuitry>
+      <RC_AerialiteOre>10</RC_AerialiteOre>
+      <RC_SeaPrism>10</RC_SeaPrism>
+      <Steel>20</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>RC_Research_SunkenSeaSchematic</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_PulsePistolShot</defaultProjectile>
+        <warmupTime>0.45</warmupTime>
+        <range>16</range>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Magic</damageClass>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_PulsePistolShot</defName>
+    <label>pulse orb</label>
+    <thingClass>RimCalamity.PulsePistolProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.28,1)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>30</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_PulseOrb</defName>
+    <label>violet pulse orb</label>
+    <thingClass>RimCalamity.PulseOrbThing</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+</Defs>

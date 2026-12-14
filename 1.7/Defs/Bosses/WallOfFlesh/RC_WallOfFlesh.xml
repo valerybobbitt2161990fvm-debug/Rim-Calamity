@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_WallOfFlesh</defName>
+    <label>wall of flesh</label>
+    <description>A vast wall of living flesh advances from one edge and holds the center. Its body runs from the top of the map to the bottom. The mouth and both eyes share one life pool. Its eyes charge lasers, and tethered Hungry defend its front. Its eyes and mouth drift along the wall. Pawns belonging to the colony that stay behind it are seized by fleshy tongues from its mouth or eyes and pulled to safe ground in front.</description>
+    <thingClass>RimCalamity.WallOfFleshMouth</thingClass>
+    <statBases>
+      <Flammability>0</Flammability>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>4</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.WallOfFleshSettings">
+        <health>1450</health>
+        <entrySpeed>0.18</entrySpeed>
+        <hoverSpeed>0.055</hoverSpeed>
+        <bodyWidth>9</bodyWidth>
+        <bodyHeight>32</bodyHeight>
+        <hoverAmplitude>9</hoverAmplitude>
+        <hoverPeriod>720</hoverPeriod>
+        <eyeOffset>10</eyeOffset>
+        <eyeSize>4.8</eyeSize>
+        <mouthSize>6</mouthSize>
+        <laserCycle>340</laserCycle>
+        <laserWindup>65</laserWindup>
+        <laserLock>25</laserLock>
+        <laserBurst>3</laserBurst>
+        <laserBurstSpacing>14</laserBurstSpacing>
+        <laserRange>58</laserRange>
+        <hungryCount>6</hungryCount>
+        <hungryHealth>40</hungryHealth>
+        <contactDamage>10</contactDamage>
+        <abandonTicks>600</abandonTicks>
+        <pullScanInterval>15</pullScanInterval>
+        <pullExtendTicks>12</pullExtendTicks>
+        <pullTravelTicks>30</pullTravelTicks>
+        <pullBehindMargin>0.5</pullBehindMargin>
+        <pullFrontDistance>14</pullFrontDistance>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_WallOfFleshKind</defName>
+    <label>wall of flesh</label>
+    <race>RC_WallOfFlesh</race>
+    <combatPower>360</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>6</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>6</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_WallOfFleshEye</defName>
+    <label>wall of flesh eye</label>
+    <description>An eye of the Wall of Flesh. It glows and fixes its aim before firing a short laser burst. Damage is transferred to the same life pool as the mouth.</description>
+    <thingClass>RimCalamity.WallOfFleshEye</thingClass>
+    <statBases>
+      <Flammability>0</Flammability>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_WallOfFleshEyeKind</defName>
+    <label>wall of flesh eye</label>
+    <race>RC_WallOfFleshEye</race>
+    <combatPower>40</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Eye</texPath>
+          <drawSize>4.8</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Eye</texPath>
+          <drawSize>4.8</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_WofHungry</defName>
+    <label>the hungry</label>
+    <description>A ravenous jaw on a fleshy tether. It lashes out within the reach of its sinew; once badly wounded it detaches and chases independently.</description>
+    <thingClass>RimCalamity.WallOfFleshMinion</thingClass>
+    <statBases>
+      <Flammability>0</Flammability>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.7</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_WofHungryKind</defName>
+    <label>the hungry</label>
+    <race>RC_WofHungry</race>
+    <combatPower>40</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>1.65</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WofLaser</defName>
+    <label>flesh wall laser</label>
+    <description>A short red-white laser fired after the eye finishes charging.</description>
+    <thingClass>RimCalamity.WallOfFleshLaser</thingClass>
+    <graphicData>
+      <texPath>Developer/danmaku_orb_red</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>24</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WofLaser_Death</defName>
+    <label>flesh wall laser</label>
+    <description>A faster red-white laser fired by the Wall of Flesh on Death difficulty.</description>
+    <thingClass>RimCalamity.WallOfFleshLaser</thingClass>
+    <graphicData>
+      <texPath>Developer/danmaku_orb_red</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>0.35</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>29</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>RC_WofFleshPull</defName>
+    <label>fleshy tongue pull</label>
+    <description>The Wall of Flesh drags a pawn from behind the wall to its front with a fleshy tongue.</description>
+    <thingClass>RimCalamity.WallOfFleshPullFlyer</thingClass>
+    <pawnFlyer>
+      <workerClass>RimCalamity.WallOfFleshPullWorker</workerClass>
+      <flightDurationMin>0.5</flightDurationMin>
+      <flightSpeed>500</flightSpeed>
+      <heightFactor>0</heightFactor>
+    </pawnFlyer>
+  </ThingDef>
+</Defs>

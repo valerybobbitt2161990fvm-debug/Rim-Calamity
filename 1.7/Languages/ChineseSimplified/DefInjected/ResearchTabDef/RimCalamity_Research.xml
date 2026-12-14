@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- ===== 边缘灾厄研究页签 ===== -->
+  <!-- EN: Rim Calamity -->
+  <HuntOfRimGods_ResearchTab.label>边缘灾厄</HuntOfRimGods_ResearchTab.label>
+  <!-- EN: Rim Calamity -->
+  <HuntOfRimGods_ResearchTab.generalTitle>边缘灾厄</HuntOfRimGods_ResearchTab.generalTitle>
+  <HuntOfRimGods_ResearchTab.generalDescription>在此可查看需要击败的boss并且解锁对应科技（注意：请在击败了对应boss后阅读对应的传颂之物才能解锁对应科技）</HuntOfRimGods_ResearchTab.generalDescription>
+</LanguageData>

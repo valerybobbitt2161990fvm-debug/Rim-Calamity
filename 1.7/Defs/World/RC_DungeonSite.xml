@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="Site">
+    <defName>RC_DungeonSite</defName>
+    <label>the Dungeon</label>
+    <description>A pair of crenellated blue towers guards an old road into the hillside. Long galleries and a buried archive lie beyond the gatehouse.</description>
+    <worldObjectClass>RimCalamity.DungeonSite</worldObjectClass>
+    <mapGenerator>RC_DungeonMapGenerator</mapGenerator>
+    <overrideMapSize>(200,1,200)</overrideMapSize>
+    <texture>RimCalamity/Dungeon/Site</texture>
+    <expandingIconTexture>RimCalamity/Dungeon/Site</expandingIconTexture>
+    <comps Inherit="False">
+      <li Class="WorldObjectCompProperties_FormCaravan"/>
+      <li Class="WorldObjectCompProperties_EnterCooldown"/>
+      <li Class="WorldObjectCompProperties_TimedDetectionRaids"/>
+    </comps>
+  </WorldObjectDef>
+  <SitePartDef>
+    <defName>RC_DungeonSitePart</defName>
+    <label>dungeon gatehouse</label>
+    <description>The old road ends in an open courtyard. Empty windows overlook the paving from the gatehouse above.</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>RimCalamity/Dungeon/Site</siteTexture>
+    <expandingIconTexture>RimCalamity/Dungeon/Site</expandingIconTexture>
+    <minMapSize>(200,1,200)</minMapSize>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+  </SitePartDef>
+  <MapGeneratorDef>
+    <defName>RC_DungeonMapGenerator</defName>
+    <label>the Dungeon</label>
+    <defaultUnderGridTerrain>Soil</defaultUnderGridTerrain>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>ElevationFertility</li>
+      <li>RC_DungeonGeneration</li>
+    </genSteps>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>RC_DungeonGeneration</defName>
+    <order>10000</order>
+    <genStep Class="RimCalamity.GenStep_DungeonLayout"/>
+  </GenStepDef>
+</Defs>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AerospecHelm.label>天蓝战盔</RC_AerospecHelm.label>
+  <RC_AerospecHelm.description>由天蓝矿打造的战盔，与天蓝胸甲、天蓝护腿同时穿戴时，触发套装效果</RC_AerospecHelm.description>
+  <RC_AerospecHelmet.label>天蓝头盔</RC_AerospecHelmet.label>
+  <RC_AerospecHelmet.description>由天蓝矿打造的头盔，与天蓝胸甲、天蓝护腿同时穿戴时，触发套装效果</RC_AerospecHelmet.description>
+  <RC_AerospecHeadgear.label>天蓝盗贼盔</RC_AerospecHeadgear.label>
+  <RC_AerospecHeadgear.description>由天蓝矿打造的盗贼头盔，与天蓝胸甲、护腿同时穿戴时启用盗贼套装</RC_AerospecHeadgear.description>
+  <RC_AerospecBreastplate.label>天蓝胸甲</RC_AerospecBreastplate.label>
+  <RC_AerospecBreastplate.description>用天蓝矿锻造的胸甲，穿戴完整套装后触发套装效果</RC_AerospecBreastplate.description>
+  <RC_AerospecLeggings.label>天蓝护腿</RC_AerospecLeggings.label>
+  <RC_AerospecLeggings.description>用天蓝矿锻造的腿甲，穿戴完整套装后触发套装效果</RC_AerospecLeggings.description>
+  <RC_AerialiteRetaliationFeather.label>天蓝落羽</RC_AerialiteRetaliationFeather.label>
+</LanguageData>

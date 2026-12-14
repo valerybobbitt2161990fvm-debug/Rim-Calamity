@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_CrownJewel</defName>
+    <label>王冠宝石</label>
+    <description>史莱姆王王冠中蕴藏生命力的宝石，佩戴时获得“宝石祝福”：自然愈合速度提高25%，失血速度降低25%</description>
+    <thingClass>RimCalamity.Apparel_CrownJewel</thingClass>
+    <graphicData><texPath>RimCalamity/Rewards/CrownJewel</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_CrownBlessing</defName>
+    <label>宝石祝福</label>
+    <description>王冠宝石的生命力庇护着佩戴者，\n\n自然愈合速度：+25%\n失血速度：−25%</description>
+    <hediffClass>RimCalamity.Hediff_CrownBlessing</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <defaultLabelColor>(0.65,0.9,0.7)</defaultLabelColor>
+  </HediffDef>
+</Defs>

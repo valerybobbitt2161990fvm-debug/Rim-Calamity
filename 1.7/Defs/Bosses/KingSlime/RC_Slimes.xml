@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef>
+    <defName>RC_SlimeMass</defName><label>凝胶躯体</label>
+    <hitPoints>30</hitPoints><bleedRate>0</bleedRate><permanentInjuryChanceFactor>0</permanentInjuryChanceFactor><frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags>
+      <li>ConsciousnessSource</li><li>MovingLimbCore</li><li>MovingLimbSegment</li><li>MovingLimbDigit</li>
+      <li>BloodPumpingSource</li><li>BloodFiltrationSource</li><li>BreathingSource</li><li>MetabolismSource</li>
+      <li>SightSource</li><li>HearingSource</li><li>EatingSource</li><li>EatingPathway</li>
+    </tags>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>RC_SlimeBody</defName><label>史莱姆</label>
+    <corePart><def>RC_SlimeMass</def><height>Middle</height><depth>Outside</depth></corePart>
+  </BodyDef>
+
+  <ThingDef Name="RC_SlimeRaceBase" ParentName="AnimalThingBase" Abstract="True">
+    <statBases>
+      <MoveSpeed>2.5</MoveSpeed><Mass>8</Mass><MarketValue>20</MarketValue>
+      <ComfyTemperatureMin>-10</ComfyTemperatureMin><ComfyTemperatureMax>45</ComfyTemperatureMax>
+      <LeatherAmount>0</LeatherAmount><MeatAmount>0</MeatAmount><Wildness>0.65</Wildness>
+    </statBases>
+    <race>
+      <body>RC_SlimeBody</body><fleshType>Normal</fleshType>
+      <bloodDef/><bloodSmearDef/>
+      <hasMeat>false</hasMeat><leatherDef/>
+      <foodType>None</foodType><hasGenders>false</hasGenders><needsRest>false</needsRest>
+      <gestationPeriodDays>0</gestationPeriodDays><disableMating>true</disableMating>
+      <canBecomeShambler>false</canBecomeShambler><baseBodySize>0.4</baseBodySize><baseHealthScale>1</baseHealthScale>
+      <lifeExpectancy>20</lifeExpectancy><manhunterOnDamageChance>1</manhunterOnDamageChance>
+      <ageGenerationCurve><points><li>(0.5,0)</li><li>(1,1)</li><li>(4,1)</li><li>(5,0)</li></points></ageGenerationCurve>
+      <manhunterOnTameFailChance>0</manhunterOnTameFailChance><herdAnimal>false</herdAnimal>
+      <herdMigrationAllowed>false</herdMigrationAllowed><trainability>None</trainability>
+      <wildBiomes Inherit="False"/><hediffGiverSets Inherit="False"/>
+      <lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges>
+    </race>
+    <tools><li><label>凝胶撞击</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_BlueSlime</defName><label>蓝史莱姆</label>
+    <description>在温暖湿润地区游荡的中立凝胶生物，遭到攻击时会反击，猎杀后可在屠宰台处理为凝胶</description>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef Name="RC_SlimeKindBase" ParentName="AnimalKindBase" Abstract="True">
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0.5</ecoSystemWeight>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlueSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlueSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_BlueSlimeKind</defName><label>蓝史莱姆</label><race>RC_BlueSlime</race><combatPower>15</combatPower>
+  </PawnKindDef>
+
+  <!-- 多色与地形史莱姆，由地表种群按群系权重投放 -->
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_GreenSlime</defName><label>绿史莱姆</label>
+    <description>温带草地与森林常见的凝胶生物，猎杀后可处理为凝胶</description>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_GreenSlimeKind</defName><label>绿史莱姆</label><race>RC_GreenSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/GreenSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/GreenSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_PurpleSlime</defName><label>紫史莱姆</label>
+    <description>出没于腐化之地的紫色史莱姆</description>
+    <butcherProducts><RC_Gel>12</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_PurpleSlimeKind</defName><label>紫史莱姆</label><race>RC_PurpleSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/PurpleSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/PurpleSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_RedSlime</defName><label>红史莱姆</label>
+    <description>游荡在猩红之地的红色史莱姆</description>
+    <butcherProducts><RC_Gel>12</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_RedSlimeKind</defName><label>红史莱姆</label><race>RC_RedSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/RedSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/RedSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_YellowSlime</defName><label>黄史莱姆</label>
+    <description>干燥地带与荒原中的黄色史莱姆</description>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_YellowSlimeKind</defName><label>黄史莱姆</label><race>RC_YellowSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/YellowSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/YellowSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_BlackSlime</defName><label>黑史莱姆</label>
+    <description>偏爱阴暗岩层的黑色史莱姆，屠宰可得较多凝胶</description>
+    <statBases><MoveSpeed>2.2</MoveSpeed><MarketValue>25</MarketValue></statBases>
+    <butcherProducts><RC_Gel>18</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_BlackSlimeKind</defName><label>黑史莱姆</label><race>RC_BlackSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlackSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlackSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_PinkySlime</defName><label>粉史莱姆</label>
+    <description>稀有的粉红史莱姆，体型娇小却蕴含大量凝胶</description>
+    <statBases><MoveSpeed>3.4</MoveSpeed><MarketValue>40</MarketValue></statBases>
+    <race><baseBodySize>0.3</baseBodySize><baseHealthScale>0.8</baseHealthScale></race>
+    <tools Inherit="False"><li><label>凝胶撞击</label><capacities><li>Blunt</li></capacities><power>3</power><cooldownTime>1.6</cooldownTime></li></tools>
+    <butcherProducts><RC_Gel>30</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_PinkySlimeKind</defName><label>粉史莱姆</label><race>RC_PinkySlime</race><combatPower>10</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/PinkySlime</texPath><drawSize>0.9</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/PinkySlime</texPath><drawSize>0.9</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_IceSlime</defName><label>冰雪史莱姆</label>
+    <description>冰原与寒带中的冰雪史莱姆</description>
+    <statBases><ComfyTemperatureMin>-60</ComfyTemperatureMin><MarketValue>22</MarketValue></statBases>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_IceSlimeKind</defName><label>冰雪史莱姆</label><race>RC_IceSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/IceSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/IceSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_SpikedIceSlime</defName><label>尖刺冰雪史莱姆</label>
+    <description>背脊生着冰刺的冰雪史莱姆变种，屠宰可得更多凝胶</description>
+    <statBases><MoveSpeed>2.3</MoveSpeed><MarketValue>25</MarketValue></statBases>
+    <race><baseHealthScale>1.25</baseHealthScale></race>
+    <tools Inherit="False"><li><label>冰刺撞击</label><capacities><li>Blunt</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li></tools>
+    <butcherProducts><RC_Gel>20</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_SpikedIceSlimeKind</defName><label>尖刺冰雪史莱姆</label><race>RC_SpikedIceSlime</race><combatPower>25</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SpikedIceSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SpikedIceSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_JungleSlime</defName><label>丛林史莱姆</label>
+    <description>热带雨林与地下丛林中的翠绿史莱姆</description>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_JungleSlimeKind</defName><label>丛林史莱姆</label><race>RC_JungleSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/JungleSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/JungleSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_SandSlime</defName><label>沙史莱姆</label>
+    <description>沙漠与旱地中的沙色史莱姆</description>
+    <statBases><ComfyTemperatureMax>60</ComfyTemperatureMax></statBases>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_SandSlimeKind</defName><label>沙史莱姆</label><race>RC_SandSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SandSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SandSlime</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_LavaSlime</defName><label>熔岩史莱姆</label>
+    <description>地狱熔岩带特有的熔岩史莱姆，不畏高温</description>
+    <statBases><ComfyTemperatureMax>200</ComfyTemperatureMax><Flammability>0</Flammability><MarketValue>25</MarketValue></statBases>
+    <butcherProducts><RC_Gel>20</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_LavaSlimeKind</defName><label>熔岩史莱姆</label><race>RC_LavaSlime</race><combatPower>20</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/LavaSlime</texPath><drawSize>1.3</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/LavaSlime</texPath><drawSize>1.3</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_UmbrellaSlime</defName><label>雨伞史莱姆</label>
+    <description>撑着红白雨伞的奇异史莱姆，常在雨天出没</description>
+    <statBases><MarketValue>25</MarketValue></statBases>
+    <butcherProducts><RC_Gel>15</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_UmbrellaSlimeKind</defName><label>雨伞史莱姆</label><race>RC_UmbrellaSlime</race><combatPower>15</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/UmbrellaSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/UmbrellaSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_CorruptSlime</defName><label>腐化史莱姆</label>
+    <description>腐化之地深处的腐化史莱姆，体型庞大</description>
+    <statBases><MoveSpeed>2.2</MoveSpeed><MarketValue>35</MarketValue></statBases>
+    <race><baseHealthScale>1.4</baseHealthScale></race>
+    <tools Inherit="False"><li><label>腐化撞击</label><capacities><li>Blunt</li></capacities><power>7</power><cooldownTime>2.2</cooldownTime></li></tools>
+    <butcherProducts><RC_Gel>25</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_CorruptSlimeKind</defName><label>腐化史莱姆</label><race>RC_CorruptSlime</race><combatPower>30</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/CorruptSlime</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/CorruptSlime</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_Crimslime</defName><label>猩红史莱姆</label>
+    <description>猩红之地深处的猩红史莱姆，体型庞大</description>
+    <statBases><MoveSpeed>2.2</MoveSpeed><MarketValue>35</MarketValue></statBases>
+    <race><baseHealthScale>1.4</baseHealthScale></race>
+    <tools Inherit="False"><li><label>猩红撞击</label><capacities><li>Blunt</li></capacities><power>7</power><cooldownTime>2.2</cooldownTime></li></tools>
+    <butcherProducts><RC_Gel>25</RC_Gel></butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_CrimslimeKind</defName><label>猩红史莱姆</label><race>RC_Crimslime</race><combatPower>30</combatPower>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/Crimslime</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/Crimslime</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThinkTreeDef><defName>RC_KingSlimeAI</defName><thinkRoot Class="RimCalamity.JobGiver_KingSlime"/></ThinkTreeDef>
+  <ThinkTreeDef><defName>RC_KingSlimeConstant</defName><thinkRoot Class="ThinkNode_Priority"/></ThinkTreeDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_KingSlime</defName><label>史莱姆王</label><thingClass>RimCalamity.KingSlime</thingClass>
+    <description>头戴王冠的巨大史莱姆，以沉重的跃击攻击敌人，受伤后身体会逐渐缩小</description>
+    <race><thinkTreeMain>RC_KingSlimeAI</thinkTreeMain><thinkTreeConstant>RC_KingSlimeConstant</thinkTreeConstant><baseBodySize>5</baseBodySize><baseHealthScale>10</baseHealthScale><manhunterOnDamageChance>0</manhunterOnDamageChance></race>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_KingSlimeKind</defName><label>史莱姆王</label><race>RC_KingSlime</race><combatPower>180</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <modExtensions><li Class="RimCalamity.DefModExtension_OldGodKind"><skipDescent>true</skipDescent></li></modExtensions>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlueSlime</texPath><drawSize>5.8</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/BlueSlime</texPath><drawSize>5.8</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeRaceBase">
+    <defName>RC_SlimeJewel</defName><label>王冠宝石</label><thingClass>RimCalamity.SlimeJewel</thingClass>
+    <description>从王冠中升起的宝石，会射出飞弹并冲撞敌人</description>
+    <race><thinkTreeMain>RC_KingSlimeAI</thinkTreeMain><thinkTreeConstant>RC_KingSlimeConstant</thinkTreeConstant><baseBodySize>1</baseBodySize><baseHealthScale>4</baseHealthScale><manhunterOnDamageChance>0</manhunterOnDamageChance></race>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_SlimeJewelKind</defName><label>王冠宝石</label><race>RC_SlimeJewel</race><combatPower>30</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SlimeJewel</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Slimes/SlimeJewel</texPath><drawSize>1.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SlimeJewelBolt</defName><label>宝石飞弹</label><thingClass>Bullet</thingClass>
+    <graphicData><texPath>RimCalamity/Slimes/SlimeJewel</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>24</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_Gel</defName><label>凝胶</label>
+    <description>从史莱姆体内取得的可燃凝胶，可作为燃料</description>
+    <graphicData><texPath>RimCalamity/Slimes/Gel</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories><stackLimit>75</stackLimit>
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>1.2</MarketValue><Mass>0.2</Mass><Flammability>1</Flammability><DeteriorationRate>0.5</DeteriorationRate></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_SlimeCrown</defName><label>史莱姆王冠</label>
+    <description>由300白银与30份凝胶制成的一次性王冠，放在地上使用可召唤史莱姆王，成功后消耗一顶</description>
+    <graphicData><texPath>RimCalamity/Slimes/KingCrown</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories><stackLimit>10</stackLimit><tradeability>None</tradeability>
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>100</MarketValue><Mass>0.5</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>召唤史莱姆王</useLabel><useDuration>120</useDuration><showUseGizmo>true</showUseGizmo></li>
+      <li Class="RimCalamity.CompProperties_SlimeCrown"/>
+    </comps>
+  </ThingDef>
+  <RecipeDef>
+    <defName>RC_MakeSlimeCrown</defName><label>制作史莱姆王冠</label><description>将白银和凝胶制成一顶可召唤史莱姆王的王冠</description><jobString>正在制作史莱姆王冠</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat><workAmount>600</workAmount><workSkill>Crafting</workSkill>
+    <ingredients><li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>30</count></li><li><filter><thingDefs><li>RC_Gel</li></thingDefs></filter><count>30</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Silver</li><li>RC_Gel</li></thingDefs></fixedIngredientFilter>
+    <products><RC_SlimeCrown>1</RC_SlimeCrown></products>
+    <recipeUsers><li>CraftingSpot</li><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+  <RimCalamity.SlimePopulationDef>
+    <defName>RC_SlimeSurfacePopulation</defName>
+    <label>史莱姆种群</label>
+    <description>各群系殖民地周围与 RC 特殊地形中维持的固定史莱姆数量，独立于野生动物刷新密度，被猎杀后按天补充到上限；普通环境以蓝绿史莱姆为主，冰原、沙漠、丛林、腐化、猩红与地狱分别偏向对应的地形史莱姆，雨天更容易遇到雨伞史莱姆</description>
+    <slimeKind>RC_BlueSlimeKind</slimeKind>
+    <kinds>
+      <li><kind>RC_BlueSlimeKind</kind><weight>8</weight><surfaceOnly>true</surfaceOnly></li>
+      <li><kind>RC_GreenSlimeKind</kind><weight>9</weight><surfaceOnly>true</surfaceOnly>
+        <boostBiomes><li>TemperateForest</li><li>Grasslands</li><li>Glowforest</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_PinkySlimeKind</kind><weight>0.4</weight><surfaceOnly>true</surfaceOnly></li>
+      <li><kind>RC_UmbrellaSlimeKind</kind><weight>1.5</weight><surfaceOnly>true</surfaceOnly><rainMultiplier>10</rainMultiplier></li>
+      <li><kind>RC_YellowSlimeKind</kind><weight>2</weight><surfaceOnly>true</surfaceOnly>
+        <boostBiomes><li>Desert</li><li>ExtremeDesert</li><li>AridShrubland</li><li>Grasslands</li></boostBiomes><boostMultiplier>2.5</boostMultiplier></li>
+      <li><kind>RC_BlackSlimeKind</kind><weight>1.5</weight><surfaceOnly>true</surfaceOnly>
+        <boostBiomes><li>Underground</li></boostBiomes><boostMultiplier>4</boostMultiplier></li>
+      <li><kind>RC_SandSlimeKind</kind><weight>10</weight>
+        <onlyBiomes><li>Desert</li><li>ExtremeDesert</li><li>AridShrubland</li><li>Scarlands</li></onlyBiomes>
+        <boostBiomes><li>Desert</li><li>ExtremeDesert</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_IceSlimeKind</kind><weight>10</weight>
+        <onlyBiomes><li>IceSheet</li><li>SeaIce</li><li>Tundra</li><li>BorealForest</li><li>ColdBog</li><li>GlacialPlain</li></onlyBiomes>
+        <boostBiomes><li>IceSheet</li><li>SeaIce</li><li>GlacialPlain</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_SpikedIceSlimeKind</kind><weight>3</weight>
+        <onlyBiomes><li>IceSheet</li><li>SeaIce</li><li>Tundra</li><li>BorealForest</li><li>ColdBog</li><li>GlacialPlain</li></onlyBiomes>
+        <boostBiomes><li>IceSheet</li><li>SeaIce</li><li>GlacialPlain</li></boostBiomes><boostMultiplier>2.5</boostMultiplier></li>
+      <li><kind>RC_JungleSlimeKind</kind><weight>10</weight>
+        <onlyBiomes><li>TropicalRainforest</li><li>TropicalSwamp</li><li>RC_JungleUnderground</li></onlyBiomes>
+        <boostBiomes><li>TropicalRainforest</li><li>TropicalSwamp</li><li>RC_JungleUnderground</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_LavaSlimeKind</kind><weight>12</weight>
+        <onlyBiomes><li>RC_UnderworldBiome</li><li>LavaField</li></onlyBiomes>
+        <boostBiomes><li>RC_UnderworldBiome</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_PurpleSlimeKind</kind><weight>10</weight>
+        <onlyBiomes><li>RC_CorruptionSurface</li><li>RC_CorruptionCavern</li></onlyBiomes>
+        <boostBiomes><li>RC_CorruptionSurface</li></boostBiomes><boostMultiplier>1.5</boostMultiplier></li>
+      <li><kind>RC_CorruptSlimeKind</kind><weight>3</weight>
+        <onlyBiomes><li>RC_CorruptionSurface</li><li>RC_CorruptionCavern</li></onlyBiomes>
+        <boostBiomes><li>RC_CorruptionCavern</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+      <li><kind>RC_RedSlimeKind</kind><weight>10</weight>
+        <onlyBiomes><li>RC_CrimsonSurface</li><li>RC_CrimsonCavern</li></onlyBiomes>
+        <boostBiomes><li>RC_CrimsonSurface</li></boostBiomes><boostMultiplier>1.5</boostMultiplier></li>
+      <li><kind>RC_CrimslimeKind</kind><weight>3</weight>
+        <onlyBiomes><li>RC_CrimsonSurface</li><li>RC_CrimsonCavern</li></onlyBiomes>
+        <boostBiomes><li>RC_CrimsonCavern</li></boostBiomes><boostMultiplier>2</boostMultiplier></li>
+    </kinds>
+    <biomes>
+      <li>RC_CorruptionSurface</li><li>RC_CrimsonSurface</li>
+      <li>RC_CorruptionCavern</li><li>RC_CrimsonCavern</li>
+      <li>RC_JungleUnderground</li><li>RC_UnderworldBiome</li>
+    </biomes>
+    <allowPocketMaps>true</allowPocketMaps>
+    <maximumSlimes>12</maximumSlimes>
+    <initialCount>12</initialCount>
+    <replenishCount>6</replenishCount>
+    <packMin>2</packMin>
+    <packMax>4</packMax>
+    <packRadius>4</packRadius>
+    <initialDelayTicks>600</initialDelayTicks>
+    <replenishIntervalTicks>30000</replenishIntervalTicks>
+    <retryTicks>1800</retryTicks>
+    <minimumPawnDistance>30</minimumPawnDistance>
+    <minimumHomeDistance>12</minimumHomeDistance>
+    <anyBiome>true</anyBiome>
+  </RimCalamity.SlimePopulationDef>
+</Defs>

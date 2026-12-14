@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_CobaltShield"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.BasicAccessorySettings">
+          <conflictGroups>
+            <li>cobalt</li>
+          </conflictGroups>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_PanicNecklace"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.BasicAccessorySettings">
+          <conflictGroups>
+            <li>panic</li>
+          </conflictGroups>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_BandOfStarpower"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.BasicAccessorySettings">
+          <conflictGroups>
+            <li>starpower</li>
+          </conflictGroups>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_AnkletOfTheWind"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.BasicAccessorySettings">
+          <conflictGroups>
+            <li>anklet</li>
+          </conflictGroups>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeDivingHelmet"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.AccessoryCraftGate">
+          <anyOfRewardTables>
+            <li>RC_Reward_KingSlime</li>
+            <li>RC_Reward_DesertScourge</li>
+          </anyOfRewardTables>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeDivingHelmet"]</xpath>
+    <value>
+      <workerClass>RimCalamity.RecipeWorker_AccessoryCraftGate</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeFlipper"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.AccessoryCraftGate">
+          <anyOfRewardTables>
+            <li>RC_Reward_KingSlime</li>
+            <li>RC_Reward_DesertScourge</li>
+          </anyOfRewardTables>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeFlipper"]</xpath>
+    <value>
+      <workerClass>RimCalamity.RecipeWorker_AccessoryCraftGate</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeJellyfishNecklace"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.AccessoryCraftGate">
+          <anyOfRewardTables>
+            <li>RC_Reward_DesertScourge</li>
+          </anyOfRewardTables>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeJellyfishNecklace"]</xpath>
+    <value>
+      <workerClass>RimCalamity.RecipeWorker_AccessoryCraftGate</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeDivingGear"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.AccessoryCraftGate">
+          <anyOfRewardTables>
+            <li>RC_Reward_DesertScourge</li>
+          </anyOfRewardTables>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeDivingGear"]</xpath>
+    <value>
+      <workerClass>RimCalamity.RecipeWorker_AccessoryCraftGate</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeJellyfishDivingGear"]</xpath>
+    <value>
+      <modExtensions>
+        <li Class="RimCalamity.AccessoryCraftGate">
+          <anyOfRewardTables>
+            <li>RC_Reward_DesertScourge</li>
+          </anyOfRewardTables>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="RC_MakeJellyfishDivingGear"]</xpath>
+    <value>
+      <workerClass>RimCalamity.RecipeWorker_AccessoryCraftGate</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_JellyChargedBattery"]/modExtensions</xpath>
+    <value>
+      <li Class="RimCalamity.AccessoryCraftGate">
+        <anyOfRewardTables>
+          <li>RC_Reward_SlimeGod</li>
+        </anyOfRewardTables>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RC_SpiritGlyph"]/modExtensions</xpath>
+    <value>
+      <li Class="RimCalamity.AccessoryCraftGate">
+        <anyOfRewardTables>
+          <li>RC_Reward_DesertScourge</li>
+        </anyOfRewardTables>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RimCalamity.BossRewardTableDef[defName="RC_Reward_QueenBee"]/drops</xpath>
+    <value>
+      <li>
+        <item>RC_HoneyComb</item>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef ParentName="NaturalTerrainBase" Name="RC_MushroomGroundBase" Abstract="True">
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <pathCost>3</pathCost>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>0</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+    <affordances Inherit="False"><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li><li>Walkable</li></affordances>
+    <takeFootprints>true</takeFootprints>
+    <canEverTerraform>true</canEverTerraform>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_MushroomGroundBase">
+    <defName>RC_MushroomSoil</defName>
+    <label>菌泥</label>
+    <description>含水量高的深蓝色土壤</description>
+    <texturePath>Terrain/Surfaces/Mud</texturePath>
+    <pollutedTexturePath>Terrain/Surfaces/MudPolluted</pollutedTexturePath>
+    <color>(76, 122, 157)</color>
+    <renderPrecedence>335</renderPrecedence>
+    <fertility>0.8</fertility>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_MushroomGroundBase">
+    <defName>RC_MushroomGrass</defName>
+    <label>蓝色菌毯</label>
+    <description>发光孢子附着在泥土上，远看像一层蓝色的草</description>
+    <texturePath>Terrain/Surfaces/SoilRich</texturePath>
+    <pollutedTexturePath>Terrain/Surfaces/SoilRichPolluted</pollutedTexturePath>
+    <color>(79, 151, 230)</color>
+    <renderPrecedence>350</renderPrecedence>
+    <fertility>1.15</fertility>
+  </TerrainDef>
+  <GenStepDef>
+    <defName>RC_GlowingMushroomDetails</defName>
+    <order>905</order>
+    <genStep Class="RimCalamity.GenStep_GlowingMushroomDetails"/>
+  </GenStepDef>
+  <MapGeneratorDef>
+    <defName>RC_GlowingMushroomMap</defName>
+    <label>发光蘑菇地</label>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>ElevationFertility</li>
+      <li>Terrain</li>
+      <li>FindPlayerStartSpot</li>
+      <li>Plants</li>
+      <li>Animals</li>
+    </genSteps>
+  </MapGeneratorDef>
+</Defs>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef ParentName="Biome_Underground">
+    <defName>RC_JungleUnderground</defName>
+    <label>underground jungle</label>
+    <description>Caverns and ancient structures deep beneath tropical rainforest.</description>
+    <generatesNaturally>false</generatesNaturally>
+    <plantDensity>0</plantDensity>
+    <animalDensity>0</animalDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <diseases Inherit="False" />
+  </BiomeDef>
+
+  <MapGeneratorDef>
+    <defName>RC_JungleUndergroundMap</defName>
+    <label>underground jungle</label>
+    <isUnderground>true</isUnderground>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid>
+    <disableShadows>true</disableShadows>
+    <pocketMapProperties>
+      <biome>RC_JungleUnderground</biome>
+      <temperature>24</temperature>
+      <destroyOnParentMapAbandoned>true</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape>
+      <canLaunchGravship>false</canLaunchGravship>
+      <canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <genSteps><li>RC_JungleUndergroundLayout</li></genSteps>
+    <customMapComponents>
+      <li>RimCalamity.JungleOrdinaryContents</li>
+      <li>RimCalamity.JungleVernalContents</li>
+      <li>RimCalamity.TempleLockContents</li>
+    </customMapComponents>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>RC_JungleUndergroundLayout</defName>
+    <order>100</order>
+    <genStep Class="RimCalamity.GenStep_JungleUnderground" />
+  </GenStepDef>
+
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_JungleCaveEarth</defName>
+    <label>damp cave earth</label>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <color>(111,101,78)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>352</renderPrecedence>
+    <pathCost>3</pathCost>
+    <fertility>0</fertility>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li></affordances>
+  </TerrainDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_JungleUndergroundEntrance</defName>
+    <label>underground jungle entrance</label>
+    <description>A passage between moss-covered rocks. Open it to discover one of four areas below the jungle, then select a colonist and right-click to descend.</description>
+    <thingClass>RimCalamity.JungleUndergroundEntrance</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/Jungle/UndergroundEntrance</texPath>
+      <drawSize>(3,3)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <tickerType>Normal</tickerType>
+    <canOverlapZones>false</canOverlapZones>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>false</destroyable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><Flammability>0</Flammability></statBases>
+    <building>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+      <expandHomeArea>false</expandHomeArea>
+    </building>
+    <portal>
+      <pocketMapGenerator>RC_JungleUndergroundMap</pocketMapGenerator>
+      <pocketMapSize>110</pocketMapSize>
+      <exitDef>RC_JungleUndergroundExit</exitDef>
+    </portal>
+  </ThingDef>
+
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_JungleUndergroundExit</defName>
+    <label>passage to the surface</label>
+    <description>The trail climbs back out through the rainforest entrance.</description>
+    <thingClass>RimCalamity.JungleUndergroundExit</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/Jungle/UndergroundEntrance</texPath>
+      <drawSize>(2.6,2.6)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <size>(2,2)</size>
+    <portal />
+  </ThingDef>
+</Defs>

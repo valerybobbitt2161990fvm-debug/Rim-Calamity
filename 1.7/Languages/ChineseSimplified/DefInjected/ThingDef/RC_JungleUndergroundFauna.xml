@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JungleManEater.label>抓人草</RC_JungleManEater.label>
+  <RC_JungleManEater.description>附着在岩块上的食肉植物，可穿过墙壁探头扑咬附近目标</RC_JungleManEater.description>
+  <RC_JungleManEater.tools.0.label>利齿</RC_JungleManEater.tools.0.label>
+  <RC_JungleBat.label>丛林蝙蝠</RC_JungleBat.label>
+  <RC_JungleBat.description>在洞窟里低空穿行的蝙蝠，会追上入侵者并撕咬</RC_JungleBat.description>
+  <RC_JungleBat.tools.0.label>尖牙</RC_JungleBat.tools.0.label>
+  <RC_JungleHornet.label>黄蜂</RC_JungleHornet.label>
+  <RC_JungleHornet.description>悬停在开阔洞室中的黄蜂，会射出飞行较慢的毒刺，被蛰中的目标会短暂减速</RC_JungleHornet.description>
+  <RC_JungleHornet.tools.0.label>颚</RC_JungleHornet.tools.0.label>
+  <RC_JungleHornet.verbs.0.label>发射毒刺</RC_JungleHornet.verbs.0.label>
+  <RC_SpikedJungleSlime.label>尖刺丛林史莱姆</RC_SpikedJungleSlime.label>
+  <RC_SpikedJungleSlime.description>一团缓慢蹦跳的尖刺丛林史莱姆，接近目标后会呈扇形喷出三枚短程毒刺</RC_SpikedJungleSlime.description>
+  <RC_SpikedJungleSlime.tools.0.label>带刺凝胶</RC_SpikedJungleSlime.tools.0.label>
+  <RC_SpikedJungleSlime.verbs.0.label>喷发毒刺</RC_SpikedJungleSlime.verbs.0.label>
+  <RC_JungleHornetStinger.label>黄蜂毒刺</RC_JungleHornetStinger.label>
+  <RC_SpikedJungleSlimeSpike.label>丛林史莱姆毒刺</RC_SpikedJungleSlimeSpike.label>
+</LanguageData>

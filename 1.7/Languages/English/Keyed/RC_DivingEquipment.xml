@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_TinkererBillsMoved>Moved accessory recipes to the Tinkerer’s Workshop. {0} existing bills have been preserved and suspended at their old benches; add the desired bills to a Tinkerer’s Workshop.</RC_TinkererBillsMoved>
+  <RC_DivingNoCharmSite>No unoccupied reachable site was available for the additional Depths Charm chest in this Abyss map. Existing buildings and treasures were preserved.</RC_DivingNoCharmSite>
+</LanguageData>

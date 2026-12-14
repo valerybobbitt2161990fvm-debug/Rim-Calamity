@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_WallOfFleshLore</defName>
+    <drops>
+      <li>
+        <item>HORG_Tale_Underworld</item>
+      </li>
+      <li>
+        <item>HORG_Tale_WallOfFlesh</item>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_Underworld</defName>
+    <label>the Underworld</label>
+    <description>A memory of Azafure, the city encircled by lava. The ashes that cover its ruins still hold their warmth. Select this item and click Read to open the tale.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/WallOfFlesh/UnderworldTale</texPath>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_WallOfFlesh</defName>
+    <label>the Wall of Flesh</label>
+    <description>A memory of a prison of living flesh, and of why a dead archotech still had to be confined. Select this item and click Read to open the tale.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>RimCalamity/WallOfFlesh/WallOfFleshTale</texPath>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThinkTreeDef><defName>RC_EvilBossAI</defName><thinkRoot Class="RimCalamity.JobGiver_EvilBoss"/></ThinkTreeDef>
+  <ThingDef Name="RC_EvilBossBase" ParentName="RC_EvilCreatureBase" Abstract="True"><race><thinkTreeMain>RC_EvilBossAI</thinkTreeMain></race></ThingDef>
+  <ThingDef ParentName="RC_EvilBossBase"><defName>RC_BrainOfCthulhu</defName><label>克苏鲁之脑</label><description>猩红洞窟中被惊醒的巨大脑体，护卫存活时本体不会受伤。护卫会周期性发射黄色灵液弹；清除护卫后，脑体裂开并反复隐匿、现身冲撞。复仇难度下灵液弹命中会削弱护甲，二阶段还会召出四个无伤害假身，中央有小眼睛的才是真身，需要手动指定攻击</description><thingClass>RimCalamity.BrainOfCthulhu</thingClass>
+    <race><baseBodySize>4.5</baseBodySize><baseHealthScale>3</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>12</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_BrainOfCthulhuKind</defName><label>克苏鲁之脑</label><race>RC_BrainOfCthulhu</race><combatPower>200</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Brain</texPath><drawSize>4.6</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Brain</texPath><drawSize>4.6</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase"><defName>RC_Creeper</defName><label>飞眼怪</label><description>环绕克苏鲁之脑的护卫，存活时保护本体。它会周期性发射缓慢的黄色灵液弹，复仇难度下命中会使天然护甲与所穿装备的护甲减半，持续5秒；死亡难度下护卫数量增至12只</description><thingClass>RimCalamity.EvilCreeper</thingClass>
+    <race><baseBodySize>0.3</baseBodySize><baseHealthScale>0.2</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>5</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_CreeperKind</defName><label>飞眼怪</label><race>RC_Creeper</race><combatPower>200</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Creeper</texPath><drawSize>1.1</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/Creeper</texPath><drawSize>1.1</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase"><defName>RC_EaterOfWorlds</defName><label>世界吞噬者</label><description>在腐化洞窟中巡游的巨大蠕虫，初始有20个独立受伤的体节，打断中间体节会分裂出各自行动的虫体。复仇难度下体节会间歇喷出绿色诅咒焰球，焚烧目标</description><thingClass>RimCalamity.EaterOfWorlds</thingClass>
+    <race><baseBodySize>4</baseBodySize><baseHealthScale>6</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>14</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_EaterOfWorldsKind</defName><label>世界吞噬者</label><race>RC_EaterOfWorlds</race><combatPower>200</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterHead</texPath><drawSize>3.5</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterHead</texPath><drawSize>3.5</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase"><defName>RC_EaterOfWorldsPart</defName><label>世界吞噬者体节</label><description>世界吞噬者的体节，各自拥有30点生命，击毁一节会切断虫体，剩余相连的体节可形成新的头和尾</description><thingClass>RimCalamity.EaterOfWorldsPart</thingClass>
+    <race><baseBodySize>2</baseBodySize><baseHealthScale>6</baseHealthScale></race>
+    <tools Inherit="False"><li><label>撕咬</label><capacities><li>Bite</li></capacities><power>8</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase"><defName>RC_EaterOfWorldsPartKind</defName><label>世界吞噬者体节</label><race>RC_EaterOfWorldsPart</race><combatPower>200</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterBody</texPath><drawSize>3.1</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterBody</texPath><drawSize>3.1</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_CursedFlameBall</defName><label>诅咒焰球</label><description>世界吞噬者体节间歇喷出的绿色诅咒焰球，命中附着诅咒狱火，持续灼烧目标</description><thingClass>RimCalamity.CursedFlameBall</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CursedFlameBall</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>Transparent</shaderType><drawSize>1.3</drawSize></graphicData>
+    <projectile><damageDef>Burn</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>16</speed><stoppingPower>0.5</stoppingPower></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_CursedFlameBall_Death</defName><label>诅咒焰球</label><description>世界吞噬者体节间歇喷出的绿色诅咒焰球，死亡难度下弹速更快，命中附着诅咒狱火，持续灼烧目标</description><thingClass>RimCalamity.CursedFlameBall</thingClass>
+    <graphicData><texPath>RimCalamity/EvilCaverns/CursedFlameBall</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>Transparent</shaderType><drawSize>1.3</drawSize></graphicData>
+    <projectile><damageDef>Burn</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>18</speed><stoppingPower>0.5</stoppingPower></projectile>
+  </ThingDef>
+  <HediffDef><defName>RC_CursedInferno</defName><hediffClass>HediffWithComps</hediffClass><label>诅咒狱火</label><description>腐化绿焰附着在身体上持续灼烧，期间反复受到无视护甲的持续伤害并停止自然恢复，再次命中会刷新持续时间</description><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><scenarioCanAdd>false</scenarioCanAdd><defaultLabelColor>(0.45,0.9,0.35)</defaultLabelColor>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>240</disappearsAfterTicks></li><li Class="RimCalamity.HediffCompProperties_CursedInferno"><tickInterval>30</tickInterval><burnDamage>1.2</burnDamage></li></comps>
+    <stages><li><painOffset>0.06</painOffset><naturalHealingFactor>0</naturalHealingFactor><statFactors><InjuryHealingFactor>0</InjuryHealingFactor></statFactors></li></stages>
+  </HediffDef>
+</Defs>

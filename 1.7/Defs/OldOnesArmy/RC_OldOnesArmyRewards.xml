@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_WarTable</defName>
+    <label>war table</label>
+    <description>A reward from the first Old One's Army victory. Select a colonist and right-click the installed table to gain or remove War Strategy. The health effect grants one sentry slot until canceled; repeated uses do not stack.</description>
+    <thingClass>RimCalamity.Building_WarTable</thingClass>
+    <size>(2,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>
+      <texPath>RimCalamity/OldOnesArmy/WarTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.05)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>20</Mass>
+      <MarketValue>350</MarketValue>
+      <Beauty>5</Beauty>
+      <Flammability>0.5</Flammability>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <uninstallWork>300</uninstallWork>
+    </building>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_WarTableStrategy</defName>
+    <label>war strategy</label>
+    <description>One extra sentry slot, granted by a War Table. Right-click a player-owned War Table to cancel. This effect persists until canceled.</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <statOffsets>
+          <RC_SentryCapacity>1</RC_SentryCapacity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <JobDef>
+    <defName>RC_UseWarTable</defName>
+    <driverClass>RimCalamity.JobDriver_UseWarTable</driverClass>
+    <reportString>studying the war table.</reportString>
+  </JobDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_ApprenticeScarf</defName>
+    <label>apprentice's scarf</label>
+    <description>Grants one sentry slot and 10% summon damage. Uses one RC accessory slot. Exchange five Defender Medals at the Tinkerer's Workshop after the first Old One's Army victory.</description>
+    <graphicData>
+      <texPath>RimCalamity/OldOnesArmy/ApprenticeScarf</texPath>
+    </graphicData>
+    <equippedStatOffsets>
+      <RC_SentryCapacity>1</RC_SentryCapacity>
+      <RC_SummonDamageFactor>0.10</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_SquireShield</defName>
+    <label>squire's shield</label>
+    <description>Grants one sentry slot and 10% summon damage. Uses one RC accessory slot. Exchange five Defender Medals at the Tinkerer's Workshop after the first Old One's Army victory.</description>
+    <graphicData>
+      <texPath>RimCalamity/OldOnesArmy/SquireShield</texPath>
+    </graphicData>
+    <equippedStatOffsets>
+      <RC_SentryCapacity>1</RC_SentryCapacity>
+      <RC_SummonDamageFactor>0.10</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+  </ThingDef>
+  <RecipeDef>
+    <defName>RC_ExchangeFlameburstRod</defName>
+    <label>exchange: flameburst rod</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_FlameburstRod>1</RC_FlameburstRod>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>false</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeBallistaRod</defName>
+    <label>exchange: ballista rod</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_BallistaRod>1</RC_BallistaRod>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>false</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeExplosiveTrapRod</defName>
+    <label>exchange: explosive trap rod</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_ExplosiveTrapRod>1</RC_ExplosiveTrapRod>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>false</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeLightningAuraRod</defName>
+    <label>exchange: lightning aura rod</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_LightningAuraRod>1</RC_LightningAuraRod>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>false</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeApprenticeScarf</defName>
+    <label>exchange: apprentice's scarf</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_ApprenticeScarf>1</RC_ApprenticeScarf>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>true</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeSquireShield</defName>
+    <label>exchange: squire's shield</label>
+    <description>Exchange five Defender Medals for this reward.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_SquireShield>1</RC_SquireShield>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>true</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>RC_ExchangeWarTable</defName>
+    <label>exchange: war table</label>
+    <description>Exchange ten Defender Medals for a movable war table after the first Old One's Army victory.</description>
+    <jobString>exchanging Defender Medals.</jobString>
+    <workerClass>RimCalamity.RecipeWorker_OldOnesArmyExchange</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RC_DefenderMedal</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RC_DefenderMedal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_WarTable>1</RC_WarTable>
+    </products>
+    <recipeUsers>
+      <li>RC_TinkerersWorkshop</li>
+    </recipeUsers>
+    <workSkill>Crafting</workSkill>
+    <modExtensions>
+      <li Class="RimCalamity.OldOnesArmyExchangeSettings">
+        <requiresVictory>true</requiresVictory>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+</Defs>

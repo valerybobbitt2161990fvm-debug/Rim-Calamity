@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_AbyssChestReady>The vine seal has lifted. This chest can be opened.</RC_AbyssChestReady>
+  <RC_AbyssChestSealed>Defeat Skeletron first</RC_AbyssChestSealed>
+  <RC_AbyssChestOpen>Open ancient treasure chest</RC_AbyssChestOpen>
+  <RC_AbyssUseGround>Place the item on the ground for a colonist on this map to use</RC_AbyssUseGround>
+  <RC_TearNeedSurface>Requires a surface map without forced weather</RC_TearNeedSurface>
+  <RC_TearCooldown>The tear needs ten seconds between uses</RC_TearCooldown>
+  <RC_TearStopped>The torrential tear stills the rain.</RC_TearStopped>
+  <RC_TearStarted>The torrential tear calls down rain.</RC_TearStarted>
+</LanguageData>

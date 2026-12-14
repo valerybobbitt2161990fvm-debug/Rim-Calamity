@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_EyeShieldDashLabel>盾牌冲撞</RC_EyeShieldDashLabel>
+  <RC_EyeShieldCooldownLabel>盾牌冲撞（{0}秒）</RC_EyeShieldCooldownLabel>
+  <RC_EyeShieldDashDesc>选择6格内的地点快速冲刺，沿途撞到第一个敌对目标时造成20点钝伤，随后自身向后回弹最多1.5格，冷却5秒</RC_EyeShieldDashDesc>
+  <RC_EyeShieldCoolingDown>冷却剩余{0}秒</RC_EyeShieldCoolingDown>
+  <RC_EyeShieldUnavailable>当前无法冲撞：需要佩戴盾牌，能够站立并进行暴力行动，且未眩晕或正在施放其他位移技能</RC_EyeShieldUnavailable>
+</LanguageData>

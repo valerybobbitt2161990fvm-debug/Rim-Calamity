@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonGoldKey.label>金钥匙</RC_DungeonGoldKey.label>
+  <RC_DungeonGoldKey.description>金钥匙</RC_DungeonGoldKey.description>
+  <RC_DungeonJungleChest.label>丛林宝箱</RC_DungeonJungleChest.label>
+  <RC_DungeonJungleChest.description>丛林宝箱</RC_DungeonJungleChest.description>
+  <RC_DungeonJungleKey.label>丛林钥匙</RC_DungeonJungleKey.label>
+  <RC_DungeonJungleKey.description>丛林钥匙</RC_DungeonJungleKey.description>
+  <RC_DungeonCorruptionChest.label>腐化宝箱</RC_DungeonCorruptionChest.label>
+  <RC_DungeonCorruptionChest.description>腐化宝箱</RC_DungeonCorruptionChest.description>
+  <RC_DungeonCorruptionKey.label>腐化钥匙</RC_DungeonCorruptionKey.label>
+  <RC_DungeonCorruptionKey.description>腐化钥匙</RC_DungeonCorruptionKey.description>
+  <RC_DungeonCrimsonChest.label>猩红宝箱</RC_DungeonCrimsonChest.label>
+  <RC_DungeonCrimsonChest.description>猩红宝箱</RC_DungeonCrimsonChest.description>
+  <RC_DungeonCrimsonKey.label>猩红钥匙</RC_DungeonCrimsonKey.label>
+  <RC_DungeonCrimsonKey.description>猩红钥匙</RC_DungeonCrimsonKey.description>
+  <RC_DungeonHallowedChest.label>神圣宝箱</RC_DungeonHallowedChest.label>
+  <RC_DungeonHallowedChest.description>神圣宝箱</RC_DungeonHallowedChest.description>
+  <RC_DungeonHallowedKey.label>神圣钥匙</RC_DungeonHallowedKey.label>
+  <RC_DungeonHallowedKey.description>神圣钥匙</RC_DungeonHallowedKey.description>
+  <RC_DungeonIceChest.label>冰雪宝箱</RC_DungeonIceChest.label>
+  <RC_DungeonIceChest.description>冰雪宝箱</RC_DungeonIceChest.description>
+  <RC_DungeonFrozenKey.label>冰冻钥匙</RC_DungeonFrozenKey.label>
+  <RC_DungeonFrozenKey.description>冰冻钥匙</RC_DungeonFrozenKey.description>
+  <RC_DungeonDesertChest.label>沙漠宝箱</RC_DungeonDesertChest.label>
+  <RC_DungeonDesertChest.description>沙漠宝箱</RC_DungeonDesertChest.description>
+  <RC_DungeonDesertKey.label>沙漠钥匙</RC_DungeonDesertKey.label>
+  <RC_DungeonDesertKey.description>沙漠钥匙</RC_DungeonDesertKey.description>
+  <RC_DungeonAstralChest.label>星幻箱</RC_DungeonAstralChest.label>
+  <RC_DungeonAstralChest.description>星幻箱</RC_DungeonAstralChest.description>
+</LanguageData>

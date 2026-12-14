@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase" Name="RC_JunglePoisonTurretBase" Abstract="True">
+    <label>jungle lab poison turret</label>
+    <description>A defensive sprayer left running in Draedon's jungle laboratory. It shoots a green plume that leaves a localized cloud of toxic gas.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/SunkenSea/Lab/TurretBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+      <color>(0.68,0.89,0.57)</color>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <rotatable>false</rotatable>
+    <size>(2,2)</size>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>12</Mass>
+      <Beauty>-3</Beauty>
+      <ShootingAccuracyTurret>0.68</ShootingAccuracyTurret>
+    </statBases>
+    <building>
+      <turretGunDef>RC_Gun_DraedonJunglePoisonTurret</turretGunDef>
+      <turretTopDrawSize>2.2</turretTopDrawSize>
+      <turretBurstWarmupTime>1.1</turretBurstWarmupTime>
+      <turretBurstCooldownTime>4.6</turretBurstCooldownTime>
+      <turretInitialCooldownTime>2</turretInitialCooldownTime>
+      <claimable>false</claimable>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RC_JunglePoisonTurretBase">
+    <defName>RC_DraedonJungleTurret</defName>
+  </ThingDef>
+  <ThingDef ParentName="RC_JunglePoisonTurretBase">
+    <defName>RC_DraedonColonyPlagueTurret</defName>
+    <label>plague turret</label>
+    <description>A powered colony defense turret assembled from Draedon's jungle schematic. Its green spray leaves toxic gas that can affect anyone in the cloud.</description>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <costList>
+      <Steel>35</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <RC_DubiousPlating>20</RC_DubiousPlating>
+      <RC_MysteriousCircuitry>14</RC_MysteriousCircuitry>
+    </costList>
+    <statBases><WorkToBuild>3000</WorkToBuild></statBases>
+    <researchPrerequisites><li>RC_Research_JungleSchematic</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <placeWorkers><li>PlaceWorker_TurretTop</li><li>PlaceWorker_ShowTurretRadius</li></placeWorkers>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>RC_Gun_DraedonJunglePoisonTurret</defName>
+    <label>poison sprayer nozzle</label>
+    <description>The green-tipped nozzle of a jungle laboratory defense turret.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.62,0.86,0.30)</color>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.86</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.63</AccuracyMedium>
+      <AccuracyLong>0.42</AccuracyLong>
+      <RangedWeapon_Cooldown>4.6</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>4</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>RC_Projectile_DraedonJunglePoison</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>13</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ToxicShellLanded</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_Projectile_DraedonJunglePoison</defName>
+    <label>green poison mist</label>
+    <thingClass>RimCalamity.Projectile_DraedonJunglePoison</thingClass>
+    <graphicData>
+      <texPath>Things/Gas/GasCloudThickA</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>(0.5,0.5)</drawSize>
+      <color>(0.54,0.95,0.18)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>ToxGas</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>30</speed>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+  </ThingDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RC_Fleck_DraedonPoisonMist</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.05</fadeInTime>
+    <solidTime>0.15</solidTime>
+    <fadeOutTime>0.54</fadeOutTime>
+    <growthRate>1.25</growthRate>
+    <graphicData>
+      <texPath>Things/Gas/GasCloudThickA</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(143,232,44,155)</color>
+    </graphicData>
+  </FleckDef>
+</Defs>

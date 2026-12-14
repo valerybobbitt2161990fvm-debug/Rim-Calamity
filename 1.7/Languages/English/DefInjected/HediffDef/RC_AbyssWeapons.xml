@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssWeaponVenom.label>pufferfish poison</RC_AbyssWeaponVenom.label>
+  <RC_AbyssWeaponVenom.description>A short poison that deals one point of internal damage each second. Another hit refreshes its duration rather than adding a new stack.</RC_AbyssWeaponVenom.description>
+  <RC_AbyssWeaponRiptide.label>Riptide</RC_AbyssWeaponRiptide.label>
+  <RC_AbyssWeaponRiptide.description>Lingering abyssal pressure deals one point of internal damage each second. Repeated hits refresh the duration.</RC_AbyssWeaponRiptide.description>
+  <RC_AbyssPressureInjury.label>pressure injury</RC_AbyssPressureInjury.label>
+  <RC_AbyssPressureInjury.description>Internal tissue damage caused by lingering abyssal pressure. It does not bleed.</RC_AbyssPressureInjury.description>
+</LanguageData>

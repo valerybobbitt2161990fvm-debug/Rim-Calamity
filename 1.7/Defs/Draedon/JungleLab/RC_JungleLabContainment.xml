@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_JungleLabShaftFloor</defName>
+    <label>jungle lab catwalk</label>
+    <description>Steel grating spans the old service shaft, with enough space beneath for cooling lines and cables.</description>
+    <texturePath>RimCalamity/Jungle/Lab/ShaftGrating</texturePath>
+    <color>(160,178,169)</color>
+    <renderPrecedence>374</renderPrecedence>
+  </TerrainDef>
+
+  <ThingDef ParentName="RC_LabFixtureBase" Name="RC_JungleSealedContainmentBase" Abstract="True">
+    <rotatable>false</rotatable>
+    <graphicData>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleSealedContainmentBase">
+    <defName>RC_JungleRedReservoir</defName>
+    <label>sealed red-fluid reservoir</label>
+    <description>A long steel reservoir filled with red fluid. Reinforced glass seals the fluid inside.</description>
+    <size>(17,4)</size>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Lab/RedReservoir</texPath>
+      <drawSize>(17,4)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>650</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>13</glowRadius>
+        <glowColor>(235,63,28,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleSealedContainmentBase">
+    <defName>RC_JunglePlagueCore</defName>
+    <label>armored containment core</label>
+    <description>Green status lamps mark the corners of an armored chamber. Red fluid still glows beneath the sealed central window.</description>
+    <size>(9,9)</size>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Lab/PlagueCore</texPath>
+      <drawSize>(9,9)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>850</MaxHitPoints></statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>11</glowRadius>
+        <glowColor>(238,92,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

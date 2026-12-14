@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_Crabulon</defName>
+    <drops>
+      <li><item>HORG_Tale_Crabulon</item></li>
+      <li><item>RC_FungalClump</item></li>
+      <li><item>RC_PuffShroom</item></li>
+      <li><item>RC_GlowingMushroom</item><count>25</count></li>
+      <li><item>RC_CrabulonRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DungeonChestSealed>Sealed</RC_DungeonChestSealed>
+  <RC_DungeonChestAureus>Defeat Astrum Aureus to lift the seal. No key is needed.</RC_DungeonChestAureus>
+  <RC_DungeonChestPlanteraKey>Defeat Plantera and bring the {0}.</RC_DungeonChestPlanteraKey>
+  <RC_DungeonChestMissingKey>Requires {0}</RC_DungeonChestMissingKey>
+  <RC_DungeonChestUnlock>Unseal and open the chest</RC_DungeonChestUnlock>
+  <RC_DungeonChestTest>DEV: Prepare chest test</RC_DungeonChestTest>
+  <RC_DungeonChestTestDesc>Temporarily lift the boss seal on this chest only. Places one matching key beside it if needed. Select a colonist and right-click the chest to open it.</RC_DungeonChestTestDesc>
+  <RC_DungeonChestTestReady>Chest test prepared. Order a colonist to unseal the chest.</RC_DungeonChestTestReady>
+</LanguageData>

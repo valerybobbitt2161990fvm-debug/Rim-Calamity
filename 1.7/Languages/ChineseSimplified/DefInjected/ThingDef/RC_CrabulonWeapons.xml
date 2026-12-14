@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_Fungicide.label>真菌枪</RC_Fungicide.label>
+  <RC_Fungicide.description>一把发射膨胀菌团的单发武器，菌团撞上生物、墙壁或地面后散出三颗青蓝孢子，附近有敌人时，孢子会分别追向不同目标</RC_Fungicide.description>
+  <RC_InfestedClawmerang.label>真菌回旋爪</RC_InfestedClawmerang.label>
+  <RC_InfestedClawmerang.description>一柄能够掷出的弯爪，它沿弧线飞出再绕回持有者身边，去程与回程都会割伤擦过的敌人，沿途还能洒出几颗追踪孢子</RC_InfestedClawmerang.description>
+  <RC_FungicideShot.label>真菌弹</RC_FungicideShot.label>
+  <RC_InfestedClawFlight.label>真菌回旋爪</RC_InfestedClawFlight.label>
+  <RC_CrabulonHomingSpore.label>追踪孢子</RC_CrabulonHomingSpore.label>
+</LanguageData>

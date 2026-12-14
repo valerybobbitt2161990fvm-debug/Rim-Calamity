@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_SlimeGod</defName>
+    <drops>
+      <li><item>HORG_Tale_SlimeGod</item></li>
+      <li><item>RC_SlimeGodRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li>
+        <item>RC_PurifiedGel</item>
+        <count>30~45</count>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

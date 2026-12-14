@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DungeonPylon_Connect>激活地牢晶塔</RC_DungeonPylon_Connect>
+  <RC_DungeonPylon_ConnectDesc>将晶塔连接到地牢入口，连通后，选中殖民者并右键点击晶塔即可前往</RC_DungeonPylon_ConnectDesc>
+  <RC_DungeonPylon_Open>已连接地牢入口，选中殖民者并右键点击晶塔即可前往</RC_DungeonPylon_Open>
+  <RC_DungeonPylon_Enter>前往地牢</RC_DungeonPylon_Enter>
+  <RC_DungeonPylon_Entering>正在前往地牢</RC_DungeonPylon_Entering>
+  <RC_DungeonPylon_Disconnect>断开地牢连接</RC_DungeonPylon_Disconnect>
+  <RC_DungeonPylon_DisconnectDesc>关闭这条通路，再次连接时，仍会通往同一座地牢</RC_DungeonPylon_DisconnectDesc>
+</LanguageData>

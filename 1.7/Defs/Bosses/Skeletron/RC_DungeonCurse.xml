@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="BasePlayerPawnKind">
+    <defName>RC_DungeonOldMan</defName>
+    <label>old man</label>
+    <race>Human</race>
+    <isFighter>false</isFighter>
+    <initialResistanceRange>18~18</initialResistanceRange>
+    <apparelMoney>0</apparelMoney><weaponMoney>0</weaponMoney>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+  </PawnKindDef>
+  <HediffDef>
+    <defName>RC_DungeonKeeperWard</defName><label>keeper's curse</label>
+    <description>An ancient ward binds the keeper to the Dungeon. Psychic effects cannot reach him.</description>
+    <hediffClass>Hediff</hediffClass><isBad>false</isBad><scenarioCanAdd>false</scenarioCanAdd>
+    <stages><li><statFactors><PsychicSensitivity>0</PsychicSensitivity></statFactors></li></stages>
+  </HediffDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_DungeonCursedGate</defName><label>cursed dungeon gate</label>
+    <description>A curse seals this entrance. Speak to the old man and defeat Skeletron to open it.</description>
+    <graphicData><texPath>Things/Building/Door/DoorSimple_MenuIcon</texPath><graphicClass>Graphic_Single</graphicClass><color>(89,104,137)</color></graphicData>
+    <passability>Impassable</passability><fillPercent>1</fillPercent><holdsRoof>true</holdsRoof>
+    <rotatable>false</rotatable><leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><isInert>true</isInert><deconstructible>false</deconstructible><claimable>false</claimable></building>
+  </ThingDef>
+  <JobDef><defName>RC_DungeonTalkToOldMan</defName><driverClass>RimCalamity.JobDriver_DungeonTalk</driverClass><reportString>speaking to the old man.</reportString></JobDef>
+
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_Skeletron</defName><label>skeletron</label><description>The floating skull that seals the Dungeon. Its hands lash out before the head closes in with a spinning charge. Once both hands are shattered, it pulls back and spits one or two fans of small skulls at its target, then spins and charges again.</description>
+    <thingClass>RimCalamity.SkeletronHead</thingClass><race><baseBodySize>3.6</baseBodySize></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_SkeletronKind</defName><label>skeletron</label><race>RC_Skeletron</race><combatPower>260</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Dungeon/SkeletronHead</texPath><drawSize>3.6</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Dungeon/SkeletronHead</texPath><drawSize>3.6</drawSize></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_SkeletronHand</defName><label>skeletal hand</label><description>One of two skeletal arms floating beside Skeletron's skull. Each arm picks its own moment to draw back and strike. Either can be destroyed on its own.</description>
+    <thingClass>RimCalamity.SkeletronHand</thingClass><race><baseBodySize>1.1</baseBodySize></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_SkeletronHandKind</defName><label>skeletal hand</label><race>RC_SkeletronHand</race><combatPower>45</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Dungeon/SkeletronHand</texPath><drawSize>1.5</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Dungeon/SkeletronHand</texPath><drawSize>1.5</drawSize></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

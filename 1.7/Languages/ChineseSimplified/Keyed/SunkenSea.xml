@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Sea_Enter>进入沉沦之海</RC_Sea_Enter>
+  <RC_Sea_Cancel>取消运输</RC_Sea_Cancel>
+  <RC_Sea_Entering>正在进入沉沦之海</RC_Sea_Entering>
+  <RC_Sea_Return>返回殖民地</RC_Sea_Return>
+  <RC_Sea_Returning>正在返回殖民地</RC_Sea_Returning>
+  <RC_Sea_Open>通道已开启：{0}×{1} 沉沦之海，离开后保留</RC_Sea_Open>
+  <RC_Sea_Ready>潜水装置已就绪，可开启一次新的探索</RC_Sea_Ready>
+  <RC_Sea_Cooldown>装置校准中，剩余：{0}</RC_Sea_Cooldown>
+  <RC_Sea_Close>关闭潜水通道</RC_Sea_Close>
+  <RC_Sea_CloseDesc>撤回所有人员后关闭本次探索区域，关闭后冷却24 小时</RC_Sea_CloseDesc>
+  <RC_Sea_CloseConfirm>关闭通道将关闭本次沉沦之海，其中的物品也会消失，请先带回需要的物资，关闭后装置需校准24 小时，确定关闭？</RC_Sea_CloseConfirm>
+  <RC_Sea_PawnsRemain>探索区域仍有人员，请先让他们返回</RC_Sea_PawnsRemain>
+  <RC_Sea_TransitBusy>潜水通道仍有运输任务，请先完成或取消</RC_Sea_TransitBusy>
+  <RC_Sea_Closed>潜水通道已关闭，本次探索区域已清除，装置开始24 小时的校准</RC_Sea_Closed>
+  <RC_Sea_CloseBeforeDismantle>请先关闭潜水通道，再拆除装置</RC_Sea_CloseBeforeDismantle>
+</LanguageData>

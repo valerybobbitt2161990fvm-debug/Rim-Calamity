@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SeaRock.label>沉沦渊石</RC_SeaRock.label>
+  <RC_SeaRock.description>沉沦之海中特有的青蓝色致密岩石</RC_SeaRock.description>
+  <RC_SmoothedSeaStone.label>磨平的沉沦渊石</RC_SmoothedSeaStone.label>
+  <RC_SmoothedSeaStone.description>磨平的沉沦渊石壁，细密的青蓝色矿粒在表面反射着微光</RC_SmoothedSeaStone.description>
+  <RC_SeaStoneChunk.label>沉沦渊石石块</RC_SeaStoneChunk.label>
+  <RC_SeaStoneChunk.description>从沉沦之海开采的致密石块</RC_SeaStoneChunk.description>
+  <RC_SeaStoneBlocks.label>沉沦渊石砖</RC_SeaStoneBlocks.label>
+  <RC_SeaStoneBlocks.description>由沉沦渊石切割而成的青蓝色石砖</RC_SeaStoneBlocks.description>
+  <RC_SeaStoneBlocks.stuffProps.stuffAdjective>沉沦渊石</RC_SeaStoneBlocks.stuffProps.stuffAdjective>
+  <RC_SeaPrismBlock.label>海棱晶块</RC_SeaPrismBlock.label>
+  <RC_SeaPrismBlock.description>连接成片的致密海棱晶，构成沉沦之海中央石环的内壁，开采后可获得发光的海棱晶</RC_SeaPrismBlock.description>
+</LanguageData>

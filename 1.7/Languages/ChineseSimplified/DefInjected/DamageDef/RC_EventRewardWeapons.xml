@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_HarpoonBleedDamage.label>鱼叉流血</RC_HarpoonBleedDamage.label>
+  <RC_HarpoonBleedDamage.deathMessage>{0}死于鱼叉造成的撕裂伤</RC_HarpoonBleedDamage.deathMessage>
+  <RC_SpikyBallDamage.label>尖球</RC_SpikyBallDamage.label>
+  <RC_SpikyBallDamage.deathMessage>{0}死于尖球造成的刺伤</RC_SpikyBallDamage.deathMessage>
+  <RC_HarpoonImpact.label>鱼叉</RC_HarpoonImpact.label>
+  <RC_HarpoonImpact.deathMessage>{0}死于鱼叉刺穿</RC_HarpoonImpact.deathMessage>
+</LanguageData>

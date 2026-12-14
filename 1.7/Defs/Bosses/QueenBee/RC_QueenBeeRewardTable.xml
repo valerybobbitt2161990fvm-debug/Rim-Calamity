@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_QueenBee</defName>
+    <drops>
+      <li>
+        <item>HORG_Tale_QueenBee</item>
+      </li>
+      <li>
+        <item>RC_QueenBeeRelic</item>
+        <minDifficulty>Revengeance</minDifficulty>
+      </li>
+      <li>
+        <choices>
+          <li>RC_BeeGun</li>
+          <li>RC_BeesKnees</li>
+        </choices>
+      </li>
+      <li>
+        <item>RC_BottledHoney</item>
+        <count>15~20</count>
+      </li>
+      <li>
+        <item>RC_Stinger</item>
+        <count>12~18</count>
+      </li>
+      <li>
+        <item>RC_BeeWax</item>
+        <count>30~45</count>
+      </li>
+      <li>
+        <item>RC_PygmyNecklace</item>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_EtherianHeldWeaponBase" ParentName="BaseGun" Abstract="True">
+    <description>旧日军团携带的武器，由传送门维持，武器随持有者死亡或挑战结束而消散</description>
+    <techLevel>Medieval</techLevel>
+    <generateCommonality>0</generateCommonality><tradeability>None</tradeability><relicChance>0</relicChance>
+    <smeltable>false</smeltable><recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>1</Mass><MarketValue>0</MarketValue><AccuracyTouch>1</AccuracyTouch><AccuracyShort>1</AccuracyShort><AccuracyMedium>1</AccuracyMedium><AccuracyLong>1</AccuracyLong></statBases>
+    <tools><li><label>撞击</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_EtherianHeldWeaponBase">
+    <defName>RC_EtherianBombWeapon</defName><label>埃特尼亚炸弹</label>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/Weapons/EtherianBomb</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.42</drawSize></graphicData>
+    <statBases><RangedWeapon_Cooldown>3</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_EtherianBomb</defaultProjectile><range>7</range><warmupTime>1</warmupTime><muzzleFlashScale>0</muzzleFlashScale></li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="RC_EtherianHeldWeaponBase">
+    <defName>RC_EtherianJavelinWeapon</defName><label>埃特尼亚标枪</label>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/Weapons/EtherianJavelin</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.05</drawSize></graphicData>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <statBases><RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_EtherianJavelin</defaultProjectile><range>10</range><warmupTime>1</warmupTime><muzzleFlashScale>0</muzzleFlashScale></li></verbs>
+  </ThingDef>
+</Defs>

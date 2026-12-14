@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_UnderworldLabFloor</defName>
+    <label>heat-resistant laboratory plating</label>
+    <description>耐热镀层铺成的暗红金属地面，隔开设备舱与脚下的热流</description>
+    <color>(91,70,74)</color>
+    <renderPrecedence>389</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_UnderworldLabServiceFloor</defName>
+    <label>underworld service walkway</label>
+    <description>沿舱壁与管道布置的深灰色检修走道</description>
+    <color>(49,45,51)</color>
+    <renderPrecedence>390</renderPrecedence>
+  </TerrainDef>
+  <ThingDef ParentName="Wall">
+    <defName>RC_UnderworldLabWall</defName>
+    <label>underworld armored bulkhead</label>
+    <description>厚重的暗红隔热装甲保护着实验室舱室，接缝中亮着红色状态灯</description>
+    <thingClass>RimCalamity.Building_UnderworldLabBulkhead</thingClass>
+    <designationCategory IsNull="True" />
+    <drawStyleCategory IsNull="True" />
+    <stuffCategories IsNull="True" />
+    <costStuffCount>0</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList Inherit="False" />
+    <graphicData>
+      <color>(100,72,73)</color>
+      <ignoreThingDrawColor>true</ignoreThingDrawColor>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+      <relatedBuildCommands Inherit="False" />
+    </building>
+    <comps Inherit="False" />
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldHavocReactor</defName>
+    <label>vertical havocplate reactor</label>
+    <description>纵向菱形灾劫镀层包围着炽热的熔岩核心，两侧供能管道连接外置储罐与周围设备</description>
+    <size>(7,15)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/HavocReactor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(7,15)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <passability>Impassable</passability>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(245,102,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLavaReservoir</defName>
+    <label>external lava reservoir</label>
+    <description>悬接在实验室外侧的横向熔岩储罐，上方分叉的管线伸向熔岩湖，将热流引入主舱</description>
+    <size>(9,5)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/LavaReservoir</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(9,5)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <passability>Impassable</passability>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(245,102,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_UnderworldFixtureBase">
+    <defName>RC_UnderworldLabBufferTank</defName>
+    <label>lava buffer tank</label>
+    <description>设备舱内的纵向缓冲槽，调节外侧储罐与能源核心之间的熔岩流量</description>
+    <size>(3,9)</size>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/LavaTank</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,9)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <passability>Impassable</passability>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(245,102,37,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase">
+    <defName>RC_UnderworldLabLight</defName>
+    <label>underworld guide lamp</label>
+    <description>镶入检修走道的红色指示灯，标出舱室入口与设备边界</description>
+    <thingClass>RimCalamity.Building_UnderworldLabLight</thingClass>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(232,75,55,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

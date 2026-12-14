@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_OxygenStationInspect>Air supply: operating
+Supply radius: {0} tiles (unobstructed)
+Empty-to-full recovery: about 40 seconds</RC_OxygenStationInspect>
+  <RC_OxygenBarTip>{0}: oxygen {1}
+{2}</RC_OxygenBarTip>
+  <RC_OxygenRestoring>Restoring oxygen</RC_OxygenRestoring>
+  <RC_OxygenRemaining>About {0} seconds remain at the current depth and equipment.</RC_OxygenRemaining>
+  <RC_OxygenGrace>Existing-save adaptation: {0} seconds remain without oxygen consumption.</RC_OxygenGrace>
+  <RC_OxygenEvacuate>Return for air</RC_OxygenEvacuate>
+  <RC_OxygenEvacuateDesc>Go to a reachable entrance air station or existing surface exit, keeping anyone being carried. The laboratory is never a destination; its roofed area only restores oxygen in place. Wait at an air station to recover oxygen. Drafted colonists retreat only on your command.</RC_OxygenEvacuateDesc>
+  <RC_OxygenCannotEvacuate>Cannot return for air independently; rescue is required.</RC_OxygenCannotEvacuate>
+  <RC_OxygenRouteUnavailable>No reachable air station or surface exit was found.</RC_OxygenRouteUnavailable>
+  <RC_OxygenNoRoute>{0} is low on oxygen and cannot find a route to air!</RC_OxygenNoRoute>
+  <RC_OxygenLow>{0}'s oxygen is below 25%. Check the distance back to air.</RC_OxygenLow>
+  <RC_OxygenCritical>{0}'s oxygen is below 10%! Suffocation will begin after the remaining air is exhausted.</RC_OxygenCritical>
+  <RC_OxygenAutoReturn>{0} is returning for air based on the estimated journey time.</RC_OxygenAutoReturn>
+</LanguageData>

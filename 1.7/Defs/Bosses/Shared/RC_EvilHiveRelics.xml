@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_HiveMindRelic</defName>
+    <label>hive mind relic</label>
+    <description>A golden trophy commemorating the defeat of the Hive Mind. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/HiveMindRelic</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_PerforatorHiveRelic</defName>
+    <label>perforator hive relic</label>
+    <description>A golden trophy commemorating the defeat of the Perforator Hive. It can be installed for display and uninstalled for transport.</description>
+    <graphicData><texPath>RimCalamity/EvilRewards/PerforatorHiveRelic</texPath></graphicData>
+  </ThingDef>
+</Defs>

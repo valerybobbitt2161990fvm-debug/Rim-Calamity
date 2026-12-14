@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <LetterDef>
+    <defName>HORG_AwakeningArrival</defName>
+    <letterClass>RimCalamity.AwakeningLetter</letterClass>
+    <color>(120, 176, 216)</color>
+    <flashColor>(106, 179, 231)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive_Good</arriveSound>
+  </LetterDef>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_Awakening</defName>
+    <label>awakening</label>
+    <description>A blue and violet fragment surrounding a faint golden light. An unfamiliar voice seems to linger within it. Select this item and click Read to open the tale.</description>
+    <graphicData>
+      <texPath>Things/Tales/Awakening</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MarketValue>0</MarketValue>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_Awakening</research>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_OxygenDeprivation.label>oxygen deprivation</RC_OxygenDeprivation.label>
+  <RC_OxygenDeprivation.description>A shortage of oxygen gradually impairs consciousness and movement, eventually becoming fatal. Returning to an air station or the surface restores oxygen and reverses this condition.</RC_OxygenDeprivation.description>
+  <RC_OxygenDeprivation.stages.0.label>short of breath</RC_OxygenDeprivation.stages.0.label>
+  <RC_OxygenDeprivation.stages.1.label>dizzy</RC_OxygenDeprivation.stages.1.label>
+  <RC_OxygenDeprivation.stages.2.label>severe</RC_OxygenDeprivation.stages.2.label>
+  <RC_OxygenDeprivation.stages.3.label>critical</RC_OxygenDeprivation.stages.3.label>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_AqueousHunterDrone.label>P-PMA：水下猎捕无人机</RC_AqueousHunterDrone.label>
+  <RC_AqueousHunterDrone.description>解读沉沦之海嘉登蓝图后可锻造的嘉登召唤控制器，需要消耗 3 个召唤栏位方可部署 1 只机械猎捕虾无人机
+
+常态攻击：向敌人发射绿色追踪等离子导弹，命中引发 2.2 格无友伤范围爆炸
+
+特殊攻击（30 秒冷却）：点击技能栏「导弹齐射」并指定区域，令场上全部水下猎捕无人机同时向目标区域各连射 6 枚导弹（多只直接叠加），齐射导弹爆炸范围略小（1.35 格），适合集中火力洗地</RC_AqueousHunterDrone.description>
+  <RC_AqueousHunterMinion.label>水下猎捕无人机</RC_AqueousHunterMinion.label>
+  <RC_AqueousHomingMissile.label>绿色追踪导弹</RC_AqueousHomingMissile.label>
+  <RC_AqueousBlastFx.label>绿色等离子爆破</RC_AqueousBlastFx.label>
+</LanguageData>

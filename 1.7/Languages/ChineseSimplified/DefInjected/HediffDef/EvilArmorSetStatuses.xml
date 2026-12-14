@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_CrimsonArmorSet.label>猩红套装</RC_CrimsonArmorSet.label>
+  <RC_CrimsonArmorSet.description>猩红套装效果，\n\n攻击伤害：+9%（每件 +3%）\n伤口自然愈合速度：+50%\n移动时留下红色气泡</RC_CrimsonArmorSet.description>
+  <RC_ShadowArmorSet.label>暗影套装</RC_ShadowArmorSet.label>
+  <RC_ShadowArmorSet.description>暗影装备效果\n\n移动速度： +3 格/秒，再乘以 1.5\n近战闪避率：+15%\n移动时留下紫色残影</RC_ShadowArmorSet.description>
+</LanguageData>

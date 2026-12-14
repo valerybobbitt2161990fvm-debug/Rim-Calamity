@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_JunglePylon</defName>
+    <label>jungle pylon</label>
+    <description>A pylon that links the colony to a tropical rainforest. A giant living mahogany rises above the northern canopy. Closing the vacant expedition map starts a 24-hour cooldown.</description>
+    <thingClass>RimCalamity.JunglePylon</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Pylon</texPath>
+    </graphicData>
+    <portal>
+      <pocketMapSize>150</pocketMapSize>
+      <pocketMapGenerator>RC_JungleSurfaceMap</pocketMapGenerator>
+      <exitDef>RC_JunglePylonExit</exitDef>
+      <enteredLetterLabel>Into the jungle</enteredLetterLabel>
+      <enteredLetterText>The pylon has opened a route to the tropical rainforest. A giant living mahogany towers above the forest to the north.</enteredLetterText>
+    </portal>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(108,218,112,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_JunglePylonExit</defName>
+    <label>return jungle pylon</label>
+    <description>Returns the expedition and its supplies to the colony. Leaving keeps the connection open.</description>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Pylon</texPath>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(108,218,112,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

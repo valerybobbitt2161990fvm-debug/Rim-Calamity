@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_Crabulon</defName>
+    <label>Crabulon</label>
+    <description>A piece of shell threaded with blue mycelium. Select this item and click Read to open the tale the memory within and unlock two fungal weapons.</description>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/CrabulonTale</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases><MarketValue>0</MarketValue></statBases>
+    <tradeability>None</tradeability>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_Crabulon</research>
+      </li>
+    </comps>
+  </ThingDef>
+  <ResearchProjectDef>
+    <defName>HORG_Research_Crabulon</defName>
+    <label>Crabulon</label>
+    <description>Defeat Crabulon and read its lore to unlock crafting Fungicide and the Infested Clawmerang.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>2.20</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension"/></modExtensions>
+  </ResearchProjectDef>
+</Defs>

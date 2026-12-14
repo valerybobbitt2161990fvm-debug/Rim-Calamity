@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_UnderworldExpress_Connect>开启地狱直通车</RC_UnderworldExpress_Connect>
+  <RC_UnderworldExpress_ConnectDesc>打开通往地狱的通道，选中殖民者并右键通道即可前往，再次出发时仍会抵达这片地狱</RC_UnderworldExpress_ConnectDesc>
+  <RC_UnderworldExpress_Open>已连接地狱，选中殖民者并右键通道即可前往</RC_UnderworldExpress_Open>
+  <RC_UnderworldExpress_Ready>通道已准备就绪，等待开启</RC_UnderworldExpress_Ready>
+  <RC_UnderworldExpress_Opening>正在打开地狱通道……</RC_UnderworldExpress_Opening>
+  <RC_UnderworldExpress_Locked>击败克苏鲁之眼后解锁此通道</RC_UnderworldExpress_Locked>
+  <RC_UnderworldExpress_Enter>前往地狱</RC_UnderworldExpress_Enter>
+  <RC_UnderworldExpress_Entering>正在前往地狱</RC_UnderworldExpress_Entering>
+  <RC_UnderworldExpress_Return>返回殖民地</RC_UnderworldExpress_Return>
+  <RC_UnderworldExpress_Returning>正在返回殖民地</RC_UnderworldExpress_Returning>
+  <RC_UnderworldExpress_Disconnect>关闭通道</RC_UnderworldExpress_Disconnect>
+  <RC_UnderworldExpress_DisconnectDesc>探险队返回后关闭这条通道，地狱地图及探索进度将会保留，之后可以重新连接</RC_UnderworldExpress_DisconnectDesc>
+  <RC_UnderworldExpress_CloseFirst>请先关闭通道，再拆除地狱直通车</RC_UnderworldExpress_CloseFirst>
+  <RC_UnderworldNoSite>未能在殖民地附近找到可连接的地狱入口</RC_UnderworldNoSite>
+</LanguageData>

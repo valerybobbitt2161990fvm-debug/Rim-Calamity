@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_UnderworldAsh.label>地狱灰烬地</RC_UnderworldAsh.label>
+  <RC_UnderworldAsh.description>地狱灰烬地</RC_UnderworldAsh.description>
+  <RC_UnderworldBasalt.label>凝固玄武岩</RC_UnderworldBasalt.label>
+  <RC_UnderworldBasalt.description>熔岩冷却后留下的暗色岩层，裂纹在坚硬的表面蜿蜒</RC_UnderworldBasalt.description>
+  <RC_BrimstoneSlag.label>硫火熔渣</RC_BrimstoneSlag.label>
+  <RC_BrimstoneSlag.description>硫火熔渣</RC_BrimstoneSlag.description>
+  <RC_ScorchedRemains.label>焦灼遗土</RC_ScorchedRemains.label>
+  <RC_ScorchedRemains.description>焦灼遗土</RC_ScorchedRemains.description>
+  <RC_UnderworldLava.label>熔岩</RC_UnderworldLava.label>
+  <RC_UnderworldLava.description>缓慢翻涌的炽热熔岩</RC_UnderworldLava.description>
+  <RC_BrimstoneLava.label>硫火熔岩</RC_BrimstoneLava.label>
+  <RC_BrimstoneLava.description>硫火熔岩</RC_BrimstoneLava.description>
+  <RC_ObsidianBrickFloor.label>黑曜石砖地</RC_ObsidianBrickFloor.label>
+  <RC_ObsidianBrickFloor.description>暗紫色黑曜石砖铺成的旧地面</RC_ObsidianBrickFloor.description>
+  <RC_HellstoneBrickFloor.label>狱石砖地</RC_HellstoneBrickFloor.label>
+  <RC_HellstoneBrickFloor.description>狱石砖地</RC_HellstoneBrickFloor.description>
+  <RC_BrimstoneSlabFloor.label>硫火石板地</RC_BrimstoneSlabFloor.label>
+  <RC_BrimstoneSlabFloor.description>硫火石板地</RC_BrimstoneSlabFloor.description>
+  <RC_UnderworldHavocplate.label>灾劫镀层</RC_UnderworldHavocplate.label>
+  <RC_UnderworldHavocplate.description>灾劫镀层</RC_UnderworldHavocplate.description>
+</LanguageData>

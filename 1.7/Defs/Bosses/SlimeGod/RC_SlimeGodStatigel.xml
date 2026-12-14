@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_PurifiedGel</defName>
+    <label>purified gel</label>
+    <description>Clean, dense gel left behind when the Slime God's guardians are defeated. Smiths can bond it to steel to make armor or compress it into a weapon component.</description>
+    <graphicData>
+      <texPath>RimCalamity/StatigelGear/PurifiedGel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.76</drawSize>
+    </graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>5</MarketValue>
+      <Mass>0.16</Mass>
+      <Flammability>0.5</Flammability>
+      <DeteriorationRate>0.5</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+
+  <ResearchProjectDef>
+    <defName>RC_SlimeGodTaleResearch</defName>
+    <label>the Slime God</label>
+    <description>Read the tale of the Slime God to learn how to make statigel armor, the gunk shot, and the gel dart at a smithy, and to build the abyss pylon. Pylon destinations require a colonist to have visited each abyss layer first.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>2.50</researchViewX>
+    <researchViewY>1.60</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+</Defs>

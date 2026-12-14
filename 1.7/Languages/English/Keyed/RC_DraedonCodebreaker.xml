@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DraedonDecrypt_Action>Decrypt the Planetoid schematic at the Draedon codebreaker</RC_DraedonDecrypt_Action>
+  <RC_DraedonDecrypt_AlreadyDone>Planetoid schematic already decrypted</RC_DraedonDecrypt_AlreadyDone>
+  <RC_DraedonDecrypt_NeedSea>Register the Sunken Sea schematic first</RC_DraedonDecrypt_NeedSea>
+  <RC_DraedonDecrypt_NeedStation>Requires a Draedon codebreaker on this map</RC_DraedonDecrypt_NeedStation>
+  <RC_DraedonDecrypt_NeedComputer>Install a decryption computer on the codebreaker</RC_DraedonDecrypt_NeedComputer>
+  <RC_DraedonDecrypt_NoPower>Draedon codebreaker needs power</RC_DraedonDecrypt_NoPower>
+  <RC_DraedonDecrypt_NeedCells>Load {0} Draedon power cells into the codebreaker</RC_DraedonDecrypt_NeedCells>
+  <RC_DraedonDecrypt_BlueprintUnavailable>Schematic is forbidden, reserved or unreachable</RC_DraedonDecrypt_BlueprintUnavailable>
+  <RC_DraedonDecrypt_StationUnavailable>Codebreaker is forbidden, reserved or unreachable</RC_DraedonDecrypt_StationUnavailable>
+  <RC_DraedonDecrypt_Complete>Decrypted and registered Draedon schematic: Planetoid</RC_DraedonDecrypt_Complete>
+  <RC_DraedonInstall_Action>Install decryption computer</RC_DraedonInstall_Action>
+  <RC_DraedonInstall_NeedComponent>Requires a reachable decryption computer</RC_DraedonInstall_NeedComponent>
+  <RC_DraedonInstall_StationUnavailable>Cannot reach or reserve this codebreaker</RC_DraedonInstall_StationUnavailable>
+  <RC_DraedonInstall_Complete>Decryption computer installed</RC_DraedonInstall_Complete>
+  <RC_DraedonInstall_Installed>Decryption computer installed</RC_DraedonInstall_Installed>
+  <RC_DraedonInstall_Empty>Decryption computer slot empty</RC_DraedonInstall_Empty>
+  <RC_DraedonDecrypt_JungleAction>Decrypt the Jungle schematic at the Draedon codebreaker</RC_DraedonDecrypt_JungleAction>
+  <RC_DraedonDecrypt_JungleAlreadyDone>Jungle schematic already decrypted</RC_DraedonDecrypt_JungleAlreadyDone>
+  <RC_DraedonDecrypt_NeedPlanetoid>Decrypt the Planetoid schematic first</RC_DraedonDecrypt_NeedPlanetoid>
+  <RC_DraedonDecrypt_NeedSensor>Install a long-range sensor array on the modular codebreaker</RC_DraedonDecrypt_NeedSensor>
+  <RC_DraedonDecrypt_JungleComplete>Jungle schematic decrypted. Advanced display and plague turret unlocked.</RC_DraedonDecrypt_JungleComplete>
+  <RC_DraedonInstall_UpgradeAction>Install {0}</RC_DraedonInstall_UpgradeAction>
+  <RC_DraedonInstall_UpgradeNeedComponent>Requires a reachable {0}</RC_DraedonInstall_UpgradeNeedComponent>
+  <RC_DraedonInstall_UpgradeComplete>{0} installed</RC_DraedonInstall_UpgradeComplete>
+  <RC_DraedonInstall_SensorInstalled>Long-range sensor array installed</RC_DraedonInstall_SensorInstalled>
+  <RC_DraedonInstall_DisplayInstalled>Advanced display installed</RC_DraedonInstall_DisplayInstalled>
+</LanguageData>

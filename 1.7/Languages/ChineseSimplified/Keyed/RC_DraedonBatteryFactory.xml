@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DraedonBattery_Withdraw>取出电池</RC_DraedonBattery_Withdraw>
+  <RC_DraedonBattery_ClaimFirst>请先认领工厂</RC_DraedonBattery_ClaimFirst>
+  <RC_DraedonBattery_Empty>工厂里没有电池</RC_DraedonBattery_Empty>
+  <RC_DraedonBattery_Unavailable>工厂被禁用、占用或无法到达，或殖民者无法操作</RC_DraedonBattery_Unavailable>
+  <RC_DraedonBattery_NoSpace>工厂附近没有能放下电池的空位</RC_DraedonBattery_NoSpace>
+  <RC_DraedonBattery_Withdrawn>已取出 {0} 枚嘉登能源电池</RC_DraedonBattery_Withdrawn>
+</LanguageData>

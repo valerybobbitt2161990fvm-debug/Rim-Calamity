@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_ToxibowIrradiated.label>辐射侵蚀</RC_ToxibowIrradiated.label>
+  <RC_ToxibowIrradiated.description>剧毒箭留下的短暂辐射，毒素抗性会减少伤害</RC_ToxibowIrradiated.description>
+  <RC_HarpoonBleeding.label>鱼叉撕裂流血</RC_HarpoonBleeding.label>
+  <RC_HarpoonBleeding.description>鱼叉撕开的伤口持续造成伤害，并在8秒内暂停自然愈合</RC_HarpoonBleeding.description>
+  <RC_HarpoonBleedInjury.label>鱼叉撕裂伤</RC_HarpoonBleedInjury.label>
+  <RC_HarpoonBleedInjury.description>鱼叉伤口留下的小块撕裂伤，持续流血停止后能够正常愈合</RC_HarpoonBleedInjury.description>
+</LanguageData>

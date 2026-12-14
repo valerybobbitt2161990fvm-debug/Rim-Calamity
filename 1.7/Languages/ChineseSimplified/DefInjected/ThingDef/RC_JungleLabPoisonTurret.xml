@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DraedonColonyPlagueTurret.label>瘟疫炮塔</RC_DraedonColonyPlagueTurret.label>
+  <RC_DraedonColonyPlagueTurret.description>根据嘉登丛林蓝图组装的殖民地防卫炮塔，喷出的绿色毒雾会影响雾团内的生物</RC_DraedonColonyPlagueTurret.description>
+  <RC_DraedonJungleTurret.label>丛林实验室毒雾炮台</RC_DraedonJungleTurret.label>
+  <RC_DraedonJungleTurret.description>嘉登的丛林实验室里仍在运行的自动防卫炮台，向入侵者喷射绿色毒雾，雾团在落点附近扩散，随后逐渐消散</RC_DraedonJungleTurret.description>
+  <RC_Gun_DraedonJunglePoisonTurret.label>毒雾喷口</RC_Gun_DraedonJunglePoisonTurret.label>
+  <RC_Gun_DraedonJunglePoisonTurret.description>丛林实验室防卫炮台的绿色喷口</RC_Gun_DraedonJunglePoisonTurret.description>
+  <RC_Projectile_DraedonJunglePoison.label>绿色毒雾</RC_Projectile_DraedonJunglePoison.label>
+</LanguageData>

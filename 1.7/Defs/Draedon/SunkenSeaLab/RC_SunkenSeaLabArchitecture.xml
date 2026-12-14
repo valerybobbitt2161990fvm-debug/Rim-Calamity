@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef Name="RC_LabFloorBase" ParentName="FloorBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(48,78,84)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>370</renderPrecedence>
+    <designationCategory IsNull="True"/>
+    <statBases><Beauty>1</Beauty><Cleanliness>0.3</Cleanliness></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_LabFloorBase"><defName>RC_LabFloor</defName><label>实验室镀层地板</label><description>深青灰色的防滑金属地板</description></TerrainDef>
+  <TerrainDef ParentName="RC_LabFloorBase"><defName>RC_LabServiceFloor</defName><label>实验室检修地板</label><description>用于检修设备与铺设管线的暗色镀层</description><color>(28,43,53)</color><renderPrecedence>371</renderPrecedence></TerrainDef>
+  <TerrainDef ParentName="RC_LabFloorBase"><defName>RC_LabHazardFloor</defName><label>实验室警戒地板</label><description>标明气闸及设备安全边界的黄色警戒标识</description><color>(112,107,53)</color><renderPrecedence>372</renderPrecedence></TerrainDef>
+
+  <ThingDef ParentName="Wall">
+    <defName>RC_LabWall</defName><label>实验室装甲舱壁</label>
+    <description>嘉登实验室的厚重金属舱壁，接缝处嵌有状态灯与加固铆钉</description>
+    <thingClass>RimCalamity.Building_LabBulkhead</thingClass>
+    <designationCategory IsNull="True"/><drawStyleCategory IsNull="True"/>
+    <graphicData><color>(82,114,119)</color></graphicData>
+    <statBases><MaxHitPoints>450</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><claimable>false</claimable><relatedBuildCommands Inherit="False"/></building>
+    <comps Inherit="False"/>
+  </ThingDef>
+  <ThingDef ParentName="DoorBase">
+    <defName>RC_LabDoor</defName><label>实验室隔离门</label>
+    <description>仍能打开的金属隔离门</description>
+    <designationCategory IsNull="True"/>
+    <graphicData><texPath>Things/Building/Door/Autodoor_Mover</texPath><graphicClass>Graphic_Single</graphicClass><color>(90,135,139)</color><damageData><enabled>false</enabled></damageData></graphicData>
+    <uiIconPath>Things/Building/Door/Autodoor_MenuIcon</uiIconPath>
+    <statBases><MaxHitPoints>250</MaxHitPoints><Flammability>0</Flammability></statBases><costStuffCount>25</costStuffCount>
+    <building><claimable>false</claimable></building>
+  </ThingDef>
+  <ThingDef Name="RC_LabFixtureBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass><altitudeLayer>Building</altitudeLayer>
+    <graphicData><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <rotatable>true</rotatable><tickerType>Never</tickerType><passability>Impassable</passability><fillPercent>0.7</fillPercent>
+    <statBases><MaxHitPoints>250</MaxHitPoints><Flammability>0</Flammability><Beauty>3</Beauty></statBases>
+    <building><isInert>true</isInert><claimable>false</claimable><deconstructible>true</deconstructible></building>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault><leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabFixtureBase">
+    <defName>RC_LabReactor</defName><label>实验室能源核心</label><description>密封装甲内悬浮着青色能源核心，围绕它的冷却管道仍在维持这座废弃设施的运转</description>
+    <size>(3,3)</size><graphicData><texPath>Things/SunkenSea/Lab/Reactor</texPath><graphicClass>RimCalamity.Graphic_LabUpright</graphicClass><drawSize>(3.6,3.6)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <statBases><MaxHitPoints>500</MaxHitPoints><Beauty>15</Beauty></statBases>
+    <comps><li Class="CompProperties_Glower"><glowRadius>9</glowRadius><glowColor>(72,210,229,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabFixtureBase">
+    <defName>RC_LabConsole</defName><label>嘉登控制台</label><description>青色显示屏上残留着水质、样本和能源系统的读数</description>
+    <size>(2,1)</size><graphicData><texPath>Things/SunkenSea/Lab/Console</texPath><graphicClass>RimCalamity.Graphic_LabUpright</graphicClass><drawSize>(2.4,1.2)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(65,170,190,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabFixtureBase">
+    <defName>RC_LabTank</defName><label>海洋生物培养槽</label><description>装有海水、岩石与发光珊瑚样本的封闭培养槽，厚玻璃边框连接着独立循环装置</description>
+    <size>(3,3)</size><graphicData><texPath>Things/SunkenSea/Lab/Tank</texPath><graphicClass>RimCalamity.Graphic_LabUpright</graphicClass><drawSize>(3.5,3.5)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(64,180,210,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabFixtureBase">
+    <defName>RC_LabServer</defName><label>实验室服务器</label><description>仍闪烁着青色指示灯的封闭式数据机柜</description>
+    <size>(2,1)</size><graphicData><texPath>Things/SunkenSea/Lab/Server</texPath><graphicClass>RimCalamity.Graphic_LabUpright</graphicClass><drawSize>(2.4,1.2)</drawSize><drawRotated>false</drawRotated></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabFixtureBase">
+    <defName>RC_LabGlass</defName><label>观察水槽玻璃</label><description>用于隔离海水样本的加固玻璃围壁</description><thingClass>RimCalamity.Building_LabPanel</thingClass>
+    <rotatable>false</rotatable><blockLight>false</blockLight><holdsRoof>true</holdsRoof><fillPercent>0.8</fillPercent>
+    <graphicData><texPath>Things/Building/Misc/TempControl/Vent</texPath><graphicClass>Graphic_Multi</graphicClass></graphicData>
+    <statBases><MaxHitPoints>180</MaxHitPoints></statBases>
+  </ThingDef>
+  <ThingDef Name="RC_LabDetailBase" ParentName="RC_LabFixtureBase" Abstract="True">
+    <thingClass>RimCalamity.Building_LabPanel</thingClass><passability>Standable</passability><fillPercent>0</fillPercent><altitudeLayer>FloorEmplacement</altitudeLayer>
+    <graphicData><texPath>Things/Building/Misc/TempControl/Vent</texPath><graphicClass>Graphic_Multi</graphicClass></graphicData>
+    <statBases><MaxHitPoints>100</MaxHitPoints></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase"><defName>RC_LabPipe</defName><label>实验室冷却管线</label><description>嵌入地板的冷却与供能管路</description></ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase"><defName>RC_LabVent</defName><label>实验室通风格栅</label><description>地板下方的循环过滤通道</description></ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase"><defName>RC_LabWarning</defName><label>实验室警戒条</label><description>指示设备安全距离的警戒条</description><selectable>false</selectable></ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase">
+    <defName>RC_LabLight</defName><label>实验室引导灯</label><description>嵌入地面的青色指示灯</description>
+    <comps><li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(64,170,180,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

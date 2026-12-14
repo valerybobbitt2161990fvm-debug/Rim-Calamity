@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_TinkererBillsMoved>饰品配方已迁入工匠作坊，旧工作台上的{0}项相关计划已保留并暂停；请在工匠作坊添加所需计划</RC_TinkererBillsMoved>
+  <RC_DivingNoCharmSite>这张深渊地图未找到可达且未被占用的深渊咒符补箱位置，现有建筑和宝箱均已保留</RC_DivingNoCharmSite>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SharpeningStation.label>利器站</RC_SharpeningStation.label>
+  <RC_SharpeningStation.description>选择殖民者可获得或取消“磨砺”效果：持有近战武器直接攻击时，护甲穿透增加12%，不可重复叠加，持续至主动取消，远程武器、鞭子和召唤物不受影响</RC_SharpeningStation.description>
+  <RC_HeartLantern.label>生命灯</RC_HeartLantern.label>
+  <RC_HeartLantern.description>8格内且视线未被墙体阻挡的殖民者获得20%的自然伤口愈合加成，多盏生命灯不叠加</RC_HeartLantern.description>
+</LanguageData>

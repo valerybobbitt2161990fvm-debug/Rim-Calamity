@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SulphurousSeaPylon_Enter>前往硫磺海</RC_SulphurousSeaPylon_Enter>
+  <RC_SulphurousSeaPylon_Entering>正在前往硫磺海</RC_SulphurousSeaPylon_Entering>
+  <RC_SulphurousSeaPylon_Open>已连接硫磺海</RC_SulphurousSeaPylon_Open>
+  <RC_SulphurousSeaPylon_Connect>连接硫磺海</RC_SulphurousSeaPylon_Connect>
+  <RC_SulphurousSeaPylon_ConnectDesc>在世界上现有硫磺海的一片空闲海岸开启探索地图，返回晶塔会放置在安全干地上</RC_SulphurousSeaPylon_ConnectDesc>
+  <RC_SulphurousSeaPylon_NoDestination>找不到空闲的硫磺海海岸，晶塔需要已有硫磺海区域内、临海且未被地图或世界地点占用的地块</RC_SulphurousSeaPylon_NoDestination>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BeaconIrradiation.label>信标辐射</RC_BeaconIrradiation.label>
+  <RC_BeaconIrradiation.description>锈蚀无人机的辐射会侵蚀皮肤，持续两秒，重复脉冲只刷新持续时间，不叠加层数</RC_BeaconIrradiation.description>
+</LanguageData>

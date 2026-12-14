@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_GlowingMushroomPylon.label>发光蘑菇地晶塔</RC_GlowingMushroomPylon.label>
+  <RC_GlowingMushroomPylon.description>调谐至世界地表上一处未被占用的发光蘑菇地块</RC_GlowingMushroomPylon.description>
+  <RC_GlowingMushroomPylon.portal.enteredLetterLabel>踏入发光蘑菇地</RC_GlowingMushroomPylon.portal.enteredLetterLabel>
+  <RC_GlowingMushroomPylon.portal.enteredLetterText>晶塔已连接到世界地表上一处未被占用的发光蘑菇地块</RC_GlowingMushroomPylon.portal.enteredLetterText>
+  <RC_GlowingMushroomPylonExit.label>返程蘑菇晶塔</RC_GlowingMushroomPylonExit.label>
+  <RC_GlowingMushroomPylonExit.description>离开地图后连接保持开启</RC_GlowingMushroomPylonExit.description>
+</LanguageData>

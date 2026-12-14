@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_HiveMind</defName>
+    <label>hive mind</label>
+    <description>The hive pursues colonists with fourteen green eyes circling it. The eyes fire slow spores, then the hive calls down green rain, vanishes, and reappears near a colonist.</description>
+    <thingClass>RimCalamity.HiveMind</thingClass>
+    <statBases>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.14</ArmorRating_Heat>
+    </statBases>
+    <race><baseBodySize>4.6</baseBodySize><baseHealthScale>4</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>maw</label><capacities><li>Bite</li></capacities><power>12</power><cooldownTime>2</cooldownTime></li>
+    </tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_HiveMindKind</defName>
+    <label>hive mind</label>
+    <race>RC_HiveMind</race>
+    <combatPower>220</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/HiveMind/HiveMindPhase1</texPath><drawSize>5.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/HiveMind/HiveMindPhase1</texPath><drawSize>5.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilCreatureBase">
+    <defName>RC_HiveMindBrood</defName>
+    <label>hive eye</label>
+    <description>A green eye that circles the Hive Mind and fires a slow spore.</description>
+    <thingClass>RimCalamity.HiveMindBrood</thingClass>
+    <statBases><MoveSpeed>3.7</MoveSpeed></statBases>
+    <race><thinkTreeMain>RC_EvilBossAI</thinkTreeMain><baseBodySize>0.44</baseBodySize><baseHealthScale>0.25</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>bite</label><capacities><li>Bite</li></capacities><power>6</power><cooldownTime>2</cooldownTime></li>
+    </tools>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_HiveMindBroodKind</defName>
+    <label>hive eye</label>
+    <race>RC_HiveMindBrood</race>
+    <combatPower>24</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/HiveMind/HiveMindEye</texPath><drawSize>1.17</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/HiveMind/HiveMindEye</texPath><drawSize>1.17</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HiveMindClot</defName>
+    <label>corrupted clot</label>
+    <thingClass>RimCalamity.HiveMindClot</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath><graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType><drawSize>0.65</drawSize>
+    </graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>14</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_HiveMindBroodClot</defName>
+    <label>green spore</label>
+    <thingClass>RimCalamity.HiveMindClot</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath><graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType><drawSize>0.65</drawSize>
+    </graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>5</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>6.5</speed></projectile>
+  </ThingDef>
+</Defs>

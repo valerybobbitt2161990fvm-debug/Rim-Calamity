@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef Name="RC_EvilPylonSiteBase" ParentName="StaticWorldObjectBase" Abstract="True">
+    <worldObjectClass>RimCalamity.MushroomPylonSite</worldObjectClass>
+    <expandingIcon>true</expandingIcon><expandingIconPriority>70</expandingIconPriority>
+    <canHaveFaction>false</canHaveFaction><validLaunchTarget>true</validLaunchTarget>
+    <comps><li Class="WorldObjectCompProperties_FormCaravan" /></comps>
+  </WorldObjectDef>
+  <WorldObjectDef ParentName="RC_EvilPylonSiteBase">
+    <defName>RC_CrimsonPylonSite</defName><label>Crimson pylon site</label>
+    <description>A surface tract of the Crimson linked to a pylon.</description>
+    <mapGenerator>RC_CrimsonSurfaceMap</mapGenerator>
+    <texture>RimCalamity/EvilWorld/CrimsonPylon</texture><expandingIconTexture>RimCalamity/EvilWorld/CrimsonPylon</expandingIconTexture>
+  </WorldObjectDef>
+  <WorldObjectDef ParentName="RC_EvilPylonSiteBase">
+    <defName>RC_CorruptionPylonSite</defName><label>Corruption pylon site</label>
+    <description>A surface tract of the Corruption linked to a pylon.</description>
+    <mapGenerator>RC_CorruptionSurfaceMap</mapGenerator>
+    <texture>RimCalamity/EvilWorld/CorruptionPylon</texture><expandingIconTexture>RimCalamity/EvilWorld/CorruptionPylon</expandingIconTexture>
+  </WorldObjectDef>
+
+  <ThingDef Name="RC_EvilSurfacePylonBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>RimCalamity.EvilSurfacePylon</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>(2.8,2.8)</drawSize></graphicData>
+    <size>(2,2)</size><rotatable>false</rotatable><passability>Standable</passability>
+    <tickerType>Normal</tickerType><useHitPoints>false</useHitPoints>
+    <designationCategory>RC_Architect</designationCategory><terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></costList>
+    <statBases><WorkToBuild>3500</WorkToBuild><Flammability>0</Flammability><Mass>30</Mass><Beauty>6</Beauty></statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+    </researchPrerequisites>
+    <building><deconstructible>true</deconstructible><isTargetable>false</isTargetable><claimable>false</claimable></building>
+    <portal><pocketMapSize>200</pocketMapSize><enteredLetterDef>NeutralEvent</enteredLetterDef></portal>
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_CrimsonPylon</defName><label>Crimson pylon</label>
+    <description>A pylon that links the colony to the surface of the Crimson. A natural passage there leads into the Crimson cavern. Closing the vacant expedition map starts a 24-hour cooldown.</description>
+    <graphicData><texPath>RimCalamity/EvilWorld/CrimsonPylon</texPath></graphicData>
+    <portal>
+      <pocketMapGenerator>RC_CrimsonSurfaceMap</pocketMapGenerator><exitDef>RC_CrimsonPylonExit</exitDef>
+      <enteredLetterLabel>Into the Crimson</enteredLetterLabel><enteredLetterText>The pylon has opened a route to the Crimson. Look for a natural passage into the cavern on this surface map.</enteredLetterText>
+    </portal>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(241,95,107,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_CorruptionPylon</defName><label>Corruption pylon</label>
+    <description>A pylon that links the colony to the surface of the Corruption. A natural passage there leads into the Corruption cavern. Closing the vacant expedition map starts a 24-hour cooldown.</description>
+    <graphicData><texPath>RimCalamity/EvilWorld/CorruptionPylon</texPath></graphicData>
+    <portal>
+      <pocketMapGenerator>RC_CorruptionSurfaceMap</pocketMapGenerator><exitDef>RC_CorruptionPylonExit</exitDef>
+      <enteredLetterLabel>Into the Corruption</enteredLetterLabel><enteredLetterText>The pylon has opened a route to the Corruption. Look for a natural passage into the cavern on this surface map.</enteredLetterText>
+    </portal>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(169,106,250,0)</glowColor></li></comps>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilSurfacePylonExitBase" ParentName="PocketMapExit" Abstract="True">
+    <thingClass>RimCalamity.MushroomPylonExit</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>(2.8,2.8)</drawSize></graphicData>
+    <size>(2,2)</size><portal /><inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_CrimsonPylonExit</defName><label>return Crimson pylon</label>
+    <description>Returns the expedition and its supplies to the colony. Leaving keeps the connection open.</description>
+    <graphicData><texPath>RimCalamity/EvilWorld/CrimsonPylon</texPath></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(241,95,107,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_CorruptionPylonExit</defName><label>return Corruption pylon</label>
+    <description>Returns the expedition and its supplies to the colony. Leaving keeps the connection open.</description>
+    <graphicData><texPath>RimCalamity/EvilWorld/CorruptionPylon</texPath></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(169,106,250,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_AerialiteWindChilled.label>风寒</RC_AerialiteWindChilled.label>
+  <RC_AerialiteWindChilled.description>凛冽气流缠绕身体，移动速度降低15%，持续2秒，重复命中只刷新时间，不叠加减速</RC_AerialiteWindChilled.description>
+</LanguageData>

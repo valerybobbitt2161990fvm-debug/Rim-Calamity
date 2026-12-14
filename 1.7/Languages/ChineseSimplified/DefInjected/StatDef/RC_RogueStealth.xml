@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MaxStealth.label>最大潜伏值</RC_MaxStealth.label>
+  <RC_MaxStealth.description>穿戴整套盗贼套装时的最大潜伏值上限，潜伏值越高，潜伏打击伤害越高</RC_MaxStealth.description>
+  <RC_StealthRegenFactor.label>潜伏回复速度</RC_StealthRegenFactor.label>
+  <RC_StealthRegenFactor.description>提高潜伏值回复速度，不影响潜伏打击伤害</RC_StealthRegenFactor.description>
+</LanguageData>

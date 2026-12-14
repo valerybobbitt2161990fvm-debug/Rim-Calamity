@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_InstallDraedonDecryptionComputer.reportString>正在为 TargetB 安装解密计算机</RC_InstallDraedonDecryptionComputer.reportString>
+  <RC_DecryptPlanetoidSchematic.reportString>正在 TargetB 破译小行星蓝图</RC_DecryptPlanetoidSchematic.reportString>
+  <RC_TakeDraedonPowerCells.reportString>正在从 TargetA 取出能源电池</RC_TakeDraedonPowerCells.reportString>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_UnderworldExpress.label>地狱直通车</RC_UnderworldExpress.label>
+  <RC_UnderworldExpress.description>可直达地狱的竖井</RC_UnderworldExpress.description>
+  <RC_UnderworldExpress.portal.enteredLetterLabel>深入地狱</RC_UnderworldExpress.portal.enteredLetterLabel>
+  <RC_UnderworldExpress.portal.enteredLetterText>探险队已沿通道抵达地狱，身旁的返程通道通往出发时的殖民地</RC_UnderworldExpress.portal.enteredLetterText>
+  <RC_UnderworldReturn.label>地狱返程通道</RC_UnderworldReturn.label>
+  <RC_UnderworldReturn.description>沿此通道返回殖民地</RC_UnderworldReturn.description>
+</LanguageData>

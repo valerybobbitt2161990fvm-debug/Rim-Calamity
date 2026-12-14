@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DungeonTalk>Speak to the old man</RC_DungeonTalk>
+  <RC_DungeonOldManTitle>Old Man</RC_DungeonOldManTitle>
+  <RC_DungeonAcceptCurse>Curse (challenge Skeletron)</RC_DungeonAcceptCurse>
+  <RC_DungeonDeclineCurse>Leave</RC_DungeonDeclineCurse>
+  <RC_DungeonOldManSpeech>“I have stood at this gate far too long. Break my curse, and the Dungeon will open to you.”\n\nSkeletron will appear five seconds after you accept.</RC_DungeonOldManSpeech>
+  <RC_DungeonCursePending>The old man invokes the curse. Skeletron will appear in five seconds.</RC_DungeonCursePending>
+  <RC_DungeonCurseRetry>The curse has subsided. Return to the keeper to challenge it again.</RC_DungeonCurseRetry>
+  <RC_DungeonCurseAwoke>Skeletron has awoken</RC_DungeonCurseAwoke>
+  <RC_DungeonCurseFight>Two skeletal hands reach from the dark. Evade their swipes and watch for the skull’s spinning charge.</RC_DungeonCurseFight>
+  <RC_DungeonCurseBroken>The Dungeon curse is broken</RC_DungeonCurseBroken>
+  <RC_DungeonCurseOpen>Skeletron’s skull falls apart. The entrance to the Dungeon is open.</RC_DungeonCurseOpen>
+  <RC_DungeonOldManThanks>“Thank you. The Dungeon is open.”</RC_DungeonOldManThanks>
+  <RC_DungeonSealIntact>Skeletron’s curse protects the Dungeon.</RC_DungeonSealIntact>
+  <RC_SkeletronHover>Hovering</RC_SkeletronHover>
+  <RC_SkeletronRetreat>Pulling back</RC_SkeletronRetreat>
+  <RC_SkeletronSkullVolley>Skull volley</RC_SkeletronSkullVolley>
+  <RC_SkeletronSpin>Spinning charge</RC_SkeletronSpin>
+  <RC_SkeletronDollNeedColonist>Place the doll on the ground and select a colonist on this map to use it.</RC_SkeletronDollNeedColonist>
+  <RC_SkeletronDollLocked>Defeat Skeletron at the Dungeon and read his lore first.</RC_SkeletronDollLocked>
+  <RC_SkeletronDollOccupied>Skeletron is already on this map.</RC_SkeletronDollOccupied>
+  <RC_SkeletronDollNoSpace>There is no space nearby for Skeletron to appear.</RC_SkeletronDollNoSpace>
+  <RC_SkeletronRematchAwoke>Skeletron returns</RC_SkeletronRematchAwoke>
+  <RC_SkeletronRematchFight>The thread snaps. Skeletron has come for whoever called him.</RC_SkeletronRematchFight>
+</LanguageData>

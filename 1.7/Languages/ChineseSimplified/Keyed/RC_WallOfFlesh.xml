@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Wof_Hover>横贯上下，停在中央</RC_Wof_Hover>
+  <RC_Wof_Entry>向地图中央推进</RC_Wof_Entry>
+  <RC_Wof_Health>共享生命：{0} / {1}</RC_Wof_Health>
+  <RC_Wof_Arrival>血肉之墙正在逼近</RC_Wof_Arrival>
+  <RC_WofDoll_NeedGround>把巫毒娃娃放在地上，再由殖民者摧毁</RC_WofDoll_NeedGround>
+  <RC_WofDoll_Already>这张地图上已经有一面血肉之墙</RC_WofDoll_Already>
+  <RC_Wof_LetterSouls_Title>古老的光明与黑暗之魂已被解放</RC_Wof_LetterSouls_Title>
+  <RC_Wof_LetterSouls_Text>古老的光明与黑暗之魂已被解放</RC_Wof_LetterSouls_Text>
+  <RC_Wof_LetterStar_Title>一颗明星从天堂陨落</RC_Wof_LetterStar_Title>
+  <RC_Wof_LetterStar_Text>一颗明星从天堂陨落</RC_Wof_LetterStar_Text>
+  <RC_Wof_LetterWitness_Title>天选之子注意到了你们的殖民地</RC_Wof_LetterWitness_Title>
+  <RC_Wof_LetterWitness_Text>天选之子注意到了你们的殖民地</RC_Wof_LetterWitness_Text>
+  <RC_Wof_Victory>血肉之墙已被击败，世界已进入困难模式</RC_Wof_Victory>
+  <RC_WofDoll_NotUnderworld>血肉之墙只能在地狱召唤</RC_WofDoll_NotUnderworld>
+</LanguageData>

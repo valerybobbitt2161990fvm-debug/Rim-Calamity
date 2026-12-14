@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_OxygenDeprivation.label>缺氧</RC_OxygenDeprivation.label>
+  <RC_OxygenDeprivation.description>氧气耗尽后，意识和行动能力会逐渐受损，持续缺氧最终致命，返回供氧站或地表可以恢复氧气，并逐渐消退缺氧症状</RC_OxygenDeprivation.description>
+  <RC_OxygenDeprivation.stages.0.label>呼吸困难</RC_OxygenDeprivation.stages.0.label>
+  <RC_OxygenDeprivation.stages.1.label>眩晕</RC_OxygenDeprivation.stages.1.label>
+  <RC_OxygenDeprivation.stages.2.label>严重</RC_OxygenDeprivation.stages.2.label>
+  <RC_OxygenDeprivation.stages.3.label>危急</RC_OxygenDeprivation.stages.3.label>
+</LanguageData>

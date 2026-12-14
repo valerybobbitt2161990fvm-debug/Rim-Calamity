@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+ <RC_LocatorNeedsHome>请在战场外使用定位仪</RC_LocatorNeedsHome>
+ <RC_LocatorResearchRequired>需要先完成研究：{0}</RC_LocatorResearchRequired>
+ <RC_ArenaAlreadyLocated>已经定位了{0}的战场，请前往现有站点</RC_ArenaAlreadyLocated>
+ <RC_ArenaSiteLabel>{0}的战场</RC_ArenaSiteLabel>
+ <RC_LocatorConfirm>使用定位仪寻找{0}的战场？成功定位后消耗一个定位仪；需要组建远行队前</RC_LocatorConfirm>
+ <RC_LocatorNoTile>附近没有找到合适的战场位置，定位仪未消耗</RC_LocatorNoTile>
+ <RC_ArenaLocatedLabel>旧神战场已定位</RC_ArenaLocatedLabel>
+ <RC_ArenaLocatedText>已找到{0}的战场，组建远行队前往，准备好后使用地图中央的祭坛开启挑战，战利品留在战场</RC_ArenaLocatedText>
+ <RC_AltarNeedsArena>祭坛只能在对应的旧神战场中使用，请先研究并制作定位仪，组建远行队前往</RC_AltarNeedsArena>
+ <RC_ArenaAlreadyActivated>这处祭坛的挑战已经开启</RC_ArenaAlreadyActivated>
+ <RC_ArenaSiteReady>{0}已出现在世界地图</RC_ArenaSiteReady>
+</LanguageData>

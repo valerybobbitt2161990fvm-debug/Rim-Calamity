@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_DraedonBattery_Withdraw>Take out power cells</RC_DraedonBattery_Withdraw>
+  <RC_DraedonBattery_ClaimFirst>Claim this factory first</RC_DraedonBattery_ClaimFirst>
+  <RC_DraedonBattery_Empty>The factory has no stored power cells</RC_DraedonBattery_Empty>
+  <RC_DraedonBattery_Unavailable>The factory is forbidden, reserved, unreachable, or cannot be operated by this colonist</RC_DraedonBattery_Unavailable>
+  <RC_DraedonBattery_NoSpace>There is no room to place the power cells near the factory.</RC_DraedonBattery_NoSpace>
+  <RC_DraedonBattery_Withdrawn>Collected {0} Draedon power cells.</RC_DraedonBattery_Withdrawn>
+</LanguageData>

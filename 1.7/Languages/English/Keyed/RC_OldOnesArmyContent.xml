@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_OOA_OutsideLocked>Complete the Old One's Army once before deploying outside the event.</RC_OOA_OutsideLocked>
+  <RC_OOA_DeployEventTower>Deploy {0} (shared {1}/{2})</RC_OOA_DeployEventTower>
+  <RC_OOA_EventTowerDescription>Costs {0} shared Etherian mana ({1} available). Up to four event sentries across the map, independent of personal slots; dismissed when the event ends. Without a held whip, damage is reduced by 75%.</RC_OOA_EventTowerDescription>
+  <RC_OOA_NormalTowerDescription>Uses one personal sentry slot for ten minutes, replacing the oldest at capacity. Without a held whip, damage is reduced by 75%.</RC_OOA_NormalTowerDescription>
+  <RC_OOA_ExchangeLocked>This Old One's Army reward is not unlocked yet.</RC_OOA_ExchangeLocked>
+  <RC_OOA_WarTableGain>Study war strategy (+1 sentry slot)</RC_OOA_WarTableGain>
+  <RC_OOA_WarTableRemove>Cancel war strategy (remove extra sentry slot)</RC_OOA_WarTableRemove>
+  <RC_OOA_EventTowerNoPersonalSlot>Event sentry; no personal slot cost</RC_OOA_EventTowerNoPersonalSlot>
+</LanguageData>

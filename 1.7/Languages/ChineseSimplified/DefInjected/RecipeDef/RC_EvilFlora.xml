@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_TrimEvilWood.label>修整异种原木</RC_TrimEvilWood.label>
+  <RC_TrimEvilWood.description>将一份乌木或暗影木修整成普通木材，供指定使用普通木材的配方或建筑使用</RC_TrimEvilWood.description>
+  <RC_TrimEvilWood.jobString>正在修整异种原木</RC_TrimEvilWood.jobString>
+</LanguageData>

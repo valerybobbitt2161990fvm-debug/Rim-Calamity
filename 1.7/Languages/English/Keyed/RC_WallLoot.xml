@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RC_DemonHeartColonist>Requires an able player-controlled humanlike colonist.</RC_DemonHeartColonist>
+  <RC_DemonHeartAlready>This colonist has already consumed a demon heart.</RC_DemonHeartAlready>
+  <RC_DemonHeartUsed>{0} permanently gained one RC accessory slot.</RC_DemonHeartUsed>
+</LanguageData>

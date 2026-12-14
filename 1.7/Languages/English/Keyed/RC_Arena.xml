@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+ <RC_LocatorNeedsHome>Use the locator outside a battlefield.</RC_LocatorNeedsHome>
+ <RC_LocatorResearchRequired>Research required: {0}.</RC_LocatorResearchRequired>
+ <RC_ArenaAlreadyLocated>A battlefield for {0} is already marked. Travel to that site.</RC_ArenaAlreadyLocated>
+ <RC_ArenaSiteLabel>{0}'s battlefield</RC_ArenaSiteLabel>
+ <RC_LocatorConfirm>Locate a battlefield for {0}? One locator is consumed on success. Send a caravan there and activate the central altar when ready.</RC_LocatorConfirm>
+ <RC_LocatorNoTile>No suitable battlefield location was found nearby. The locator was not consumed.</RC_LocatorNoTile>
+ <RC_ArenaLocatedLabel>Old god battlefield located</RC_ArenaLocatedLabel>
+ <RC_ArenaLocatedText>A battlefield for {0} has been located. Send a caravan and activate its central altar when ready. Loot remains on the battlefield.</RC_ArenaLocatedText>
+ <RC_AltarNeedsArena>This altar can only be activated on its matching battlefield. Research and craft a locator, then send a caravan to the site.</RC_AltarNeedsArena>
+ <RC_ArenaAlreadyActivated>This battlefield's challenge has already started.</RC_ArenaAlreadyActivated>
+ <RC_ArenaSiteReady>{0} has appeared on the world map. Click this message to jump to it.</RC_ArenaSiteReady>
+</LanguageData>

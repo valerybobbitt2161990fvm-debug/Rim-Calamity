@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_OxygenAirStation.label>水下供氧站</RC_OxygenAirStation.label>
+  <RC_OxygenAirStation.description>固定设置在潜水入口附近的供氧设备，在出口无遮挡的 4 格范围内恢复氧气</RC_OxygenAirStation.description>
+</LanguageData>

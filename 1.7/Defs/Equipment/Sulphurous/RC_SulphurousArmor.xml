@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_SulphurousHelmet</defName>
+    <label>sulphurous helmet</label>
+    <description>A sulphur-resistant scale hood with a compact breathing mask. Oxygen consumption in the Sunken Sea and Abyss is reduced by 20%. Diving equipment uses the strongest equipment bonus rather than multiplying several helmets and accessories.\n\nFull sulphurous set: unlocks Rogue Stealth (70 base max stealth, meter shown beneath feet, full stealth empowers the next rogue weapon attack with damage scaling from max stealth and +15% armor penetration), and halves sulphurous water exposure buildup and water damage.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/Sulphurous/Helmet_Item</texPath>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>140</MarketValue>
+      <Mass>0.9</Mass>
+      <WorkToMake>3200</WorkToMake>
+      <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.20</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+    </statBases>
+    <costList>
+      <RC_Acidwood>10</RC_Acidwood>
+      <RC_SulphuricScale>10</RC_SulphuricScale>
+    </costList>
+    <recipeMaker>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <oxygenUseFactor>0.8</oxygenUseFactor>
+      </li>
+    </modExtensions>
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li Class="RimCalamity.SulphurousApparelRenderProperties">
+          <debugLabel>Sulphurous helmet</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_SulphurousArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_SulphurousHead</workerClass>
+          <texPath>RimCalamity/Apparel/Sulphurous/Helmet</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <baseLayer>70</baseLayer>
+          <drawSize>(1,1)</drawSize>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <sizeSouth>(0.71690590,0.65470494)</sizeSouth>
+          <centerSouth>(0.49960128,0.54585327)</centerSouth>
+          <sizeEast>(0.67464115,0.63716108)</sizeEast>
+          <centerEast>(0.53349282,0.54106858)</centerEast>
+          <sizeNorth>(0.57735247,0.71212121)</sizeNorth>
+          <centerNorth>(0.49840510,0.53548644)</centerNorth>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_SulphurousBreastplate</defName>
+    <label>sulphurous breastplate</label>
+    <description>Overlapping sulphurous scales over a sealed acidwood lining. An exploration suit with modest armor protection. Its rounded garment follows a colonist's normal body silhouette.\n\nWear the matching helmet and leggings to halve sulphurous water exposure buildup and water damage. Stacks with a Sulphurskin Potion; steam vents and ordinary combat damage are not covered.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/Sulphurous/Breastplate_Item</texPath>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>250</MarketValue>
+      <Mass>2.6</Mass>
+      <WorkToMake>5000</WorkToMake>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.28</ArmorRating_Heat>
+      <Insulation_Cold>15</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <costList>
+      <RC_Acidwood>20</RC_Acidwood>
+      <RC_SulphuricScale>20</RC_SulphuricScale>
+    </costList>
+    <recipeMaker>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>Torso</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li Class="RimCalamity.SulphurousApparelRenderProperties">
+          <debugLabel>Sulphurous breastplate</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_SulphurousArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_SulphurousBody</workerClass>
+          <texPath>RimCalamity/Apparel/Sulphurous/Breastplate</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>24</baseLayer>
+          <drawSize>(1,1)</drawSize>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <sizeSouth>(0.60207337,0.83014354)</sizeSouth>
+          <centerSouth>(0.49880383,0.51475279)</centerSouth>
+          <sizeEast>(0.50478469,0.78389155)</sizeEast>
+          <centerEast>(0.49641148,0.51794258)</centerEast>
+          <sizeNorth>(0.55582137,0.80622010)</sizeNorth>
+          <centerNorth>(0.49960128,0.51953748)</centerNorth>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_SulphurousLeggings</defName>
+    <label>sulphurous leggings</label>
+    <description>Sealed sulphurous leg armor. Movement speed while submerged in the Sunken Sea or Abyss increases by 10%. This uses the strongest equipped swimming bonus, so it does not multiply the bonus from flippers or diving gear.\n\nWear the matching helmet and breastplate to halve sulphurous water exposure buildup and water damage. Stacks with a Sulphurskin Potion.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/Sulphurous/Greaves_Item</texPath>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>190</MarketValue>
+      <Mass>1.2</Mass>
+      <WorkToMake>3600</WorkToMake>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.16</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.18</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <costList>
+      <RC_Acidwood>15</RC_Acidwood>
+      <RC_SulphuricScale>15</RC_SulphuricScale>
+    </costList>
+    <recipeMaker>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.DivingProperties">
+        <underwaterMoveFactor>1.1</underwaterMoveFactor>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_SulphurousArmorSet</defName>
+    <label>sulphurous armor</label>
+    <description>Complete sulphurous armor: unlocks Rogue Stealth (70 base max stealth), and halves sulphurous water exposure buildup and water damage. With a Sulphurskin Potion both become 25% of their usual value.\n\nThe helmet reduces underwater oxygen consumption by 20%; the leggings increase underwater movement speed by 10%.</description>
+    <hediffClass>RimCalamity.Hediff_SulphurousArmorSet</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+</Defs>

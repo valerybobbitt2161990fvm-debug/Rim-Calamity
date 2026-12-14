@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_JungleUnderground_Open>Open the passage</RC_JungleUnderground_Open>
+  <RC_JungleUnderground_OpenDesc>Discover one of the four areas below the jungle.</RC_JungleUnderground_OpenDesc>
+  <RC_JungleUnderground_OpenSelectDesc>Choose which underground jungle layout to open (enabled in mod settings).</RC_JungleUnderground_OpenSelectDesc>
+  <RC_JungleUnderground_DebugOpen>DEV: Choose underground layout</RC_JungleUnderground_DebugOpen>
+  <RC_JungleUnderground_NotOpen>Open the passage first.</RC_JungleUnderground_NotOpen>
+  <RC_JungleUnderground_Connected>Below this entrance: {0}</RC_JungleUnderground_Connected>
+  <RC_JungleUnderground_Enter>Descend into the jungle</RC_JungleUnderground_Enter>
+  <RC_JungleUnderground_CancelEnter>Cancel crossing</RC_JungleUnderground_CancelEnter>
+  <RC_JungleUnderground_Entering>Descending into the jungle</RC_JungleUnderground_Entering>
+  <RC_JungleUnderground_Return>Return to the jungle surface</RC_JungleUnderground_Return>
+  <RC_JungleUnderground_Returning>Climbing to the jungle surface</RC_JungleUnderground_Returning>
+  <RC_JungleUnderground_ExitUnlinked>The surface passage is unavailable.</RC_JungleUnderground_ExitUnlinked>
+  <RC_JungleUnderground_OpenFailed>The passage could not be opened.</RC_JungleUnderground_OpenFailed>
+  <RC_JungleUnderground_Close>Close the passage</RC_JungleUnderground_Close>
+  <RC_JungleUnderground_CloseDesc>Discard the underground map and its remaining contents. The next opening generates a new area.</RC_JungleUnderground_CloseDesc>
+  <RC_JungleUnderground_CloseConfirm>Close the passage and discard the underground area and anything left there?</RC_JungleUnderground_CloseConfirm>
+  <RC_JungleUnderground_PawnsRemain>Bring the people and animals back to the surface first.</RC_JungleUnderground_PawnsRemain>
+  <RC_JungleUnderground_CloseBeforeJungle>Close the underground passage before disconnecting the jungle pylon.</RC_JungleUnderground_CloseBeforeJungle>
+  <RC_JungleUnderground_KindOrdinary>Underground Jungle</RC_JungleUnderground_KindOrdinary>
+  <RC_JungleUnderground_KindVernal>Vernal Pass</RC_JungleUnderground_KindVernal>
+  <RC_JungleUnderground_KindTemple>Jungle Temple</RC_JungleUnderground_KindTemple>
+  <RC_JungleUnderground_KindLaboratory>Draedon's Jungle Laboratory</RC_JungleUnderground_KindLaboratory>
+</LanguageData>

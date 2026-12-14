@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_DesertProwlerHat</defName>
+    <label>desert prowler hat</label>
+    <description>A weathered wide-brimmed desert hat with a plum-crimson feather and a face-wrapping scarf. Lightweight early rogue gear suited for scorching dunes.\n\nFull desert prowler set: unlocks Rogue Stealth (50 base max stealth, meter shown beneath feet, full stealth empowers the next rogue weapon attack with damage scaling from max stealth and +12% armor penetration) and grants +5% rogue weapon damage.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/DesertProwler/Hat_Item</texPath>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>85</MarketValue>
+      <Mass>0.5</Mass>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+    </statBases>
+    <recipeMaker IsNull="True" />
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <renderSkipFlags Inherit="False" />
+      <renderNodeProperties>
+        <li Class="RimCalamity.SulphurousApparelRenderProperties">
+          <debugLabel>Desert prowler hat</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_SulphurousArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_SulphurousHead</workerClass>
+          <texPath>RimCalamity/Apparel/DesertProwler/Hat</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <baseLayer>70</baseLayer>
+          <drawSize>(1,1)</drawSize>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <sizeSouth>(0.74,0.77)</sizeSouth>
+          <centerSouth>(0.50,0.505)</centerSouth>
+          <sizeEast>(0.74,0.77)</sizeEast>
+          <centerEast>(0.46,0.505)</centerEast>
+          <sizeNorth>(0.74,0.74)</sizeNorth>
+          <centerNorth>(0.50,0.505)</centerNorth>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_DesertProwlerShirt</defName>
+    <label>desert prowler shirt</label>
+    <description>A layered dark-brown desert poncho and leather-belted rogue tunic that shields against sand and heat.\n\nWear with the desert prowler hat and pants to unlock Rogue Stealth (50 base max stealth, +12% stealth strike armor penetration) and gain +5% rogue weapon damage.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/DesertProwler/Shirt_Item</texPath>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>135</MarketValue>
+      <Mass>1.5</Mass>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.18</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold>
+      <Insulation_Heat>14</Insulation_Heat>
+    </statBases>
+    <recipeMaker IsNull="True" />
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>Torso</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li Class="RimCalamity.SulphurousApparelRenderProperties">
+          <debugLabel>Desert prowler shirt</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_SulphurousArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_SulphurousBody</workerClass>
+          <texPath>RimCalamity/Apparel/DesertProwler/Shirt</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>24</baseLayer>
+          <drawSize>(1,1)</drawSize>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <sizeSouth>(0.52,0.74)</sizeSouth>
+          <centerSouth>(0.50,0.48)</centerSouth>
+          <sizeEast>(0.45,0.74)</sizeEast>
+          <centerEast>(0.485,0.48)</centerEast>
+          <sizeNorth>(0.52,0.74)</sizeNorth>
+          <centerNorth>(0.50,0.48)</centerNorth>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_DesertProwlerPants</defName>
+    <label>desert prowler pants</label>
+    <description>Rugged cloth-and-leather rogue trousers reinforced for desert travel.\n\nWear with the desert prowler hat and shirt to unlock Rogue Stealth (50 base max stealth, +12% stealth strike armor penetration) and gain +5% rogue weapon damage.</description>
+    <graphicData>
+      <texPath>RimCalamity/Apparel/DesertProwler/Pants_Item</texPath>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>95</MarketValue>
+      <Mass>0.9</Mass>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.14</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+    </statBases>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_MakeDesertProwlerHat</defName>
+    <label>make desert prowler hat</label>
+    <description>Tailor a desert prowler hat from cloth and any leather.</description>
+    <jobString>Tailoring desert prowler hat.</jobString>
+    <workAmount>1800</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>2</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <categories><li>Leathers</li></categories>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Cloth</li></thingDefs>
+      <categories><li>Leathers</li></categories>
+    </fixedIngredientFilter>
+    <products>
+      <RC_DesertProwlerHat>1</RC_DesertProwlerHat>
+    </products>
+    <recipeUsers>
+      <li>HandTailoringBench</li>
+      <li>ElectricTailoringBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RC_MakeDesertProwlerShirt</defName>
+    <label>make desert prowler shirt</label>
+    <description>Tailor a desert prowler shirt from cloth and any leather.</description>
+    <jobString>Tailoring desert prowler shirt.</jobString>
+    <workAmount>2600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>2</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>35</count>
+      </li>
+      <li>
+        <filter>
+          <categories><li>Leathers</li></categories>
+        </filter>
+        <count>30</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Cloth</li></thingDefs>
+      <categories><li>Leathers</li></categories>
+    </fixedIngredientFilter>
+    <products>
+      <RC_DesertProwlerShirt>1</RC_DesertProwlerShirt>
+    </products>
+    <recipeUsers>
+      <li>HandTailoringBench</li>
+      <li>ElectricTailoringBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>RC_MakeDesertProwlerPants</defName>
+    <label>make desert prowler pants</label>
+    <description>Tailor desert prowler pants from cloth and any leather.</description>
+    <jobString>Tailoring desert prowler pants.</jobString>
+    <workAmount>2000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>2</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <categories><li>Leathers</li></categories>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Cloth</li></thingDefs>
+      <categories><li>Leathers</li></categories>
+    </fixedIngredientFilter>
+    <products>
+      <RC_DesertProwlerPants>1</RC_DesertProwlerPants>
+    </products>
+    <recipeUsers>
+      <li>HandTailoringBench</li>
+      <li>ElectricTailoringBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

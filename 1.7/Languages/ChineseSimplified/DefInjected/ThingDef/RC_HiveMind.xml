@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_HiveMind.label>腐巢意志</RC_HiveMind.label>
+  <RC_HiveMind.description>普通难度下一阶段仅由十四只环绕绿眼发射孢弹并隐匿现身，二阶段只进行短前摇冲撞；复仇难度下一阶段间歇降下毒云，二阶段还会悬浮至殖民者正上方左右横冲并释放毒云；死亡难度下两阶段均会时不时喷射附带诅咒焰的毒孢，一阶段绿眼孢弹亦会附加诅咒焰</RC_HiveMind.description>
+  <RC_HiveMindBrood.label>腐巢绿眼</RC_HiveMindBrood.label>
+  <RC_HiveMindBrood.description>绕着腐巢意志飞行的绿色眼球，生命值随难度同步提升，会向外射出缓慢的孢弹，死亡难度下命中附加诅咒焰</RC_HiveMindBrood.description>
+  <RC_HiveMindClot.label>腐化弹</RC_HiveMindClot.label>
+  <RC_HiveMindBroodClot.label>绿色孢弹</RC_HiveMindBroodClot.label>
+  <HORG_Tale_HiveMind.label>腐巢意志</HORG_Tale_HiveMind.label>
+  <HORG_Tale_HiveMind.description>腐巢意志的传颂之物，选中后点击「阅读」按钮查看</HORG_Tale_HiveMind.description>
+</LanguageData>

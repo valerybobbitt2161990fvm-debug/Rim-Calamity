@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SparkSprayer.label>火花喷射器</RC_SparkSprayer.label>
+  <RC_SparkSprayer.description>使用凝胶制成的小型喷射器，每次攻击快速连续射出三枚火花，火花造成少量烧伤，并能穿过生物，点燃沿途可燃的目标</RC_SparkSprayer.description>
+  <RC_SparkSprayer.tools.0.label>握柄</RC_SparkSprayer.tools.0.label>
+  <RC_GelSpark.label>凝胶火花</RC_GelSpark.label>
+</LanguageData>

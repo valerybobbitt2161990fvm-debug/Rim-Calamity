@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>RC_SkeletronTaleResearch</defName>
+    <label>skeletron</label>
+    <description>Read Skeletron's lore to learn how to sew a mysterious voodoo doll and challenge him again, and to build alchemy tables and bewitching tables.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>2.50</researchViewX>
+    <researchViewY>0.90</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_SkeletronVoodooDoll</defName>
+    <label>mysterious voodoo doll</label>
+    <description>A white-bearded doll in a worn purple coat. Tug the thread at the corner of its mouth and the Dungeon's old curse will follow. Have a colonist use it to challenge Skeletron on the current map. A successful summoning consumes one doll.</description>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/SkeletronVoodooDoll</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints><MarketValue>50</MarketValue><Mass>0.3</Mass>
+      <Flammability>0.8</Flammability><DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>Summon Skeletron with doll</useLabel><useDuration>60</useDuration><showUseGizmo>true</showUseGizmo></li>
+      <li Class="RimCalamity.CompProperties_SkeletronVoodooDoll" />
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_MakeSkeletronVoodooDoll</defName>
+    <label>sew mysterious voodoo doll</label>
+    <description>Sew a doll in the likeness of the Old Man.</description>
+    <jobString>Sewing a mysterious voodoo doll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>900</workAmount><workSkill>Crafting</workSkill>
+    <recipeUsers><li>CraftingSpot</li><li>HandTailoringBench</li><li>ElectricTailoringBench</li></recipeUsers>
+    <researchPrerequisite>RC_SkeletronTaleResearch</researchPrerequisite>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><RC_SkeletronVoodooDoll>1</RC_SkeletronVoodooDoll></products>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="RC_EvilPylonSiteBase">
+    <defName>RC_SulphurousSeaPylonSite</defName><label>sulphurous sea pylon site</label>
+    <description>A stretch of the existing sulphurous coast linked to a colony pylon.</description>
+    <mapGenerator>RC_SulphurousSeaPylonMap</mapGenerator>
+    <texture>RimCalamity/SulphurousSea/Pylon</texture><expandingIconTexture>RimCalamity/SulphurousSea/Pylon</expandingIconTexture>
+  </WorldObjectDef>
+  <MapGeneratorDef>
+    <defName>RC_SulphurousSeaPylonMap</defName><label>sulphurous sea expedition</label>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>ElevationFertility</li><li>MutatorPostElevationFertility</li><li>RocksFromGrid</li>
+      <li>Terrain</li><li>MutatorPostTerrain</li><li>FindPlayerStartSpot</li>
+      <li>Plants</li><li>Snow</li><li>Animals</li><li>Fog</li>
+    </genSteps>
+  </MapGeneratorDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_SulphurousSeaPylon</defName><label>sulphurous sea pylon</label>
+    <description>Links the colony to an unoccupied tile on the world's sulphurous coast. The return pylon stands on safe dry land. Colonists can carry supplies in either direction. Closing the vacant expedition map removes that map and any remaining supplies, then starts a 24-hour cooldown.</description>
+    <researchPrerequisites Inherit="False">
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <thingClass>RimCalamity.SulphurousSeaPylon</thingClass>
+    <graphicData><texPath>RimCalamity/SulphurousSea/Pylon</texPath></graphicData>
+    <portal>
+      <pocketMapGenerator>RC_SulphurousSeaPylonMap</pocketMapGenerator><exitDef>RC_SulphurousSeaPylonExit</exitDef>
+      <enteredLetterLabel>The sulphurous coast</enteredLetterLabel>
+      <enteredLetterText>The expedition has reached the sulphurous sea. The return pylon stands on dry land. Acidic water and steam vents are hazardous; nuclear toads can emerge during rain.</enteredLetterText>
+    </portal>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(154,205,50,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_SulphurousSeaPylonExit</defName><label>return sulphurous sea pylon</label>
+    <description>Returns the expedition and its supplies to the colony. Leaving keeps the connection open.</description>
+    <graphicData><texPath>RimCalamity/SulphurousSea/Pylon</texPath></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(154,205,50,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

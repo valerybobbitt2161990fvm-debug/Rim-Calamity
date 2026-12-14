@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData><RC_WhipDamageFactor.label>whip damage multiplier</RC_WhipDamageFactor.label><RC_WhipDamageFactor.description>Equipment multiplier for a wielded whip. Calculated once at the start of each lash and shared by direct and area hits. Whips retain their existing damage types and armor calculations.</RC_WhipDamageFactor.description></LanguageData>

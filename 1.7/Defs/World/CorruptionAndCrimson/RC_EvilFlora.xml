@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_EvilWoodBase" ParentName="ResourceVerbBase" Abstract="True">
+    <graphicData>
+      <texPath>Things/Item/Resource/WoodLog</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+    <soundInteract>Wood_Drop</soundInteract>
+    <soundDrop>Wood_Drop</soundDrop>
+    <statBases>
+      <MarketValue>1.2</MarketValue>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>0.4</Mass>
+      <Flammability>1.0</Flammability>
+      <DeteriorationRate>0.5</DeteriorationRate>
+      <StuffPower_Armor_Sharp>0.54</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.54</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>0.40</StuffPower_Armor_Heat>
+      <StuffPower_Insulation_Cold>8</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>4</StuffPower_Insulation_Heat>
+      <SharpDamageMultiplier>0.40</SharpDamageMultiplier>
+      <BluntDamageMultiplier>0.9</BluntDamageMultiplier>
+    </statBases>
+    <burnableByRecipe>true</burnableByRecipe>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <minRewardCount>10</minRewardCount>
+    <stuffProps>
+      <categories><li>Woody</li></categories>
+      <commonality>0</commonality>
+      <constructEffect>ConstructWood</constructEffect>
+      <appearance>Planks</appearance>
+      <soundImpactBullet>BulletImpact_Wood</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Wood</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Wood</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Wood</soundImpactMelee>
+      <statFactors>
+        <MaxHitPoints>0.65</MaxHitPoints>
+        <Beauty>1</Beauty>
+        <Flammability>1</Flammability>
+        <WorkToMake>0.7</WorkToMake>
+        <WorkToBuild>0.7</WorkToBuild>
+        <DoorOpenSpeed>1.2</DoorOpenSpeed>
+      </statFactors>
+      <canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
+    </stuffProps>
+    <isTechHediff>true</isTechHediff>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <techHediffsTags><li>Poor</li></techHediffsTags>
+    <weaponClasses><li>Melee</li><li>MeleeBlunt</li><li>Neolithic</li></weaponClasses>
+    <tools><li><label>log</label><capacities><li>Blunt</li></capacities><power>10</power><cooldownTime>2</cooldownTime></li></tools>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <allowedArchonexusCount>150</allowedArchonexusCount>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilWoodBase">
+    <defName>RC_Ebonwood</defName>
+    <label>ebonwood</label>
+    <description>Dusky violet timber harvested from the crooked trees of the Corruption.</description>
+    <graphicData><color>(173, 148, 240)</color></graphicData>
+    <stuffProps><stuffAdjective>ebonwood</stuffAdjective><color>(111, 88, 153)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilWoodBase">
+    <defName>RC_Shadewood</defName>
+    <label>shadewood</label>
+    <description>Dark red timber harvested from the broad-crowned trees of the Crimson.</description>
+    <graphicData><color>(240, 126, 138)</color></graphicData>
+    <stuffProps><stuffAdjective>shadewood</stuffAdjective><color>(151, 70, 86)</color></stuffProps>
+  </ThingDef>
+
+  <ThingDef ParentName="TreeBase">
+    <defName>RC_EbonwoodTree</defName>
+    <label>ebonwood tree</label>
+    <description>A crooked tree with angular branches and a violet crown. It can be cut for ebonwood.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/EbonwoodTree</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <harvestedThingDef>RC_Ebonwood</harvestedThingDef>
+      <growDays>16</growDays>
+      <fertilityMin>0.36</fertilityMin>
+      <dieIfLeafless>false</dieIfLeafless>
+      <visualSizeRange>1.55~2.35</visualSizeRange>
+      <wildClusterRadius>6</wildClusterRadius>
+      <wildClusterWeight>12</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="TreeBase">
+    <defName>RC_ShadewoodTree</defName>
+    <label>shadewood tree</label>
+    <description>A branching tree with dark red leaves and exposed roots. It can be cut for shadewood.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/ShadewoodTree</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <harvestedThingDef>RC_Shadewood</harvestedThingDef>
+      <growDays>15</growDays>
+      <fertilityMin>0.36</fertilityMin>
+      <dieIfLeafless>false</dieIfLeafless>
+      <visualSizeRange>1.55~2.35</visualSizeRange>
+      <wildClusterRadius>6</wildClusterRadius>
+      <wildClusterWeight>12</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilSurfacePlantBase">
+    <defName>RC_CorruptionMushroom</defName>
+    <label>vile mushroom</label>
+    <description>Stiff violet caps that sprout in small clusters on corrupted ground.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/CorruptionMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <visualSizeRange>0.48~0.88</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>14</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePlantBase">
+    <defName>RC_CrimsonMushroom</defName>
+    <label>vicious mushroom</label>
+    <description>Thick red caps that crowd together wherever crimson soil stays damp.</description>
+    <graphicData>
+      <texPath>RimCalamity/EvilWorld/Flora/CrimsonMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <plant>
+      <visualSizeRange>0.48~0.88</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>14</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_TrimEvilWood</defName>
+    <label>trim a specialty log</label>
+    <description>Trim a piece of ebonwood or shadewood into a standard log for jobs that call for ordinary wood.</description>
+    <jobString>Trimming a specialty log.</jobString>
+    <workAmount>30</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <recipeUsers><li>CraftingSpot</li></recipeUsers>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>RC_Ebonwood</li><li>RC_Shadewood</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>RC_Ebonwood</li><li>RC_Shadewood</li></thingDefs></fixedIngredientFilter>
+    <products><WoodLog>1</WoodLog></products>
+  </RecipeDef>
+</Defs>

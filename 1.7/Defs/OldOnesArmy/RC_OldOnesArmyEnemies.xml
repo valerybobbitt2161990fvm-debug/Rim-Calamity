@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BodyPartDef>
+    <defName>RC_EtherianCore</defName><label>躯体</label><hitPoints>100</hitPoints><bleedRate>0</bleedRate>
+    <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor><frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags><li>ConsciousnessSource</li><li>MovingLimbCore</li><li>MovingLimbSegment</li><li>MovingLimbDigit</li><li>ManipulationLimbCore</li><li>ManipulationLimbSegment</li><li>ManipulationLimbDigit</li><li>BloodPumpingSource</li><li>BloodFiltrationSource</li><li>BreathingSource</li><li>MetabolismSource</li><li>SightSource</li><li>HearingSource</li></tags>
+  </BodyPartDef>
+  <BodyDef><defName>RC_EtherianBody</defName><label>埃特尼亚入侵者</label><corePart><def>RC_EtherianCore</def><height>Middle</height><depth>Outside</depth></corePart></BodyDef>
+  <HediffDef>
+    <defName>RC_EtherianIntegrity</defName><label>埃特尼亚形体</label>
+    <description>由传送门维持的形体，核心生命值耗尽时消失</description>
+    <hediffClass>RimCalamity.Hediff_EtherianIntegrity</hediffClass><initialSeverity>1</initialSeverity><isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd><everCurableByItem>false</everCurableByItem>
+    <stages><li><becomeVisible>false</becomeVisible><partIgnoreMissingHP>true</partIgnoreMissingHP><painFactor>0</painFactor></li></stages>
+  </HediffDef>
+  <ThinkTreeDef><defName>RC_EtherianAI</defName><thinkRoot Class="RimCalamity.JobGiver_OldOnesArmy"/></ThinkTreeDef>
+  <ThingDef Name="RC_EtherianBase" ParentName="RC_EvilCreatureBase" Abstract="True">
+    <thingClass>RimCalamity.OldOnesArmyEnemy</thingClass>
+    <statBases><ArmorRating_Sharp>0.04</ArmorRating_Sharp><ArmorRating_Blunt>0.02</ArmorRating_Blunt><ToxicResistance>1</ToxicResistance><PsychicSensitivity>0</PsychicSensitivity><PainShockThreshold>999</PainShockThreshold></statBases>
+    <race><body>RC_EtherianBody</body><fleshType>RC_AnimatedBoneFlesh</fleshType><bloodDef/><bloodSmearDef/><thinkTreeMain>RC_EtherianAI</thinkTreeMain><isImmuneToInfections>true</isImmuneToInfections></race>
+    <tools Inherit="False"><li><label>撞击</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+  <PawnKindDef Name="RC_EtherianKindBase" ParentName="AnimalKindBase" Abstract="True">
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance><combatPower>30</combatPower>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianGoblin</defName><label>埃特尼亚哥布林</label>
+    <description>埃特尼亚哥布林</description>
+    <statBases><MoveSpeed>2.5</MoveSpeed></statBases><race><baseHealthScale>0.32</baseHealthScale></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>Goblin</role><damage>4.5</damage><crystalDamage>5</crystalDamage><windupTicks>30</windupTicks><cooldownTicks>120</cooldownTicks><drawSize>1.35</drawSize><damageDef>Blunt</damageDef></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianGoblinKind</defName><label>埃特尼亚哥布林</label><race>RC_EtherianGoblin</race>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Goblin</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Goblin</texPath><drawSize>1.35</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianBomber</defName><label>埃特尼亚哥布林投弹手</label>
+    <description>向标记位置抛出缓慢飞行的炸弹，造成6点伤害</description>
+    <!-- Native core HP is CeilToInt(100f * HealthScale). 0.27f multiplies to 27.0000019, giving 28 HP;
+         use the adjacent float below 0.27 so this shared 100-HP core produces exactly 27 native HP. -->
+    <statBases><MoveSpeed>2.3</MoveSpeed></statBases><race><baseHealthScale>0.26999998</baseHealthScale><intelligence>ToolUser</intelligence></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>Bomber</role><weapon>RC_EtherianBombWeapon</weapon><damage>6</damage><crystalDamage>8</crystalDamage><damageDef>Bomb</damageDef><range>7</range><defenderRadius>5</defenderRadius><windupTicks>60</windupTicks><cooldownTicks>180</cooldownTicks><projectile>RC_EtherianBomb</projectile><drawSize>1.4</drawSize></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianBomberKind</defName><label>埃特尼亚哥布林投弹手</label><race>RC_EtherianBomber</race>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Bomber</texPath><drawSize>1.4</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Bomber</texPath><drawSize>1.4</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianJavelinThrower</defName><label>埃特尼亚标枪投掷怪</label>
+    <description>缓慢瞄准后向固定位置投掷标枪</description>
+    <statBases><MoveSpeed>2.35</MoveSpeed></statBases><race><baseHealthScale>0.34</baseHealthScale><intelligence>ToolUser</intelligence></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>JavelinThrower</role><weapon>RC_EtherianJavelinWeapon</weapon><damage>7</damage><crystalDamage>7</crystalDamage><damageDef>RangedStab</damageDef><range>10</range><defenderRadius>6</defenderRadius><windupTicks>60</windupTicks><cooldownTicks>150</cooldownTicks><projectile>RC_EtherianJavelin</projectile><drawSize>1.45</drawSize><armorPenetration>0.06</armorPenetration></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianJavelinThrowerKind</defName><label>埃特尼亚标枪投掷怪</label><race>RC_EtherianJavelinThrower</race>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/JavelinThrower</texPath><drawSize>1.45</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/JavelinThrower</texPath><drawSize>1.45</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianWyvern</defName><label>埃特尼亚飞龙</label>
+    <description>低空飞行的入侵者，标记地面后向固定位置俯冲</description>
+    <statBases><MoveSpeed>3.1</MoveSpeed></statBases><race><baseHealthScale>0.36</baseHealthScale></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>Wyvern</role><damage>7</damage><crystalDamage>8</crystalDamage><damageDef>Blunt</damageDef><range>5</range><defenderRadius>3.5</defenderRadius><windupTicks>60</windupTicks><cooldownTicks>180</cooldownTicks><diveTicks>35</diveTicks><drawSize>1.7</drawSize><blastRadius>1.15</blastRadius></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianWyvernKind</defName><label>埃特尼亚飞龙</label><race>RC_EtherianWyvern</race>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Wyvern</texPath><drawSize>1.7</drawSize><drawRotated>false</drawRotated></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/Wyvern</texPath><drawSize>1.7</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianDarkMage</defName><label>黑暗魔法师</label>
+    <description>旧日军团第一阶的支援头目，发射缓慢魔法弹，并每10秒为附近最多3名受伤同伴各恢复4点生命，每8秒尝试召唤一个骷髅，全场最多8个，同时最多4个</description>
+    <statBases><MoveSpeed>1.8</MoveSpeed><ArmorRating_Sharp>0.08</ArmorRating_Sharp><ArmorRating_Blunt>0.04</ArmorRating_Blunt></statBases><race><baseHealthScale>2.8</baseHealthScale><baseBodySize>1.2</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>DarkMage</role><damage>7</damage><crystalDamage>8</crystalDamage><damageDef>RC_EtherianMagicDamage</damageDef><range>10</range><defenderRadius>6</defenderRadius><windupTicks>60</windupTicks><cooldownTicks>180</cooldownTicks><projectile>RC_EtherianDarkBolt</projectile><drawSize>1.75</drawSize><healInterval>600</healInterval><healTargets>3</healTargets><healAmount>4</healAmount><healRadius>8</healRadius><summonInterval>480</summonInterval><skeletonKind>RC_EtherianSkeletonKind</skeletonKind></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianDarkMageKind</defName><label>黑暗魔法师</label><race>RC_EtherianDarkMage</race><combatPower>150</combatPower>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/DarkMage</texPath><drawSize>1.75</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/OldOnesArmy/Enemies/DarkMage</texPath><drawSize>1.75</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EtherianBase">
+    <defName>RC_EtherianSkeleton</defName><label>旧日军团骷髅</label>
+    <description>黑暗魔法师召出的骷髅援兵</description>
+    <statBases><MoveSpeed>2.6</MoveSpeed></statBases><race><baseHealthScale>0.24</baseHealthScale></race>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyEnemyProperties"><role>Skeleton</role><damage>4</damage><crystalDamage>4</crystalDamage><damageDef>Blunt</damageDef><windupTicks>30</windupTicks><cooldownTicks>120</cooldownTicks><drawSize>1.25</drawSize></li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_EtherianKindBase">
+    <defName>RC_EtherianSkeletonKind</defName><label>旧日军团骷髅</label><race>RC_EtherianSkeleton</race>
+    <lifeStages><li><bodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/DungeonMonsters/AngryBones</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip></bodyGraphicData><dessicatedBodyGraphicData><graphicClass>Graphic_Multi</graphicClass><texPath>RimCalamity/DungeonMonsters/AngryBones</texPath><drawSize>1.25</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+  <DamageDef ParentName="Flame"><defName>RC_EtherianMagicDamage</defName><label>黑暗魔法</label><workerClass>DamageWorker_AddInjury</workerClass><isRanged>true</isRanged></DamageDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_EtherianJavelin</defName><label>埃特尼亚标枪</label><thingClass>RimCalamity.OldOnesArmyProjectile</thingClass><graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.42</drawSize></graphicData><projectile><damageDef>RangedStab</damageDef><damageAmountBase>7</damageAmountBase><armorPenetrationBase>0.06</armorPenetrationBase><speed>10</speed></projectile></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_EtherianDarkBolt</defName><label>黑暗魔法弹</label><thingClass>RimCalamity.OldOnesArmyProjectile</thingClass><graphicData><texPath>Things/Projectile/Charge_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.75,0.35,1,1)</color><drawSize>0.42</drawSize></graphicData><projectile><damageDef>RC_EtherianMagicDamage</damageDef><damageAmountBase>7</damageAmountBase><armorPenetrationBase>0.02</armorPenetrationBase><speed>7</speed></projectile></ThingDef>
+  <ThingDef ParentName="BaseBullet"><defName>RC_EtherianBomb</defName><label>埃特尼亚炸弹</label><thingClass>RimCalamity.OldOnesArmyProjectile</thingClass><graphicData><texPath>Things/Projectile/Charge_Small</texPath><graphicClass>Graphic_Single</graphicClass><color>(1,0.6,0.18,1)</color><drawSize>0.32</drawSize></graphicData><projectile><damageDef>Bomb</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.02</armorPenetrationBase><speed>5</speed></projectile></ThingDef>
+</Defs>

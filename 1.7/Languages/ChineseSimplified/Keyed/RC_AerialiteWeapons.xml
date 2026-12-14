@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_WindChargeReady>风刃蓄能：就绪</RC_WindChargeReady>
+  <RC_WindChargeRemaining>风刃蓄能：还需{0}秒</RC_WindChargeRemaining>
+</LanguageData>

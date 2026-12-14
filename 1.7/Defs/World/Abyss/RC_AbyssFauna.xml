@@ -1,0 +1,952 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>RC_AbyssFaunaIdle</defName>
+    <driverClass>RimCalamity.JobDriver_AbyssFaunaIdle</driverClass>
+    <reportString>Drifting in the Abyss.</reportString>
+    <neverFleeFromEnemies>true</neverFleeFromEnemies>
+  </JobDef>
+  <ThinkTreeDef>
+    <defName>RC_AbyssFaunaAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_AbyssCreature" />
+  </ThinkTreeDef>
+  <ThinkTreeDef>
+    <defName>RC_AbyssFaunaConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority" />
+  </ThinkTreeDef>
+  <BodyPartDef>
+    <defName>RC_AbyssCreatureCore</defName>
+    <label>body</label>
+    <hitPoints>100</hitPoints>
+    <bleedRate>0.3</bleedRate>
+    <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>
+    <frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <tags>
+      <li>ConsciousnessSource</li>
+      <li>MovingLimbCore</li>
+      <li>MovingLimbSegment</li>
+      <li>MovingLimbDigit</li>
+      <li>BloodPumpingSource</li>
+      <li>BloodFiltrationSource</li>
+      <li>BreathingSource</li>
+      <li>MetabolismSource</li>
+      <li>SightSource</li>
+      <li>HearingSource</li>
+      <li>EatingSource</li>
+      <li>EatingPathway</li>
+    </tags>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>RC_AbyssCreatureBody</defName>
+    <label>abyss animal</label>
+    <corePart>
+      <def>RC_AbyssCreatureCore</def>
+    </corePart>
+  </BodyDef>
+  <ThingDef Name="RC_AbyssCreatureBase" ParentName="AnimalThingBase" Abstract="True">
+    <thingClass>RimCalamity.AbyssCreature</thingClass>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <statBases>
+      <MoveSpeed>1.5</MoveSpeed>
+      <Wildness>1</Wildness>
+      <MarketValue>80</MarketValue>
+      <ComfyTemperatureMin>-30</ComfyTemperatureMin>
+      <ComfyTemperatureMax>70</ComfyTemperatureMax>
+      <ToxicResistance>1</ToxicResistance>
+      <LeatherAmount>0</LeatherAmount>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <race>
+      <body>RC_AbyssCreatureBody</body>
+      <thinkTreeMain>RC_AbyssFaunaAI</thinkTreeMain>
+      <thinkTreeConstant>RC_AbyssFaunaConstant</thinkTreeConstant>
+      <fleshType>Normal</fleshType>
+      <foodType>None</foodType>
+      <baseHungerRate>0</baseHungerRate>
+      <hasGenders>false</hasGenders>
+      <gestationPeriodDays>1</gestationPeriodDays>
+      <disableMating>true</disableMating>
+      <needsRest>false</needsRest>
+      <canBecomeShambler>false</canBecomeShambler>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+      <predator>false</predator>
+      <herdAnimal>false</herdAnimal>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
+      <trainability>None</trainability>
+      <lifeExpectancy>30</lifeExpectancy>
+      <wildBiomes Inherit="False" />
+      <hediffGiverSets Inherit="False" />
+      <leatherDef />
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+    </race>
+    <tools Inherit="False" />
+    <comps Inherit="False">
+      <li>
+        <compClass>CompAttachBase</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssAquaticUrchin</defName>
+    <label>aquatic urchin</label>
+    <description>A neutral inhabitant of Abyss layer 1. It rests on the upper sea floor and only pricks its actual attacker within reach.</description>
+    <statBases>
+      <Mass>4</Mass>
+      <MeatAmount>12</MeatAmount>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.25</baseBodySize>
+      <baseHealthScale>0.5</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <stationary>true</stationary>
+        <swimSpeed>0</swimSpeed>
+        <retaliationDamage>5</retaliationDamage>
+        <damageDef>Stab</damageDef>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssAquaticUrchinKind</defName>
+    <label>aquatic urchin</label>
+    <race>RC_AbyssAquaticUrchin</race>
+    <combatPower>12</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/SulphurousSea/Fauna/AquaticUrchin</texPath>
+          <drawSize>0.95</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/SulphurousSea/Fauna/AquaticUrchin</texPath>
+          <drawSize>0.95</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssBabyCannonballJellyfish</defName>
+    <label>baby cannonball jellyfish</label>
+    <description>A neutral inhabitant of Abyss layer 1. This small jellyfish flees when hurt and cannot attack or explode.</description>
+    <statBases>
+      <Mass>2</Mass>
+      <MeatAmount>5</MeatAmount>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.15</baseBodySize>
+      <baseHealthScale>0.2</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <harmless>true</harmless>
+        <flee>true</flee>
+        <swimSpeed>0.7</swimSpeed>
+        <retaliationDamage>0</retaliationDamage>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>1.0</glowRadius>
+        <glowColor>(35,70,58,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssBabyCannonballJellyfishKind</defName>
+    <label>baby cannonball jellyfish</label>
+    <race>RC_AbyssBabyCannonballJellyfish</race>
+    <combatPower>5</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/BabyCannonballJellyfish</texPath>
+          <drawSize>0.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/BabyCannonballJellyfish</texPath>
+          <drawSize>0.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssBoxJellyfish</defName>
+    <label>box jellyfish</label>
+    <description>A neutral inhabitant of Abyss layer 1. It retaliates with a close venomous sting after being hurt.</description>
+    <statBases>
+      <Mass>10</Mass>
+      <MeatAmount>20</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.6</baseBodySize>
+      <baseHealthScale>0.9</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>0.65</swimSpeed>
+        <retaliationDamage>7</retaliationDamage>
+        <damageDef>Stab</damageDef>
+        <onHitEffect>RC_AbyssVenom</onHitEffect>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssBoxJellyfishKind</defName>
+    <label>box jellyfish</label>
+    <race>RC_AbyssBoxJellyfish</race>
+    <combatPower>22</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/BoxJellyfish</texPath>
+          <drawSize>1.25</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/BoxJellyfish</texPath>
+          <drawSize>1.25</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssCannonballJellyfish</defName>
+    <label>cannonball jellyfish</label>
+    <description>A neutral inhabitant of Abyss layer 1. It stings when attacked. A violent death leaves a one-second red warning, then a short burst directed only at its attacker.</description>
+    <statBases>
+      <Mass>28</Mass>
+      <MeatAmount>35</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>1.0</baseBodySize>
+      <baseHealthScale>1.8</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>0.85</swimSpeed>
+        <retaliationDamage>8</retaliationDamage>
+        <damageDef>Stab</damageDef>
+        <deathBurst>true</deathBurst>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>1.6</glowRadius>
+        <glowColor>(45,90,76,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssCannonballJellyfishKind</defName>
+    <label>cannonball jellyfish</label>
+    <race>RC_AbyssCannonballJellyfish</race>
+    <combatPower>45</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/CannonballJellyfish</texPath>
+          <drawSize>1.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/CannonballJellyfish</texPath>
+          <drawSize>1.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssMorayEel</defName>
+    <label>moray eel</label>
+    <description>A neutral inhabitant of Abyss layer 1. When provoked it makes a brief, telegraphed lunge and venomous bite.</description>
+    <statBases>
+      <Mass>25</Mass>
+      <MeatAmount>40</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.8</baseBodySize>
+      <baseHealthScale>1.45</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>1.35</swimSpeed>
+        <retaliationDamage>9</retaliationDamage>
+        <dash>true</dash>
+        <dashSpeed>5.5</dashSpeed>
+        <windupTicks>30</windupTicks>
+        <onHitEffect>RC_AbyssVenom</onHitEffect>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssMorayEelKind</defName>
+    <label>moray eel</label>
+    <race>RC_AbyssMorayEel</race>
+    <combatPower>36</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/MorayEel</texPath>
+          <drawSize>1.8</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/MorayEel</texPath>
+          <drawSize>1.8</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssSlabCrab</defName>
+    <label>slab crab</label>
+    <description>A neutral inhabitant of Abyss layer 1. Its closed shell cushions the first hit. It leaves cover and defends itself with slow pincers only after being attacked.</description>
+    <statBases>
+      <Mass>40</Mass>
+      <MeatAmount>45</MeatAmount>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.8</baseBodySize>
+      <baseHealthScale>1.8</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>0.55</swimSpeed>
+        <retaliationDamage>8</retaliationDamage>
+        <shell>true</shell>
+        <retaliationCooldown>150</retaliationCooldown>
+        <damageDef>Stab</damageDef>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssSlabCrabKind</defName>
+    <label>slab crab</label>
+    <race>RC_AbyssSlabCrab</race>
+    <combatPower>45</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/SlabCrab</texPath>
+          <drawSize>1.6</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/SlabCrab</texPath>
+          <drawSize>1.6</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssSulflounder</defName>
+    <label>sulflounder</label>
+    <description>A neutral inhabitant of Abyss layer 1. A camouflaged flatfish that flees when hurt. It does not deal contact damage.</description>
+    <statBases>
+      <Mass>9</Mass>
+      <MeatAmount>25</MeatAmount>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.4</baseBodySize>
+      <baseHealthScale>0.55</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>1.1</swimSpeed>
+        <harmless>true</harmless>
+        <flee>true</flee>
+        <retaliationDamage>0</retaliationDamage>
+        <camouflage>true</camouflage>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssSulflounderKind</defName>
+    <label>sulflounder</label>
+    <race>RC_AbyssSulflounder</race>
+    <combatPower>13</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Sulflounder</texPath>
+          <drawSize>1.2</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Sulflounder</texPath>
+          <drawSize>1.2</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssToxicatfish</defName>
+    <label>toxicatfish</label>
+    <description>A neutral inhabitant of Abyss layer 1. A neutral catfish that briefly pursues its attacker and uses a venomous bite.</description>
+    <statBases>
+      <Mass>13</Mass>
+      <MeatAmount>35</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.65</baseBodySize>
+      <baseHealthScale>0.95</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>1</maxLayer>
+        <swimSpeed>1.5</swimSpeed>
+        <retaliationDamage>7</retaliationDamage>
+        <onHitEffect>RC_AbyssVenom</onHitEffect>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssToxicatfishKind</defName>
+    <label>toxicatfish</label>
+    <race>RC_AbyssToxicatfish</race>
+    <combatPower>23</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/SulphurousSea/Fauna/Toxicatfish</texPath>
+          <drawSize>1.25</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/SulphurousSea/Fauna/Toxicatfish</texPath>
+          <drawSize>1.25</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssToxicMinnow</defName>
+    <label>toxic minnow</label>
+    <description>A neutral inhabitant of Abyss layer 1 and 2. It never chases visitors. A close attacker can be bitten; after a violent death, its brief poison cloud only affects that attacker. When killed in layer 2: 1% chance to drop a bezoar.</description>
+    <statBases>
+      <Mass>6</Mass>
+      <MeatAmount>16</MeatAmount>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.35</baseBodySize>
+      <baseHealthScale>0.75</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>1</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>1.35</swimSpeed>
+        <nonPursuing>true</nonPursuing>
+        <retaliationDamage>4</retaliationDamage>
+        <deathPoison>true</deathPoison>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssToxicMinnowKind</defName>
+    <label>toxic minnow</label>
+    <race>RC_AbyssToxicMinnow</race>
+    <combatPower>18</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/ToxicMinnow</texPath>
+          <drawSize>1.05</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/ToxicMinnow</texPath>
+          <drawSize>1.05</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssCuttlefish</defName>
+    <label>cuttlefish</label>
+    <description>A neutral inhabitant of Abyss layer 2. It blends into the seabed until provoked. Its defensive bite coats the attacker with ink, briefly reducing sight. When killed in layer 2: 1% blindfold, 10% ink bomb.</description>
+    <statBases>
+      <Mass>18</Mass>
+      <MeatAmount>32</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.7</baseBodySize>
+      <baseHealthScale>1.05</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>2</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>1.15</swimSpeed>
+        <retaliationDamage>7</retaliationDamage>
+        <camouflage>true</camouflage>
+        <onHitEffect>RC_AbyssInk</onHitEffect>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssCuttlefishKind</defName>
+    <label>cuttlefish</label>
+    <race>RC_AbyssCuttlefish</race>
+    <combatPower>26</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Cuttlefish</texPath>
+          <drawSize>1.5</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Cuttlefish</texPath>
+          <drawSize>1.5</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssLuminousCorvina</defName>
+    <label>luminous corvina</label>
+    <description>A neutral inhabitant of Abyss layer 2. A softly glowing fish. It makes a short defensive rush when hurt, without calling innocent neighbours into combat. When killed in layer 2: drops 8-15 voidstone.</description>
+    <statBases>
+      <Mass>23</Mass>
+      <MeatAmount>40</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.85</baseBodySize>
+      <baseHealthScale>1.5</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>2</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>1.2</swimSpeed>
+        <retaliationDamage>8</retaliationDamage>
+        <dash>true</dash>
+        <dashSpeed>5.5</dashSpeed>
+        <windupTicks>40</windupTicks>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>2.5</glowRadius>
+        <glowColor>(80,140,165,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssLuminousCorvinaKind</defName>
+    <label>luminous corvina</label>
+    <race>RC_AbyssLuminousCorvina</race>
+    <combatPower>37</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/LuminousCorvina</texPath>
+          <drawSize>1.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/LuminousCorvina</texPath>
+          <drawSize>1.7</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssLaserfish</defName>
+    <label>laserfish</label>
+    <description>A neutral inhabitant of Abyss layer 2. It has no contact attack. After being hurt it charges a visible warning and shoots a laser at its attacker; walls and shields can stop the shot. When killed in layer 2: 50% chance to drop 1-2 mysterious circuitry.</description>
+    <statBases>
+      <Mass>30</Mass>
+      <MeatAmount>42</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>1.05</baseBodySize>
+      <baseHealthScale>1.8</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>2</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>0.75</swimSpeed>
+        <retaliationDamage>0</retaliationDamage>
+        <laser>true</laser>
+        <windupTicks>90</windupTicks>
+        <retaliationCooldown>210</retaliationCooldown>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssLaserfishKind</defName>
+    <label>laserfish</label>
+    <race>RC_AbyssLaserfish</race>
+    <combatPower>45</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Laserfish</texPath>
+          <drawSize>1.8</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Laserfish</texPath>
+          <drawSize>1.8</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssOarfish</defName>
+    <label>oarfish</label>
+    <description>A neutral inhabitant of Abyss layer 2. A rare large ribbon-shaped fish, with at most one naturally established individual in this Abyss. It bites only in self-defense.</description>
+    <statBases>
+      <Mass>120</Mass>
+      <MeatAmount>110</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>2.3</baseBodySize>
+      <baseHealthScale>4.0</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>2</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>1.0</swimSpeed>
+        <retaliationDamage>13</retaliationDamage>
+        <retaliationRange>1.7</retaliationRange>
+        <retaliationCooldown>160</retaliationCooldown>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssOarfishKind</defName>
+    <label>oarfish</label>
+    <race>RC_AbyssOarfish</race>
+    <combatPower>100</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Oarfish</texPath>
+          <drawSize>3.5</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Oarfish</texPath>
+          <drawSize>3.5</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_AbyssCreatureBase">
+    <defName>RC_AbyssViperfish</defName>
+    <label>viperfish</label>
+    <description>A neutral inhabitant of Abyss layer 2. Its long fangs deliver a short, telegraphed defensive dash toward the creature that hurt it. When killed in layer 2: 10% chance to drop a depth crusher.</description>
+    <statBases>
+      <Mass>24</Mass>
+      <MeatAmount>40</MeatAmount>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>0.85</baseBodySize>
+      <baseHealthScale>1.65</baseHealthScale>
+    </race>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssCreatureSettings">
+        <minLayer>2</minLayer>
+        <maxLayer>2</maxLayer>
+        <swimSpeed>1.25</swimSpeed>
+        <retaliationDamage>10</retaliationDamage>
+        <dash>true</dash>
+        <dashSpeed>6.5</dashSpeed>
+        <windupTicks>30</windupTicks>
+        <retaliationCooldown>145</retaliationCooldown>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_AbyssViperfishKind</defName>
+    <label>viperfish</label>
+    <race>RC_AbyssViperfish</race>
+    <combatPower>41</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <collidesWithPawns>false</collidesWithPawns>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Viperfish</texPath>
+          <drawSize>1.6</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>RimCalamity/Abyss/Fauna/Viperfish</texPath>
+          <drawSize>1.6</drawSize>
+          <drawRotated>false</drawRotated>
+          <allowFlip>true</allowFlip>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_AbyssLaserShot</defName>
+    <label>laserfish beam</label>
+    <thingClass>RimCalamity.AbyssLaserShot</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8,0.8)</drawSize>
+      <color>(0.9,0.2,0.2)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>25</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_AbyssCannonballBurst</defName>
+    <label>cannonball warning</label>
+    <thingClass>RimCalamity.AbyssRetaliationEffect</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_AbyssMinnowCloud</defName>
+    <label>toxic minnow cloud</label>
+    <thingClass>RimCalamity.AbyssRetaliationEffect</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_AbyssInk</defName>
+    <label>abyss ink</label>
+    <description>Ink briefly reduces sight for five seconds.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>-0.25</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>300</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_AbyssVenom</defName>
+    <label>abyss venom</label>
+    <description>A short five-second venom that deals one point of damage per second after onset. Repeated exposure refreshes its duration.</description>
+    <hediffClass>RimCalamity.Hediff_AbyssVenom</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <painOffset>0.05</painOffset>
+      </li>
+    </stages>
+  </HediffDef>
+  <DamageDef>
+    <defName>RC_AbyssVenomDamage</defName>
+    <label>abyss venom damage</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <hediff>RC_AbyssVenomInjury</hediff>
+    <externalViolence>false</externalViolence>
+    <hasForcefulImpact>false</hasForcefulImpact>
+    <makesBlood>false</makesBlood>
+    <canInterruptJobs>false</canInterruptJobs>
+    <makesAnimalsFlee>false</makesAnimalsFlee>
+    <ignoreShields>true</ignoreShields>
+    <deathMessage>{0} died from abyss venom.</deathMessage>
+  </DamageDef>
+  <HediffDef ParentName="InjuryBase">
+    <defName>RC_AbyssVenomInjury</defName>
+    <label>venom damage</label>
+    <labelNoun>toxin damage</labelNoun>
+    <description>Tissue injury caused by abyss venom. It does not bleed and can heal naturally.</description>
+    <displayWound>false</displayWound>
+    <tendable>false</tendable>
+    <injuryProps>
+      <painPerSeverity>0.005</painPerSeverity>
+      <bleedRate>0</bleedRate>
+      <canMerge>true</canMerge>
+      <destroyedLabel>Destroyed by venom</destroyedLabel>
+    </injuryProps>
+  </HediffDef>
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SlimeGodArrived>The Slime God has awoken</RC_SlimeGodArrived>
+  <RC_SlimeGodArrivalText>Two masses of tainted gel rise from the ground, taking the shapes of the Crimulan and Ebonian Paladins. A bright core hovers between them. The Slime God has answered the call.</RC_SlimeGodArrivalText>
+  <RC_SlimeGodVictory>Both paladins have fallen. The Slime God's core rises from their remains and escapes into the distance.</RC_SlimeGodVictory>
+  <RC_SlimeGodWithdraws>With no one left to pursue, the Slime God withdraws with its guardians.</RC_SlimeGodWithdraws>
+  <RC_SlimeGodBossBar>The Slime God</RC_SlimeGodBossBar>
+  <RC_OverloadedSludgeNeedColonist>A colonist on this map must use the sludge.</RC_OverloadedSludgeNeedColonist>
+  <RC_OverloadedSludgeAlreadyActive>The Slime God is already here.</RC_OverloadedSludgeAlreadyActive>
+  <RC_OverloadedSludgeNoSpace>There is not enough space nearby for both paladins to appear.</RC_OverloadedSludgeNoSpace>
+</LanguageData>

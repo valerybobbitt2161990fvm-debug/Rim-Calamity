@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_WulfrumKnife.label>钨钢飞刀</RC_WulfrumKnife.label>
+  <RC_WulfrumKnife.description>用钨钢金属碎片锻造的轻巧盗贼投掷武器，可快速三连掷出\n\n潜伏攻击：三把飞刀全部强化，可额外穿透后方1名敌人，且每把命中敌人都会通过磁吸回流立即返还10%最大潜伏值</RC_WulfrumKnife.description>
+  <RC_WulfrumKnife.tools.0.label>刀刃</RC_WulfrumKnife.tools.0.label>
+  <RC_WulfrumKnifeProjectile.label>钨钢飞刀</RC_WulfrumKnifeProjectile.label>
+
+  <RC_UrchinStinger.label>海胆毒刺</RC_UrchinStinger.label>
+  <RC_UrchinStinger.description>来自硫磺海水海胆的剧毒棘刺（20%概率掉落），投掷时掷出1根主刺与2根半伤散射副刺，命中施加3秒海胆剧毒\n\n潜伏攻击：改为投出1根高浓缩潜伏毒刺，施加10秒剧毒并引爆半径2.6格的辐射酸毒范围伤害，使受击敌人陷入辐射状态，护甲降低20%且移速降低15%</RC_UrchinStinger.description>
+  <RC_UrchinStinger.tools.0.label>毒针</RC_UrchinStinger.tools.0.label>
+  <RC_UrchinStingerProjectile.label>海胆毒刺</RC_UrchinStingerProjectile.label>
+
+  <RC_ContaminatedBile.label>胆汁</RC_ContaminatedBile.label>
+  <RC_ContaminatedBile.description>由硫磺海噬咬者掉落（20%概率）的易碎腐毒烧瓶，砸中落点后碎裂并留下持续3秒的污染胆汁酸雾，周期灼烧范围内敌人并施加辐射\n\n潜伏攻击：酸雾范围扩大并强化伤害，持续期间还会向周围敌军连续迸发最多6颗追踪酸液毒泡</RC_ContaminatedBile.description>
+  <RC_ContaminatedBile.tools.0.label>烧瓶</RC_ContaminatedBile.tools.0.label>
+  <RC_ContaminatedBileProjectile.label>胆汁烧瓶</RC_ContaminatedBileProjectile.label>
+  <RC_ContaminatedBileCloud.label>污染胆汁酸雾</RC_ContaminatedBileCloud.label>
+  <RC_BileAcidBubble.label>硫酸毒泡</RC_BileAcidBubble.label>
+
+  <RC_GildedDagger.label>镀金飞刀</RC_GildedDagger.label>
+  <RC_GildedDagger.description>以黄金与白银精铸的盗贼飞刀，命中敌人后会自动向周围未命中的下一名敌人弹射1次\n\n潜伏攻击：附带额外爆发伤害，并能连续追踪弹射至多命中4名敌人，且每次弹射伤害递增10%</RC_GildedDagger.description>
+  <RC_GildedDagger.tools.0.label>金刃</RC_GildedDagger.tools.0.label>
+  <RC_GildedDaggerProjectile.label>镀金飞刀</RC_GildedDaggerProjectile.label>
+</LanguageData>

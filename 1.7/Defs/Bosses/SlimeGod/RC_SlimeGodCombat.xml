@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_SlimeGodCombatBase" Abstract="True" ParentName="RC_SlimeRaceBase">
+    <thingClass>RimCalamity.Thing_SlimeGodPaladin</thingClass>
+    <race><thinkTreeMain>RC_KingSlimeAI</thinkTreeMain><thinkTreeConstant>RC_KingSlimeConstant</thinkTreeConstant><baseHealthScale>8</baseHealthScale><manhunterOnDamageChance>0</manhunterOnDamageChance></race>
+  </ThingDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_CrimulanPaladin</defName><label>Crimulan Paladin</label>
+    <description>A crimson guardian sculpted from blighted gel. When it lands, globs arc outward in a ring. Patches of ground near its prey swell before crimson lances pierce the surface.</description><race><baseBodySize>3.3</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>500</health><impactDamage>14</impactDamage><drawSize>4.8</drawSize><red>true</red>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_CrimulanPaladinKind</defName><label>Crimulan Paladin</label><race>RC_CrimulanPaladin</race><combatPower>320</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>4.8</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>4.8</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_EbonianPaladin</defName><label>Ebonian Paladin</label>
+    <description>A guardian shaped from the gel of the Corruption. Its heavy landings scatter accelerating globs in all directions. Dark gel gathers into lances at its sides before streaking toward its target.</description><race><baseBodySize>3.5</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>500</health><impactDamage>14</impactDamage><drawSize>5.1</drawSize>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_EbonianPaladinKind</defName><label>Ebonian Paladin</label><race>RC_EbonianPaladin</race><combatPower>340</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>5.1</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>5.1</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_SplitCrimulanPaladin</defName><label>split Crimulan Paladin</label>
+    <description>A smaller fragment of the Crimulan Paladin. It can raise crimson lances at two spots near its target and charge alongside another guardian.</description><race><baseBodySize>1.7</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>125</health><impactDamage>9</impactDamage><drawSize>3</drawSize><red>true</red><split>true</split>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_SplitCrimulanPaladinKind</defName><label>split Crimulan Paladin</label><race>RC_SplitCrimulanPaladin</race><combatPower>90</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>3</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>3</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_SplitEbonianPaladin</defName><label>split Ebonian Paladin</label>
+    <description>A smaller fragment of the Ebonian Paladin. It launches small dark gel lances and can join another guardian in a coordinated charge.</description><race><baseBodySize>1.8</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>125</health><impactDamage>9</impactDamage><drawSize>3.2</drawSize><split>true</split>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_SplitEbonianPaladinKind</defName><label>split Ebonian Paladin</label><race>RC_SplitEbonianPaladin</race><combatPower>100</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>3.2</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>3.2</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_CrimulanSlimeSpawn</defName><label>crimulan slime spawn</label>
+    <description>Living gel shed by a wounded Crimulan Paladin. It attacks with short, forceful hops.</description><race><baseBodySize>0.42</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>14</health><impactDamage>4</impactDamage><drawSize>1.12</drawSize><red>true</red><minion>true</minion>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_CrimulanSlimeSpawnKind</defName><label>crimulan slime spawn</label><race>RC_CrimulanSlimeSpawn</race><combatPower>12</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>1.12</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/CrimulanPaladin</texPath><drawSize>1.12</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_SlimeGodCombatBase">
+    <defName>RC_EbonianSlimeSpawn</defName><label>ebonian slime spawn</label>
+    <description>Living gel shed by a wounded Ebonian Paladin. It can close in while the larger guardian prepares a slam.</description><race><baseBodySize>0.44</baseBodySize></race>
+    <modExtensions><li Class="RimCalamity.SlimeGodBodySettings">
+      <health>16</health><impactDamage>4</impactDamage><drawSize>1.15</drawSize><minion>true</minion>
+    </li></modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="RC_SlimeKindBase">
+    <defName>RC_EbonianSlimeSpawnKind</defName><label>ebonian slime spawn</label><race>RC_EbonianSlimeSpawn</race><combatPower>12</combatPower>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages Inherit="False"><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/SlimeGod/EbonianPaladin</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_CrimulanGlob</defName><label>crimulan glob</label><description>A glob of crimson gel that arcs through the air before hitting the ground.</description>
+    <thingClass>RimCalamity.SlimeGodGlob</thingClass>
+    <graphicData><texPath>Developer/danmaku_orb_red</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>Transparent</shaderType><drawSize>0.72</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>12</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_EbonianGlob</defName><label>ebonian glob</label><description>A glob of corrupt gel that gathers speed and bursts on impact.</description>
+    <thingClass>RimCalamity.SlimeGodGlob</thingClass>
+    <graphicData><texPath>Developer/danmaku_orb_purple</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>Transparent</shaderType><drawSize>0.72</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>15</speed></projectile>
+  </ThingDef>
+</Defs>

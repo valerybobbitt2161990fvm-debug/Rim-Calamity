@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_MakeDraedonLongRangeSensor.label>组装远程传感器阵列</RC_MakeDraedonLongRangeSensor.label>
+  <RC_MakeDraedonLongRangeSensor.description>按已破译的小行星蓝图组装远程传感器阵列</RC_MakeDraedonLongRangeSensor.description>
+  <RC_MakeDraedonLongRangeSensor.jobString>正在组装远程传感器阵列</RC_MakeDraedonLongRangeSensor.jobString>
+  <RC_MakeDraedonAdvancedDisplay.label>组装高级显示屏</RC_MakeDraedonAdvancedDisplay.label>
+  <RC_MakeDraedonAdvancedDisplay.description>按已破译的丛林蓝图组装高级显示屏</RC_MakeDraedonAdvancedDisplay.description>
+  <RC_MakeDraedonAdvancedDisplay.jobString>正在组装高级显示屏</RC_MakeDraedonAdvancedDisplay.jobString>
+</LanguageData>

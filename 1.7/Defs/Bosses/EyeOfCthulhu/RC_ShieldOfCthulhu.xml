@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_ShieldOfCthulhu</defName>
+    <label>shield of Cthulhu</label>
+    <description>A veined shield taken from the Eye of Cthulhu. Grants 15 percentage points of sharp, blunt and heat armor. Its active shield rush travels up to 6 cells, deals 20 blunt damage to the first hostile target struck, then bounces the wearer back up to 1.5 cells. Five-second cooldown. Walls and closed doors block the rush. Uses the accessory slot and can be worn with a belt.</description>
+    <thingClass>RimCalamity.Apparel_CthulhuShield</thingClass>
+    <graphicData><texPath>RimCalamity/Rewards/ShieldOfCthulhu</texPath></graphicData>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Mass>1.2</Mass></statBases>
+    <equippedStatOffsets>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+  <JobDef>
+    <defName>RC_CthulhuShieldDash</defName>
+    <driverClass>RimCalamity.JobDriver_CthulhuShieldDash</driverClass>
+    <reportString>shield rushing.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+    <casualInterruptible>false</casualInterruptible>
+    <suspendable>false</suspendable>
+  </JobDef>
+</Defs>

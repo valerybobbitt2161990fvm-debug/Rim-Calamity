@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_UnderworldExpress_Connect>Activate Underworld express</RC_UnderworldExpress_Connect>
+  <RC_UnderworldExpress_ConnectDesc>Open a passage to the Underworld. Select colonists and right-click the passage to descend. Later expeditions return to the same caverns.</RC_UnderworldExpress_ConnectDesc>
+  <RC_UnderworldExpress_Open>Connected to the Underworld. Select colonists and right-click to descend.</RC_UnderworldExpress_Open>
+  <RC_UnderworldExpress_Ready>The passage is ready to connect.</RC_UnderworldExpress_Ready>
+  <RC_UnderworldExpress_Opening>Opening the passage...</RC_UnderworldExpress_Opening>
+  <RC_UnderworldExpress_Locked>Defeat the Eye of Cthulhu to unlock this passage.</RC_UnderworldExpress_Locked>
+  <RC_UnderworldExpress_Enter>Descend to the Underworld</RC_UnderworldExpress_Enter>
+  <RC_UnderworldExpress_Entering>Descending to the Underworld</RC_UnderworldExpress_Entering>
+  <RC_UnderworldExpress_Return>Return to the colony</RC_UnderworldExpress_Return>
+  <RC_UnderworldExpress_Returning>Returning to the colony</RC_UnderworldExpress_Returning>
+  <RC_UnderworldExpress_Disconnect>Disconnect passage</RC_UnderworldExpress_Disconnect>
+  <RC_UnderworldExpress_DisconnectDesc>Close this route after the expedition returns. The Underworld and its explored areas are preserved.</RC_UnderworldExpress_DisconnectDesc>
+  <RC_UnderworldExpress_CloseFirst>Disconnect the passage before dismantling it.</RC_UnderworldExpress_CloseFirst>
+  <RC_UnderworldNoSite>No suitable Underworld destination could be located near a colony.</RC_UnderworldNoSite>
+</LanguageData>

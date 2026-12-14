@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_JunglePylon_Enter>Enter the tropical rainforest</RC_JunglePylon_Enter>
+  <RC_JunglePylon_Entering>Entering the tropical rainforest</RC_JunglePylon_Entering>
+  <RC_JunglePylon_Open>The pylon is linked to the tropical rainforest. Select colonists and right-click the pylon to cross.</RC_JunglePylon_Open>
+  <RC_JunglePylon_Connect>Activate jungle pylon</RC_JunglePylon_Connect>
+  <RC_JunglePylon_ConnectDesc>Link to an unoccupied tropical rainforest tile. Once connected, select colonists and right-click the pylon to cross.</RC_JunglePylon_ConnectDesc>
+  <RC_JunglePylon_NoDestination>No unoccupied tropical rainforest tile is available on the world surface.</RC_JunglePylon_NoDestination>
+</LanguageData>

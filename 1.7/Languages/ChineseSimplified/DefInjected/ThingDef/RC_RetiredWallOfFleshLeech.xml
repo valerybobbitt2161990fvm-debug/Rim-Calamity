@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_WofLeech.label>已移除的血蛭（旧存档兼容）</RC_WofLeech.label>
+  <RC_WofLeech.description>仅用于兼容旧存档，载入后自动清理，不再生成或参与战斗</RC_WofLeech.description>
+</LanguageData>

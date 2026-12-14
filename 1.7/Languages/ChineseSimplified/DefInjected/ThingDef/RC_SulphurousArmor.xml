@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SulphurousHelmet.label>硫磺头盔</RC_SulphurousHelmet.label>
+  <RC_SulphurousHelmet.description>由硫磺鳞片制成的头盔，在沉沦海和深渊内，氧气消耗降低20%</RC_SulphurousHelmet.description>
+  <RC_SulphurousBreastplate.label>硫磺胸甲</RC_SulphurousBreastplate.label>
+  <RC_SulphurousBreastplate.description>由硫磺鳞片制成的胸甲</RC_SulphurousBreastplate.description>
+  <RC_SulphurousLeggings.label>硫磺护胫</RC_SulphurousLeggings.label>
+  <RC_SulphurousLeggings.description>由硫磺鳞片制成的护胫，在沉沦海和深渊的水下移动速度提高10%</RC_SulphurousLeggings.description>
+</LanguageData>

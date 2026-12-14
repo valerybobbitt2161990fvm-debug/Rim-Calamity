@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Save compatibility stubs only. These defs are never generated, crafted or traded. -->
+  <ThingDef ParentName="Human">
+    <defName>HORG_ChosenOneRace</defName>
+    <label>chosen one (removed)</label>
+    <description>Removed content. This stub exists only so older saves can load.</description>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <race>
+      <baseHealthScale>1</baseHealthScale>
+    </race>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>HORG_Apparel_DevMask</defName>
+    <label>dev mask (removed)</label>
+    <description>Removed content. This stub exists only so older saves can load.</description>
+    <smeltable>false</smeltable>
+    <thingCategories><li>Headgear</li></thingCategories>
+    <graphicData>
+      <texPath>RimCalamity/Wulfrum/Amplifier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <MarketValue>1</MarketValue>
+    </statBases>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <relicChance>0</relicChance>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <apparel>
+      <bodyPartGroups><li>FullHead</li></bodyPartGroups>
+      <layers><li>Overhead</li></layers>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>HORG_Apparel_ChosenArmor</defName>
+    <label>chosen armor (removed)</label>
+    <description>Removed content. This stub exists only so older saves can load.</description>
+    <smeltable>false</smeltable>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <graphicData>
+      <texPath>RimCalamity/Wulfrum/Amplifier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <MarketValue>1</MarketValue>
+    </statBases>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <relicChance>0</relicChance>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <layers><li>Middle</li><li>Shell</li></layers>
+      <countsAsClothingForNudity>true</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>HORG_Weapon_Huajing</defName>
+    <label>huajing (removed)</label>
+    <description>Removed content. This stub exists only so older saves can load.</description>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Wulfrum/Amplifier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1</MaxHitPoints>
+      <Mass>1</Mass>
+      <MarketValue>1</MarketValue>
+    </statBases>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <relicChance>0</relicChance>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <weaponTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tools>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>1</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

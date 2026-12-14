@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SkyPylon_Enter>Travel to the sky island</RC_SkyPylon_Enter>
+  <RC_SkyPylon_Cancel>Cancel transit</RC_SkyPylon_Cancel>
+  <RC_SkyPylon_Entering>Traveling to the sky island</RC_SkyPylon_Entering>
+  <RC_SkyPylon_Return>Return to the colony</RC_SkyPylon_Return>
+  <RC_SkyPylon_Returning>Returning to the colony</RC_SkyPylon_Returning>
+  <RC_SkyPylon_EntranceMissing>The colony pylon is disconnected</RC_SkyPylon_EntranceMissing>
+  <RC_SkyPylon_ExitMissing>The return pylon is disconnected</RC_SkyPylon_ExitMissing>
+  <RC_SkyPylon_Ready>Sky island pylon ready</RC_SkyPylon_Ready>
+  <RC_SkyPylon_Open>Open sky island connection</RC_SkyPylon_Open>
+  <RC_SkyPylon_OpenDesc>Connect to a house island (35%), a sky lake island (35%), or Draedon's low-orbit lab (30%).</RC_SkyPylon_OpenDesc>
+  <RC_SkyPylon_OpenSelectDesc>Choose which sky island layout to connect to (enabled in mod settings).</RC_SkyPylon_OpenSelectDesc>
+  <RC_SkyPylon_KindHouse>House island</RC_SkyPylon_KindHouse>
+  <RC_SkyPylon_KindLake>Sky lake island</RC_SkyPylon_KindLake>
+  <RC_SkyPylon_KindDraedonLab>Draedon's low-orbit lab</RC_SkyPylon_KindDraedonLab>
+  <RC_Portal_KindRandom>Random terrain</RC_Portal_KindRandom>
+  <RC_SkyPylon_OpenDraedon>Connected to Draedon's low-orbit lab</RC_SkyPylon_OpenDraedon>
+  <RC_SkyPylon_OpenLake>Connected to a sky lake island</RC_SkyPylon_OpenLake>
+  <RC_SkyPylon_OpenHouse>Connected to a house island</RC_SkyPylon_OpenHouse>
+  <RC_SkyPylon_OpenFailed>Could not connect to a sky island</RC_SkyPylon_OpenFailed>
+  <RC_SkyPylon_Close>Close sky island connection</RC_SkyPylon_Close>
+  <RC_SkyPylon_CloseDesc>Discard this island and anything left there. The pylon will be ready again in 24 hours.</RC_SkyPylon_CloseDesc>
+  <RC_SkyPylon_CloseConfirm>Closing this connection discards the island and any supplies left there. Close the connection?</RC_SkyPylon_CloseConfirm>
+  <RC_SkyPylon_PawnsRemain>Bring everyone back from the island first</RC_SkyPylon_PawnsRemain>
+  <RC_SkyPylon_Closed>Sky island connection closed</RC_SkyPylon_Closed>
+  <RC_SkyPylon_CloseFirst>Close the sky island connection before deconstructing the pylon</RC_SkyPylon_CloseFirst>
+</LanguageData>

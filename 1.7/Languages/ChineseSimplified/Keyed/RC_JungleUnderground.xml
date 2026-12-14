@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JungleUnderground_Open>开启地下通道</RC_JungleUnderground_Open>
+  <RC_JungleUnderground_OpenDesc>探索丛林地下四种区域之一</RC_JungleUnderground_OpenDesc>
+  <RC_JungleUnderground_OpenSelectDesc>直接选择要前往的丛林地下地形</RC_JungleUnderground_OpenSelectDesc>
+  <RC_JungleUnderground_DebugOpen>开发者：指定地下地形</RC_JungleUnderground_DebugOpen>
+  <RC_JungleUnderground_NotOpen>请先开启地下通道</RC_JungleUnderground_NotOpen>
+  <RC_JungleUnderground_Connected>通道通往{0}</RC_JungleUnderground_Connected>
+  <RC_JungleUnderground_Enter>进入丛林地下</RC_JungleUnderground_Enter>
+  <RC_JungleUnderground_CancelEnter>取消穿越</RC_JungleUnderground_CancelEnter>
+  <RC_JungleUnderground_Entering>正在进入丛林地下</RC_JungleUnderground_Entering>
+  <RC_JungleUnderground_Return>返回丛林地表</RC_JungleUnderground_Return>
+  <RC_JungleUnderground_Returning>正在返回丛林地表</RC_JungleUnderground_Returning>
+  <RC_JungleUnderground_ExitUnlinked>地表通道无法使用</RC_JungleUnderground_ExitUnlinked>
+  <RC_JungleUnderground_OpenFailed>无法开启这条地下通道</RC_JungleUnderground_OpenFailed>
+  <RC_JungleUnderground_Close>封闭地下通道</RC_JungleUnderground_Close>
+  <RC_JungleUnderground_CloseDesc>移除这张地下地图及留在里面的物品，再次开启时会生成新的区域</RC_JungleUnderground_CloseDesc>
+  <RC_JungleUnderground_CloseConfirm>要封闭通道并移除这张地下地图及里面剩下的物品吗？</RC_JungleUnderground_CloseConfirm>
+  <RC_JungleUnderground_PawnsRemain>请先把人员和动物带回地表</RC_JungleUnderground_PawnsRemain>
+  <RC_JungleUnderground_CloseBeforeJungle>请先封闭地下通道，再关闭丛林晶塔的连接</RC_JungleUnderground_CloseBeforeJungle>
+  <RC_JungleUnderground_KindOrdinary>普通地下丛林</RC_JungleUnderground_KindOrdinary>
+  <RC_JungleUnderground_KindVernal>常春回廊</RC_JungleUnderground_KindVernal>
+  <RC_JungleUnderground_KindTemple>丛林神庙</RC_JungleUnderground_KindTemple>
+  <RC_JungleUnderground_KindLaboratory>嘉登丛林实验室</RC_JungleUnderground_KindLaboratory>
+</LanguageData>

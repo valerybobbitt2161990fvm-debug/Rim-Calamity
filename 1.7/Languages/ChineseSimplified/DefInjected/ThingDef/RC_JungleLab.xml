@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JungleContainmentVat.label>瘟疫收容槽</RC_JungleContainmentVat.label>
+  <RC_JungleContainmentVat.description>盛放绿色液体的强化玻璃槽</RC_JungleContainmentVat.description>
+  <RC_JungleSampleCapsule.label>瘟疫样本舱</RC_JungleSampleCapsule.label>
+  <RC_JungleSampleCapsule.description>收容区的密封样本舱，老旧的控制面板已经熄灭</RC_JungleSampleCapsule.description>
+  <RC_JungleLabLight.label>实验室绿色引导灯</RC_JungleLabLight.label>
+  <RC_JungleLabLight.description>嵌在实验室地板上的绿色状态灯</RC_JungleLabLight.description>
+  <RC_DraedonJungleArchive.label>嘉登丛林实验室档案箱</RC_DraedonJungleArchive.label>
+  <RC_DraedonJungleArchive.description>保存完好的安全箱</RC_DraedonJungleArchive.description>
+  <RC_SchematicJungle.label>加密蓝图（丛林）</RC_SchematicJungle.label>
+  <RC_SchematicJungle.description>从嘉登丛林实验室回收的加密蓝图，基站接通电源、装好远程传感器阵列并装入 95 枚能源电池后，选中殖民者并右键蓝图即可破译，破译后可重复阅读</RC_SchematicJungle.description>
+  <RC_PlagueNanomachineLog.label>嘉登日志：瘟疫纳米机器</RC_PlagueNanomachineLog.label>
+  <RC_PlagueNanomachineLog.description>嘉登在丛林实验室留下的实验日志</RC_PlagueNanomachineLog.description>
+</LanguageData>

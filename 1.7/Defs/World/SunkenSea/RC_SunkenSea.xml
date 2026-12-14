@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef ParentName="Biome_Underground">
+    <defName>RC_SunkenSea</defName>
+    <label>sunken sea</label>
+    <description>A quiet subterranean sea. Pale sand winds between deep blue pools, violet corals and luminous sea crystals.</description>
+    <generatesNaturally>false</generatesNaturally>
+    <plantDensity>0</plantDensity>
+    <animalDensity>0</animalDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <diseases Inherit="False" />
+  </BiomeDef>
+  <MapGeneratorDef>
+    <defName>RC_SunkenSeaMap</defName>
+    <label>sunken sea</label>
+    <isUnderground>true</isUnderground>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid>
+    <disableShadows>true</disableShadows>
+    <pocketMapProperties>
+      <biome>RC_SunkenSea</biome>
+      <temperature>22</temperature>
+      <destroyOnParentMapAbandoned>true</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape>
+      <canLaunchGravship>false</canLaunchGravship>
+      <canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <genSteps>
+      <li>RC_SunkenSeaTerrain</li>
+    </genSteps>
+    <customMapComponents>
+      <li>RimCalamity.SunkenSeaEnvironmentComponent</li>
+      <li>RimCalamity.SunkenSeaFaunaPopulation</li>
+    </customMapComponents>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>RC_SunkenSeaTerrain</defName>
+    <order>100</order>
+    <genStep Class="RimCalamity.GenStep_SunkenSea" />
+  </GenStepDef>
+  <TerrainDef Name="RC_SeaTerrainBase" ParentName="NaturalTerrainBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/Sand</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <pathCost>2</pathCost>
+    <fertility>0</fertility>
+    <affordances>
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+    </affordances>
+    <statBases>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>1</BeautyOutdoors>
+    </statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_SeaTerrainBase">
+    <defName>RC_SeaBed</defName>
+    <label>blue seabed</label>
+    <color>(67,136,160)</color>
+    <renderPrecedence>351</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_SeaTerrainBase">
+    <defName>RC_SeaSand</defName>
+    <label>pale sea sand</label>
+    <color>(142,196,196)</color>
+    <renderPrecedence>352</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_SeaTerrainBase">
+    <defName>RC_SeaRockFloor</defName>
+    <label>sea cavern bedrock</label>
+    <color>(30,52,83)</color>
+    <renderPrecedence>350</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="WaterDeepBase">
+    <defName>RC_SeaPool</defName>
+    <label>deep sea pool</label>
+    <color>(50,102,170)</color>
+    <renderPrecedence>398</renderPrecedence>
+    <waterBodyType>Saltwater</waterBodyType>
+    <canFreeze>false</canFreeze>
+  </TerrainDef>
+  <TerrainDef ParentName="WaterShallowBase">
+    <defName>RC_SeaShallows</defName>
+    <label>turquoise shallows</label>
+    <texturePath>Terrain/Surfaces/WaterShallowRamp</texturePath>
+    <color>(92,198,214)</color>
+    <renderPrecedence>399</renderPrecedence>
+    <waterBodyType>Saltwater</waterBodyType>
+    <canFreeze>false</canFreeze>
+    <waterDepthShader>Map/WaterDepth</waterDepthShader>
+  </TerrainDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_DivingApparatus</defName>
+    <label>diving apparatus</label>
+    <description>A diving access hatch leading into the Sunken Sea. Enter with colonists and return with gathered resources. The same 300 × 300 area remains available until you close this apparatus. Closing discards the empty expedition map and starts a 24-hour recalibration; the next expedition discovers a fresh area. The apparatus cannot be dismantled while the passage is open.</description>
+    <thingClass>RimCalamity.SunkenSeaPortal</thingClass>
+    <graphicData>
+      <texPath>Things/SunkenSea/DivingApparatus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.8,2.8)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>4000</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>35</Mass>
+      <Beauty>4</Beauty>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <building>
+      <deconstructible>true</deconstructible>
+      <isTargetable>false</isTargetable>
+      <claimable>false</claimable>
+    </building>
+    <portal>
+      <pocketMapGenerator>RC_SunkenSeaMap</pocketMapGenerator>
+      <pocketMapSize>300</pocketMapSize>
+      <exitDef>RC_SunkenSeaExit</exitDef>
+      <enteredLetterLabel>Into the Sunken Sea</enteredLetterLabel>
+      <enteredLetterText>The diving apparatus has reached a quiet sea cavern. Cyan crystals and violet corals light the seabed. Return through the diving hatch with your discoveries. The area remains available until you close the apparatus at the colony.</enteredLetterText>
+      <enteredLetterDef>NeutralEvent</enteredLetterDef>
+    </portal>
+    <inspectorTabs>
+      <li>ITab_ContentsMapPortal</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(95,180,200,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_SunkenSeaExit</defName>
+    <label>return diving hatch</label>
+    <description>Return to the colony with the expedition's people and supplies. Leaving does not close this Sunken Sea area.</description>
+    <thingClass>RimCalamity.SunkenSeaExit</thingClass>
+    <graphicData>
+      <texPath>Things/SunkenSea/DivingApparatus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.8,2.8)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <portal />
+    <inspectorTabs>
+      <li>ITab_ContentsMapPortal</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>11</glowRadius>
+        <glowColor>(100,180,210,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingNaturalBase">
+    <defName>RC_SeaCrystalCluster</defName>
+    <label>sea prism cluster</label>
+    <description>A luminous cluster of blue sea prisms. Mine it to gather the crystals.</description>
+    <thingClass>Mineable</thingClass>
+    <mineable>true</mineable>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/Crystal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.6,2.6)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>15</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <holdsRoof>false</holdsRoof>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Beauty>16</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>RC_SeaPrism</mineableThing>
+      <mineableYield>6</mineableYield>
+      <deconstructible>false</deconstructible>
+      <isNaturalRock>false</isNaturalRock>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>11</glowRadius>
+        <glowColor>(75,200,230,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingNaturalBase">
+    <defName>RC_SeaCoral</defName>
+    <label>luminous sea coral</label>
+    <description>Violet cup corals surrounded by soft teal branches. Their glow outlines the submerged caves.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/Coral</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.6,2.6)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>10</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(135,115,220,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_SeaPrism</defName>
+    <label>sea prism</label>
+    <description>A luminous blue crystal from the Sunken Sea. Can be traded or used to build a sea prism lamp.</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/Crystal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.65</drawSize>
+    </graphicData>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>3</MarketValue>
+      <Mass>0.12</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Beauty>4</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_SeaPrismLamp</defName>
+    <label>sea prism lamp</label>
+    <description>A cluster of sea prisms on a small support. The crystals light nearby space without electricity.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/Crystal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <pathCost>5</pathCost>
+    <fillPercent>0.15</fillPercent>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <costList>
+      <RC_SeaPrism>12</RC_SeaPrism>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+      <Mass>3</Mass>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(95,205,230,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingNaturalBase">
+    <defName>RC_SeaCoralBranch</defName>
+    <label>branching luminous coral</label>
+    <description>A luminous coral colony native to the bright Sunken Sea.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/CoralBranch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.6,2.6)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>10</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(135,115,220,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingNaturalBase">
+    <defName>RC_SeaCoralFan</defName>
+    <label>fan luminous coral</label>
+    <description>A luminous coral colony native to the bright Sunken Sea.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/CoralFan</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.6,2.6)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>10</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(135,115,220,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_CoralLampCup</defName>
+    <label>cup coral lamp</label>
+    <description>A decorative coral lamp with a sea prism light source. No electricity is required.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/Coral</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <pathCost>5</pathCost>
+    <fillPercent>0.15</fillPercent>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <costList>
+      <RC_SeaPrism>12</RC_SeaPrism>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+      <Mass>3</Mass>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(95,205,230,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_CoralLampBranch</defName>
+    <label>branching coral lamp</label>
+    <description>A decorative coral lamp with a sea prism light source. No electricity is required.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/CoralBranch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <pathCost>5</pathCost>
+    <fillPercent>0.15</fillPercent>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <costList>
+      <RC_SeaPrism>12</RC_SeaPrism>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+      <Mass>3</Mass>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(95,205,230,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_CoralLampFan</defName>
+    <label>fan coral lamp</label>
+    <description>A decorative coral lamp with a sea prism light source. No electricity is required.</description>
+    <thingClass>Building</thingClass>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/SunkenSea/CoralFan</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <pathCost>5</pathCost>
+    <fillPercent>0.15</fillPercent>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <costList>
+      <RC_SeaPrism>12</RC_SeaPrism>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>12</Beauty>
+      <Flammability>0</Flammability>
+      <Mass>3</Mass>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(95,205,230,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

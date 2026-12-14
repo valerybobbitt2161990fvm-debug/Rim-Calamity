@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_AerialiteRangedBase" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <smeltable>false</smeltable>
+    <generateCommonality>0</generateCommonality>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize></graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints><WorkToMake>9000</WorkToMake><Mass>1.5</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch><AccuracyShort>0.88</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium><AccuracyLong>0.62</AccuracyLong>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking><soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>5</Crafting></skillRequirements>
+      <displayPriority>460</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_AerialiteRangedBase">
+    <defName>RC_FeatherKnife</defName><label>Feather Knife</label>
+    <description>An inexhaustible aerialite throwing knife. It sheds up to two seeking feathers in flight and one stronger feather on an enemy hit. Feathers burst on arrival, damaging only nearby enemies in sight. Each throw deals 10 base impact damage; ordinary feathers deal 4 damage and the on-hit feather deals 6. Crafted directly from aerialite ore.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/FeatherKnife</texPath></graphicData>
+    <costList><RC_AerialiteOre>26</RC_AerialiteOre></costList>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_FeatherKnifeProjectile</defaultProjectile>
+      <warmupTime>0.8</warmupTime><range>22</range><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+    <tools><li><label>blade</label><capacities><li>Cut</li></capacities><power>6</power><cooldownTime>1.8</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Rogue</damageClass></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_AerialiteRangedBase">
+    <defName>RC_Turbulance</defName><label>Turbulance</label>
+    <description>An inexhaustible aerialite javelin that scatters three spinning wind discs on impact. Each hovers briefly, then randomly locks on to a visible enemy within six cells. A ten-second charge, stored in the weapon, allows its next throw to shed up to two additional discs in flight. The javelin deals 14 base damage and each disc deals 3. Discs that injure an enemy reduce movement speed by 15% for two seconds without stacking. Crafted directly from aerialite ore.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Turbulance</texPath><drawSize>1.55</drawSize></graphicData>
+    <statBases><Mass>2</Mass><RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown></statBases>
+    <costList><RC_AerialiteOre>32</RC_AerialiteOre></costList>
+    <comps><li Class="RimCalamity.CompProperties_AerialiteWindCharge" /></comps>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_TurbulanceProjectile</defaultProjectile>
+      <warmupTime>1</warmupTime><range>25</range><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+    <tools><li><label>point</label><capacities><li>Stab</li></capacities><power>8</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Rogue</damageClass></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_AerialiteRangedBase">
+    <defName>RC_Galeforce</defName><label>Galeforce</label>
+    <description>An aerialite bow that releases an arrow between two spreading golden feathers. Its arrow deals 14 base damage and each feather deals 4. The feathers follow the actual shot direction and do not home; their spread works best against groups at medium range. No separate ammunition is required. Crafted directly from aerialite ore.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Galeforce</texPath><drawSize>1.3</drawSize></graphicData>
+    <statBases><Mass>2.2</Mass><RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown><AccuracyLong>0.72</AccuracyLong></statBases>
+    <costList><RC_AerialiteOre>36</RC_AerialiteOre></costList>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>RC_GaleforceArrow</defaultProjectile>
+      <warmupTime>1</warmupTime><range>29</range><soundCast>Bow_Large</soundCast><muzzleFlashScale>0</muzzleFlashScale>
+      <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+    </li></verbs>
+    <tools><li><label>limb</label><capacities><li>Blunt</li></capacities><power>5</power><cooldownTime>2</cooldownTime></li></tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_FeatherKnifeProjectile</defName><label>thrown feather knife</label>
+    <thingClass>RimCalamity.FeatherKnifeProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/AerialiteGear/FeatherKnife</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><speed>24</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_TurbulanceProjectile</defName><label>thrown Turbulance</label>
+    <thingClass>RimCalamity.TurbulanceProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Turbulance</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.35</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>14</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>32</speed></projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_GaleforceArrow</defName><label>Galeforce arrow</label>
+    <thingClass>RimCalamity.GaleforceArrow</thingClass>
+    <graphicData><texPath>Things/Projectile/Arrow_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>14</damageAmountBase><armorPenetrationBase>0.17</armorPenetrationBase><speed>48</speed></projectile>
+  </ThingDef>
+  <ThingDef Name="RC_AerialiteFeatherBase" ParentName="BaseBullet" Abstract="True">
+    <thingClass>RimCalamity.AerialiteSecondary</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType><drawSize>0.6</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>4</damageAmountBase><armorPenetrationBase>0.06</armorPenetrationBase><speed>30</speed><stoppingPower>0.1</stoppingPower></projectile>
+  </ThingDef>
+  <ThingDef ParentName="RC_AerialiteFeatherBase">
+    <defName>RC_AerialiteExplosiveFeather</defName><label>seeking explosive feather</label>
+    <graphicData><texPath>RimCalamity/AerialiteGear/AzureFeather</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_AerialiteFeatherBase">
+    <defName>RC_GaleforceFeather</defName><label>Galeforce feather</label>
+    <graphicData><texPath>RimCalamity/AerialiteGear/GoldenFeather</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_AerialiteFeatherBase">
+    <defName>RC_AerialiteWindSlash</defName><label>wind slash</label>
+    <graphicData><texPath>RimCalamity/AerialiteGear/WindDisc</texPath><drawSize>(1.1,0.57)</drawSize></graphicData>
+    <projectile><damageAmountBase>3</damageAmountBase><armorPenetrationBase>0.08</armorPenetrationBase></projectile>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_AerialiteWindChilled</defName><label>wind chilled</label>
+    <description>Cold currents cling to the body, briefly reducing movement speed by 15%. Further hits refresh the two-second duration without stacking the slow.</description>
+    <hediffClass>HediffWithComps</hediffClass><isBad>true</isBad>
+    <initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>0.85</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>120</disappearsAfterTicks></li></comps>
+  </HediffDef>
+</Defs>

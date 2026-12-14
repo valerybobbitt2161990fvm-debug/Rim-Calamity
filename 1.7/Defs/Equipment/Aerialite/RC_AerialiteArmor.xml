@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_AerospecHelm</defName>
+    <label>aerospec helm</label>
+    <description>A close-fitting aerialite helm for melee combat. Combine it with the aerospec breastplate and leggings for 12% more melee damage.\n\nBoth complete aerospec sets retaliate after an enemy hit deals at least 12 actual health damage: three homing feathers strike back at the visible attacker within 24 cells, each dealing 8 sharp damage. Cooldown: 8 seconds.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Item_MeleeHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints><MarketValue>160</MarketValue>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp><ArmorRating_Blunt>0.28</ArmorRating_Blunt><ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold><Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <costList><RC_AerialiteOre>20</RC_AerialiteOre></costList>
+    <apparel><wornGraphicPath>RimCalamity/AerialiteGear/MeleeHelm</wornGraphicPath></apparel>
+    <recipeMaker><skillRequirements><Crafting>5</Crafting></skillRequirements></recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.AnyResearchPrerequisite">
+        <anyOfResearch><li>HORG_Research_HiveMind</li><li>HORG_Research_PerforatorHive</li></anyOfResearch>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_AerospecHelmet</defName>
+    <label>aerospec helmet</label>
+    <description>A light aerialite helmet for ranged combat. Combine it with the aerospec breastplate and leggings for 12% more ranged weapon damage.\n\nBoth complete aerospec sets retaliate after an enemy hit deals at least 12 actual health damage: three homing feathers strike back at the visible attacker within 24 cells, each dealing 8 sharp damage. Cooldown: 8 seconds.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Item_RangedHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints><MarketValue>160</MarketValue>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp><ArmorRating_Blunt>0.28</ArmorRating_Blunt><ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold><Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <costList><RC_AerialiteOre>20</RC_AerialiteOre></costList>
+    <apparel><wornGraphicPath>RimCalamity/AerialiteGear/RangedHelm</wornGraphicPath></apparel>
+    <recipeMaker><skillRequirements><Crafting>5</Crafting></skillRequirements></recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.AnyResearchPrerequisite">
+        <anyOfResearch><li>HORG_Research_HiveMind</li><li>HORG_Research_PerforatorHive</li></anyOfResearch>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_AerospecHeadgear</defName>
+    <label>aerospec headgear</label>
+    <description>A light aerialite headgear for rogue combat. Combine it with the aerospec breastplate and leggings for 12% more rogue weapon damage and 85 base maximum rogue stealth.\n\nAll three complete aerospec sets retaliate after an enemy hit deals at least 12 actual health damage: three homing feathers strike back at the visible attacker within 24 cells, each dealing 8 sharp damage. Cooldown: 8 seconds.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Item_RogueHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints><MarketValue>160</MarketValue>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp><ArmorRating_Blunt>0.28</ArmorRating_Blunt><ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold><Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <costList><RC_AerialiteOre>20</RC_AerialiteOre></costList>
+    <apparel>
+      <wornGraphicPath>RimCalamity/AerialiteGear/RogueHelm</wornGraphicPath>
+      <renderSkipFlags Inherit="False" />
+    </apparel>
+    <recipeMaker><skillRequirements><Crafting>5</Crafting></skillRequirements></recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.AnyResearchPrerequisite">
+        <anyOfResearch><li>HORG_Research_HiveMind</li><li>HORG_Research_PerforatorHive</li></anyOfResearch>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_AerospecBreastplate</defName>
+    <label>aerospec breastplate</label>
+    <description>A light breastplate made directly from aerialite ore. Shared by both aerospec sets.\n\nWith aerospec leggings and the melee helm, melee damage increases by 12%; the ranged helmet instead increases ranged weapon damage by 12%. Both complete sets answer an enemy hit that deals at least 12 actual health damage with three homing feathers, each dealing 8 sharp damage. The visible attacker must be within 24 cells. Cooldown: 8 seconds; changing equipment does not reset it.</description>
+    <thingClass>RimCalamity.Apparel_AerialiteBreastplate</thingClass>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Item_Breastplate</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints><MarketValue>280</MarketValue><Mass>3</Mass>
+      <ArmorRating_Sharp>0.46</ArmorRating_Sharp><ArmorRating_Blunt>0.34</ArmorRating_Blunt><ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>20</Insulation_Cold><Insulation_Heat>12</Insulation_Heat>
+    </statBases>
+    <costList><RC_AerialiteOre>34</RC_AerialiteOre></costList>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Aerospec breastplate</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Body</workerClass>
+          <texPath>RimCalamity/AerialiteGear/Breastplate</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType><color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize><baseLayer>24</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker><skillRequirements><Crafting>5</Crafting></skillRequirements></recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.AnyResearchPrerequisite">
+        <anyOfResearch><li>HORG_Research_HiveMind</li><li>HORG_Research_PerforatorHive</li></anyOfResearch>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_AerospecLeggings</defName>
+    <label>aerospec leggings</label>
+    <description>Aerialite leg plates shared by both aerospec sets. Wear them with the matching breastplate and either aerospec headpiece to activate its damage bonus and the retaliatory homing feathers.</description>
+    <graphicData><texPath>RimCalamity/AerialiteGear/Item_Greaves</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints><MarketValue>190</MarketValue><Mass>1.5</Mass>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp><ArmorRating_Blunt>0.14</ArmorRating_Blunt><ArmorRating_Heat>0.18</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold><Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <costList><RC_AerialiteOre>24</RC_AerialiteOre></costList>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Aerospec leggings</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_AerialiteGreaves</workerClass>
+          <texPath>RimCalamity/AerialiteGear/Greaves</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType><color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize><baseLayer>21.5</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker><skillRequirements><Crafting>5</Crafting></skillRequirements></recipeMaker>
+    <modExtensions>
+      <li Class="RimCalamity.AnyResearchPrerequisite">
+        <anyOfResearch><li>HORG_Research_HiveMind</li><li>HORG_Research_PerforatorHive</li></anyOfResearch>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_AerospecMeleeSet</defName>
+    <label>aerospec armor: melee</label>
+    <description>Complete aerospec melee set: melee damage +12%. An enemy hit that deals at least 12 actual health damage releases three homing feathers at the visible attacker within 24 cells. Each feather deals 8 sharp damage. Cooldown: 8 seconds.</description>
+    <hediffClass>RimCalamity.Hediff_AerialiteArmorSet</hediffClass>
+    <isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_AerospecRangedSet</defName>
+    <label>aerospec armor: ranged</label>
+    <description>Complete aerospec ranged set: ranged weapon damage +12%. An enemy hit that deals at least 12 actual health damage releases three homing feathers at the visible attacker within 24 cells. Each feather deals 8 sharp damage. Cooldown: 8 seconds.</description>
+    <hediffClass>RimCalamity.Hediff_AerialiteArmorSet</hediffClass>
+    <isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_AerospecRogueSet</defName>
+    <label>aerospec armor: rogue</label>
+    <description>Complete aerospec rogue set: rogue weapon damage +12% and 85 base maximum rogue stealth. An enemy hit that deals at least 12 actual health damage releases three homing feathers at the visible attacker within 24 cells. Each feather deals 8 sharp damage. Cooldown: 8 seconds.</description>
+    <hediffClass>RimCalamity.Hediff_AerialiteArmorSet</hediffClass>
+    <isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+  </HediffDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_AerialiteRetaliationFeather</defName>
+    <label>aerialite feather</label>
+    <thingClass>RimCalamity.AerialiteRetaliationFeather</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/AerialiteGear/AzureFeather</texPath>
+      <graphicClass>Graphic_Single</graphicClass><drawSize>0.7</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef><damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase><speed>24</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

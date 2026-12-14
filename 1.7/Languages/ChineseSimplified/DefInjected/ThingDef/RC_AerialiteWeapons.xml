@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_FeatherKnife.label>羽刃</RC_FeatherKnife.label>
+  <RC_FeatherKnife.description>由天蓝矿制成的飞刀，飞行中最多洒出两片追踪羽毛，命中敌人时再释放一片较强的羽毛，羽毛追上目标后小范围爆裂，伤害附近视线内的敌人</RC_FeatherKnife.description>
+  <RC_FeatherKnife.tools.0.label>刀刃</RC_FeatherKnife.tools.0.label>
+  <RC_Turbulance.label>乱流</RC_Turbulance.label>
+  <RC_Turbulance.description>由天蓝矿制成的投矛，撞上目标或障碍时散开三道盘状风刃，从6格内可见的敌人中随机锁定一个并追踪，武器每10秒完成一次蓄能，完成蓄能后的投掷会在飞行中额外释放最多两道风刃</RC_Turbulance.description>
+  <RC_Turbulance.tools.0.label>矛尖</RC_Turbulance.tools.0.label>
+  <RC_Galeforce.label>烈风</RC_Galeforce.label>
+  <RC_Galeforce.description>由天蓝矿制成的长弓，每次射出一支箭和向两侧散开的两片金色羽毛，羽毛沿实际射击方向散射，不会追踪</RC_Galeforce.description>
+  <RC_Galeforce.tools.0.label>弓臂</RC_Galeforce.tools.0.label>
+  <RC_FeatherKnifeProjectile.label>飞行的羽刃</RC_FeatherKnifeProjectile.label>
+  <RC_TurbulanceProjectile.label>飞行的乱流</RC_TurbulanceProjectile.label>
+  <RC_GaleforceArrow.label>烈风箭</RC_GaleforceArrow.label>
+  <RC_AerialiteExplosiveFeather.label>追踪爆裂羽毛</RC_AerialiteExplosiveFeather.label>
+  <RC_GaleforceFeather.label>烈风羽毛</RC_GaleforceFeather.label>
+  <RC_AerialiteWindSlash.label>风刃</RC_AerialiteWindSlash.label>
+</LanguageData>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>RC_TinkerersWorkshop</defName>
+    <label>tinkerer's workshop</label>
+    <description>A hand-operated workshop for making and combining Rim Calamity accessories. No electricity is needed. Existing accessory recipes are collected here; weapons and armor remain at their original benches.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>RimCalamity/Diving/TinkerersWorkshop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(1,1)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <size>(1,1)</size>
+    <designationCategory>RC_Architect</designationCategory>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <WorkToBuild>2500</WorkToBuild>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>25</Mass>
+      <Flammability>0.5</Flammability>
+      <WorkTableWorkSpeedFactor>1</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>100</WoodLog>
+      <Steel>60</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <placeWorkers>
+      <li>RimCalamity.PlaceWorker_SlimeKingGate</li>
+    </placeWorkers>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+    </building>
+  </ThingDef>
+</Defs>

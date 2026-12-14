@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_BrainOfConfusion</defName>
+    <label>brain of confusion</label>
+    <description>A psychic fragment that orbits its wearer. When ready, it has a 50% chance to dodge any incoming damage. A successful dodge increases movement speed by 25% for 3 seconds and starts a 5-second cooldown.</description>
+    <thingClass>RimCalamity.Apparel_BrainOfConfusion</thingClass>
+    <graphicData><texPath>RimCalamity/EvilRewards/BrainOfConfusion</texPath></graphicData>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_ConfusionBrainHaste</defName>
+    <label>confusion surge</label>
+    <description>A brief burst of speed after dodging damage with the brain of confusion.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>1.25</MoveSpeed></statFactors></li></stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li>
+    </comps>
+  </HediffDef>
+</Defs>

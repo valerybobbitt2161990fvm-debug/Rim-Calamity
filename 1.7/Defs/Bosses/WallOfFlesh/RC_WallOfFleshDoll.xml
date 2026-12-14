@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_GuideVoodooDoll</defName>
+    <label>guide voodoo doll</label>
+    <description>A stitched cloth doll of the guide, bound in red yarn. Place it on the ground and have a colonist destroy it. The Wall of Flesh rises on this map. A successful summoning consumes one doll.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/VoodooDoll</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.58,0.85)</drawSize>
+    </graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories>
+    <stackLimit>10</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>50</MarketValue>
+      <Mass>0.3</Mass>
+      <Flammability>0.8</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseArtifact</useJob>
+        <useLabel>Destroy the voodoo doll</useLabel>
+        <useDuration>60</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="RimCalamity.CompProperties_GuideVoodooDoll" />
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_MakeGuideVoodooDoll</defName>
+    <label>sew guide voodoo doll</label>
+    <description>Sew a doll that can call the Wall of Flesh.</description>
+    <jobString>Sewing a guide voodoo doll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>900</workAmount>
+    <workSkill>Crafting</workSkill>
+    <recipeUsers>
+      <li>CraftingSpot</li>
+      <li>HandTailoringBench</li>
+      <li>ElectricTailoringBench</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Cloth</li></thingDefs></filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Cloth</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RC_GuideVoodooDoll>1</RC_GuideVoodooDoll>
+    </products>
+  </RecipeDef>
+</Defs>

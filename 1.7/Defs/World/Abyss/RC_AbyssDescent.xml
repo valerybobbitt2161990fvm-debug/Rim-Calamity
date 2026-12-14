@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_AbyssDescentPlaceholder</defName>
+    <label>sealed abyss descent</label>
+    <description>A natural fissure at the bottom of the Murky Waters, descending toward the third layer of the Abyss. The deeper passage is not yet open. This is a landmark only: it cannot be entered, dismantled or used for teleportation.</description>
+    <thingClass>RimCalamity.Building_AbyssDescentPlaceholder</thingClass>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>RimCalamity/Abyss/DescentPassage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <useHitPoints>false</useHitPoints>
+    <statBases><Flammability>0</Flammability><Mass>100</Mass></statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <isTargetable>false</isTargetable>
+      <claimable>false</claimable>
+    </building>
+  </ThingDef>
+</Defs>

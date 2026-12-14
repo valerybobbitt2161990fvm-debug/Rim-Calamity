@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SulphurousSand.label>硫磺沙</RC_SulphurousSand.label>
+  <RC_SulphurousSand.description>硫磺沙</RC_SulphurousSand.description>
+  <RC_SulphurousGravel.label>硫磺碎石地</RC_SulphurousGravel.label>
+  <RC_SulphurousWaterShallow.label>硫磺浅水</RC_SulphurousWaterShallow.label>
+  <RC_SulphurousWaterShallow.description>涉入后逐渐积累酸蚀，建造桥梁可避免接触酸水</RC_SulphurousWaterShallow.description>
+  <RC_SulphurousWaterDeep.label>硫磺深水</RC_SulphurousWaterDeep.label>
+  <RC_SulphurousTrench.label>硫磺海沟</RC_SulphurousTrench.label>
+  <RC_SulphurousTrench.description>海面下的幽暗裂隙，无法步行通过</RC_SulphurousTrench.description>
+</LanguageData>

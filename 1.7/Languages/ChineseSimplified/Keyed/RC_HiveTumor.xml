@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_HiveTumor_OtherBoss>这张地图已有首领正在登场或战斗</RC_HiveTumor_OtherBoss>
+  <RC_HiveTumor_NeedColonist>请选中这张地图里的殖民者</RC_HiveTumor_NeedColonist>
+  <RC_HiveTumor_NeedViolent>这名殖民者不能动武</RC_HiveTumor_NeedViolent>
+  <RC_HiveTumor_AlertTitle>腐巢意志苏醒了</RC_HiveTumor_AlertTitle>
+  <RC_HiveTumor_AlertText>腐化肿瘤破裂，一阵闷响向四周传开，腐巢意志苏醒了</RC_HiveTumor_AlertText>
+  <RC_HiveTumor_CloseBlocked>这张地图有首领正在登场或战斗，暂时不能关闭通道</RC_HiveTumor_CloseBlocked>
+  <RC_PerforatorCyst_AlertTitle>血肉宿主苏醒了</RC_PerforatorCyst_AlertTitle>
+  <RC_PerforatorCyst_AlertText>血肉囊裂开，脚下的土壤开始搏动，血肉宿主苏醒了</RC_PerforatorCyst_AlertText>
+</LanguageData>

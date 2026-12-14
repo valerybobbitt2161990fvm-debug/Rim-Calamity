@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SulphurExposure.label>硫磺水酸蚀</RC_SulphurExposure.label>
+  <RC_SulphurExposure.description>涉入硫磺水后酸蚀逐渐积累；达到上限时持续造成化学灼伤，离开水面或站上桥梁后逐渐消退</RC_SulphurExposure.description>
+  <RC_SulphurExposure.stages.0.label>酸蚀积累</RC_SulphurExposure.stages.0.label>
+  <RC_SulphurExposure.stages.1.label>酸蚀灼伤</RC_SulphurExposure.stages.1.label>
+</LanguageData>

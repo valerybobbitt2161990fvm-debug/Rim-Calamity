@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Temple_GateSealed>神庙入口已封印</RC_Temple_GateSealed>
+  <RC_Temple_ChestSealed>神庙宝箱尚未解封</RC_Temple_ChestSealed>
+  <RC_Temple_PlanteraRequired>需要先击败世纪之花</RC_Temple_PlanteraRequired>
+  <RC_Temple_KeyRequired>需要一把神庙钥匙</RC_Temple_KeyRequired>
+  <RC_Temple_Unlock>使用神庙钥匙解封</RC_Temple_Unlock>
+  <RC_Temple_Unreachable>无法到达或操作大门</RC_Temple_Unreachable>
+  <RC_Temple_Unlocked>神庙钥匙融入封印，神庙入口已经打开</RC_Temple_Unlocked>
+</LanguageData>

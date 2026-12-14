@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <!--Save compatibility only. Retired leeches self-remove on their first tick; no spawning or gameplay remains.-->
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_WofLeech</defName>
+    <label>retired leech (save compatibility)</label>
+    <description>Retired content. Existing instances are removed automatically when an older save is loaded.</description>
+    <thingClass>RimCalamity.WallOfFleshMinion</thingClass>
+    <statBases>
+      <Flammability>0</Flammability>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>0.4</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_WofLeechKind</defName>
+    <label>retired leech (save compatibility)</label>
+    <race>RC_WofLeech</race>
+    <combatPower>40</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>1</drawSize>
+          <drawRotated>false</drawRotated>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <graphicClass>Graphic_Single</graphicClass>
+          <texPath>RimCalamity/WallOfFlesh/Mouth</texPath>
+          <drawSize>1</drawSize>
+          <drawRotated>false</drawRotated>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

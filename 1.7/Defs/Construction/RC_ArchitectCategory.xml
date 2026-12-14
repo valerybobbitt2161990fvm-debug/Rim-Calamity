@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationCategoryDef>
+    <defName>RC_Architect</defName>
+    <label>Rim Calamity</label>
+    <order>45</order>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+    </researchPrerequisites>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+</Defs>

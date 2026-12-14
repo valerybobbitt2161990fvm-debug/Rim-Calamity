@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MushroomPylon_CannotSettle>这里是晶塔的临时探索区域</RC_MushroomPylon_CannotSettle>
+  <RC_MushroomPylon_Enter>进入发光蘑菇地</RC_MushroomPylon_Enter>
+  <RC_MushroomPylon_Entering>正在进入发光蘑菇地</RC_MushroomPylon_Entering>
+  <RC_MushroomPylon_Return>返回殖民地</RC_MushroomPylon_Return>
+  <RC_MushroomPylon_Returning>正在返回殖民地</RC_MushroomPylon_Returning>
+  <RC_MushroomPylon_Opening>正在定位地表地块……</RC_MushroomPylon_Opening>
+  <RC_MushroomPylon_Open>晶塔已连通，选中殖民者后右键晶塔，即可派他们前往发光蘑菇地</RC_MushroomPylon_Open>
+  <RC_MushroomPylon_Cooldown>晶塔充能中，还需 {0}</RC_MushroomPylon_Cooldown>
+  <RC_MushroomPylon_Ready>激活晶塔即可建立连接</RC_MushroomPylon_Ready>
+  <RC_MushroomPylon_Connect>激活蘑菇晶塔</RC_MushroomPylon_Connect>
+  <RC_MushroomPylon_ConnectDesc>连接世界地表上一处未被占用的发光蘑菇地块</RC_MushroomPylon_ConnectDesc>
+  <RC_MushroomPylon_Locate>查看地块</RC_MushroomPylon_Locate>
+  <RC_MushroomPylon_LocateDesc>在世界地图上定位这座晶塔的目的地</RC_MushroomPylon_LocateDesc>
+  <RC_MushroomPylon_Close>关闭晶塔连接</RC_MushroomPylon_Close>
+  <RC_MushroomPylon_CloseDesc>返回后，关闭连接并移除探索地图，晶塔需要24 小时重新充能</RC_MushroomPylon_CloseDesc>
+  <RC_MushroomPylon_CloseConfirm>关闭连接？留在目的地的物资会丢失，晶塔需要24 小时重新充能</RC_MushroomPylon_CloseConfirm>
+  <RC_MushroomPylon_ColonyOnly>请在玩家殖民地内激活晶塔</RC_MushroomPylon_ColonyOnly>
+  <RC_MushroomPylon_NoDestination>世界地表没有可连接的未占用发光蘑菇地块</RC_MushroomPylon_NoDestination>
+  <RC_MushroomPylon_ConnectFailed>晶塔未能连接探索地点</RC_MushroomPylon_ConnectFailed>
+  <RC_MushroomPylon_Busy>有人员或物资正在准备穿越晶塔</RC_MushroomPylon_Busy>
+  <RC_MushroomPylon_PawnsRemain>请先带回所有殖民者、动物</RC_MushroomPylon_PawnsRemain>
+  <RC_MushroomPylon_Closed>连接已关闭，晶塔将在24 小时后充能完毕</RC_MushroomPylon_Closed>
+  <RC_MushroomPylon_CloseFirst>请先关闭晶塔连接，再拆除建筑</RC_MushroomPylon_CloseFirst>
+  <RC_MushroomPylon_EntranceMissing>殖民地晶塔已不可用，请组织离开</RC_MushroomPylon_EntranceMissing>
+  <RC_EnterPortalOrganize>组织传送（选择队伍与物资）…</RC_EnterPortalOrganize>
+</LanguageData>

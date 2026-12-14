@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_MushroomAnimalBase">
+    <defName>RC_MushroomSnail</defName>
+    <label>fungal shell snail</label>
+    <description>A slow mollusk with a blue spiral shell. It grazes on the smallest plants and fungi beneath the mushroom canopy.</description>
+    <statBases>
+      <MoveSpeed>1.35</MoveSpeed>
+      <MarketValue>45</MarketValue>
+      <LeatherAmount>0</LeatherAmount>
+      <Wildness>0.28</Wildness>
+      <FilthRate>1</FilthRate>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+    </statBases>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>2</power>
+        <cooldownTime>3.3</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <renderTree>Animal</renderTree>
+      <body>TurtleLike</body>
+      <foodType>Plant, Fungus, VegetableOrFruit, Kibble</foodType>
+      <baseBodySize>0.18</baseBodySize>
+      <baseHealthScale>0.40</baseHealthScale>
+      <baseHungerRate>0.08</baseHungerRate>
+      <petness>0.38</petness>
+      <herdAnimal>false</herdAnimal>
+      <mateMtbHours>24</mateMtbHours>
+      <gestationPeriodDays>7</gestationPeriodDays>
+      <lifeExpectancy>12</lifeExpectancy>
+      <leatherDef IsNull="True" />
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_MushroomSnailKind</defName>
+    <label>fungal shell snail</label>
+    <race>RC_MushroomSnail</race>
+    <combatPower>12</combatPower>
+    <ecoSystemWeight>0.22</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <wildGroupSize>1~3</wildGroupSize>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.65</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.65</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.85</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.85</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.05</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomSnail</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.05</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_MushroomAnimalBase">
+    <defName>RC_MushroomMoth</defName>
+    <label>duskcap moth</label>
+    <description>This purple moth roams the dim spaces between the giant caps, grazing on tender shoots. The patterns on its broad wings resemble spots on a mushroom.</description>
+    <statBases>
+      <MoveSpeed>4.65</MoveSpeed>
+      <MarketValue>70</MarketValue>
+      <LeatherAmount>0</LeatherAmount>
+      <Wildness>0.46</Wildness>
+      <FilthRate>1</FilthRate>
+    </statBases>
+    <tools>
+      <li>
+        <label>mouthparts</label>
+        <capacities><li>Bite</li></capacities>
+        <power>3</power>
+        <cooldownTime>2.5</cooldownTime>
+        <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <renderTree>Animal</renderTree>
+      <body>BeetleLike</body>
+      <foodType>Plant, VegetableOrFruit, Kibble</foodType>
+      <baseBodySize>0.32</baseBodySize>
+      <baseHealthScale>0.52</baseHealthScale>
+      <baseHungerRate>0.13</baseHungerRate>
+      <petness>0.26</petness>
+      <herdAnimal>false</herdAnimal>
+      <mateMtbHours>20</mateMtbHours>
+      <gestationPeriodDays>7</gestationPeriodDays>
+      <lifeExpectancy>8</lifeExpectancy>
+      <leatherDef IsNull="True" />
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_MushroomMothKind</defName>
+    <label>duskcap moth</label>
+    <race>RC_MushroomMoth</race>
+    <combatPower>24</combatPower>
+    <ecoSystemWeight>0.34</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <wildGroupSize>1~3</wildGroupSize>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.83</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.83</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.11</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.11</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.42</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomMoth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.42</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_MushroomAnimalBase">
+    <defName>RC_MushroomBison</defName>
+    <label>fungal bison</label>
+    <description>A heavy, broad-shouldered grazer with indigo fur and curved horns. Small turquoise fungi grow in its shaggy mane as the herd grazes beneath the mushroom canopy.</description>
+    <statBases>
+      <MoveSpeed>3.25</MoveSpeed>
+      <MarketValue>235</MarketValue>
+      <LeatherAmount>58</LeatherAmount>
+      <Wildness>0.58</Wildness>
+      <FilthRate>6</FilthRate>
+    </statBases>
+    <tools>
+      <li>
+        <label>horns</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.9</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <renderTree>Animal</renderTree>
+      <body>QuadrupedAnimalWithHooves</body>
+      <foodType>VegetarianRoughAnimal</foodType>
+      <baseBodySize>1.55</baseBodySize>
+      <baseHealthScale>1.3</baseHealthScale>
+      <baseHungerRate>0.34</baseHungerRate>
+      <petness>0.08</petness>
+      <herdAnimal>true</herdAnimal>
+      <mateMtbHours>32</mateMtbHours>
+      <gestationPeriodDays>11</gestationPeriodDays>
+      <lifeExpectancy>16</lifeExpectancy>
+      <leatherDef>Leather_Plain</leatherDef>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_MushroomBisonKind</defName>
+    <label>fungal bison</label>
+    <race>RC_MushroomBison</race>
+    <combatPower>65</combatPower>
+    <ecoSystemWeight>1.05</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <wildGroupSize>1~2</wildGroupSize>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.24</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.24</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.75</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.75</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.28</drawSize>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>RimCalamity/GlowingMushroom/MushroomBison</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.28</drawSize>
+          <color>(95,100,110)</color>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

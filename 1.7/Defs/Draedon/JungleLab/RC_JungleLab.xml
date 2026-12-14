@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="RC_LabFloorBase">
+    <defName>RC_JunglePlagueplate</defName>
+    <label>plagueplate flooring</label>
+    <description>Dense green alloy used in Draedon's containment wing.</description>
+    <color>(65,104,61)</color>
+    <renderPrecedence>373</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_JungleLabScorchedRock</defName>
+    <label>scorched limestone</label>
+    <description>A blast blackened the rock surrounding the breached laboratory.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <color>(84,77,68)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>353</renderPrecedence>
+    <pathCost>5</pathCost>
+    <fertility>0</fertility>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li></affordances>
+  </TerrainDef>
+
+  <ThingDef ParentName="RC_LabFixtureBase" Name="RC_JungleVatBase" Abstract="True">
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Lab/ContainmentVat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleVatBase">
+    <defName>RC_JungleContainmentVat</defName>
+    <label>plague containment vat</label>
+    <description>Green fluid sits under reinforced glass. The pressure lines that once filled this vat lead toward the collapsed wing.</description>
+    <size>(4,3)</size>
+    <graphicData><drawSize>(4.5,4.5)</drawSize></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(107,202,54,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleVatBase">
+    <defName>RC_JungleSampleCapsule</defName>
+    <label>plague sample capsule</label>
+    <description>A sealed sample unit from the containment wing. The old controls have gone dark.</description>
+    <size>(2,2)</size>
+    <graphicData><drawSize>(2.28,2.28)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDetailBase">
+    <defName>RC_JungleLabLight</defName>
+    <label>green lab guide light</label>
+    <description>A green status lamp set into the lab flooring.</description>
+    <comps><li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(104,174,65,0)</glowColor></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_LabCacheBase">
+    <defName>RC_DraedonJungleArchive</defName>
+    <label>Draedon's jungle archive</label>
+    <description>The intact security chest holds the encrypted Jungle schematic and Draedon's plague nanomachine log.</description>
+    <graphicData>
+      <texPath>Things/SunkenSeaLab/LabSecurityChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <comps><li Class="CompProperties_EmptyStateGraphic"><graphicData>
+      <texPath>Things/SunkenSeaLab/LabSecurityChestOpen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_SchematicJungle</defName>
+    <label>encrypted schematic (jungle)</label>
+    <description>An encrypted schematic from Draedon's jungle laboratory. Decrypt it at a powered codebreaker with a long-range sensor array and 95 Draedon power cells. The schematic can be read again after decryption.</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/Lab/Schematic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(185,226,135)</color>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <comps>
+      <li Class="RimCalamity.CompProperties_LabDocument">
+        <title>Encrypted schematic: Jungle</title>
+        <text>The jungle archive requires a powered codebreaker fitted with the long-range sensor array and loaded with 95 Draedon power cells.</text>
+      </li>
+      <li Class="RimCalamity.CompProperties_EncryptedDraedonSchematic"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_PlagueNanomachineLog</defName>
+    <label>plague nanomachine log</label>
+    <description>Draedon's record of the experiments conducted in the jungle laboratory. It can be read repeatedly.</description>
+    <graphicData>
+      <texPath>RimCalamity/DraedonLab/PlagueNanomachineLog</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="RimCalamity.CompProperties_LabDocument">
+        <title>Plague nanomachine log</title>
+        <text>Draedon's observations of the jungle, his nanomachines, and the modified Queen Bee that became the center of his experiments.</text>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonTalk>和老人交谈</RC_DungeonTalk>
+  <RC_DungeonOldManTitle>老人</RC_DungeonOldManTitle>
+  <RC_DungeonAcceptCurse>诅咒（挑战骷髅王）</RC_DungeonAcceptCurse>
+  <RC_DungeonDeclineCurse>离开</RC_DungeonDeclineCurse>
+  <RC_DungeonOldManSpeech>「我守着这扇门已经太久了，想进地牢，先替我打破诅咒吧，」\n\n接受后，骷髅王将在 5 秒后出现</RC_DungeonOldManSpeech>
+  <RC_DungeonCursePending>骷髅王将在五秒后出现</RC_DungeonCursePending>
+  <RC_DungeonCurseRetry>诅咒暂时平息了，回到老人身边可以再次挑战</RC_DungeonCurseRetry>
+  <RC_DungeonCurseAwoke>骷髅王已苏醒</RC_DungeonCurseAwoke>
+  <RC_DungeonCurseFight>两只巨大的骨手从黑暗中伸出，避开交替袭来的掌击，留神骷髅头的旋转冲锋</RC_DungeonCurseFight>
+  <RC_DungeonCurseBroken>地牢的诅咒已解除</RC_DungeonCurseBroken>
+  <RC_DungeonCurseOpen>通往地牢的大门开启了</RC_DungeonCurseOpen>
+  <RC_DungeonOldManThanks>「多谢你，地牢的大门已经打开」</RC_DungeonOldManThanks>
+  <RC_DungeonSealIntact>骷髅王的诅咒保护着地牢</RC_DungeonSealIntact>
+  <RC_SkeletronHover>盘旋</RC_SkeletronHover>
+  <RC_SkeletronRetreat>拉开距离</RC_SkeletronRetreat>
+  <RC_SkeletronSkullVolley>骷髅散射</RC_SkeletronSkullVolley>
+  <RC_SkeletronSpin>旋转追击</RC_SkeletronSpin>
+  <RC_SkeletronDollNeedColonist>把娃娃放在地上，让这张地图上的殖民者使用</RC_SkeletronDollNeedColonist>
+  <RC_SkeletronDollLocked>需要先在地牢击败骷髅王，并阅读《骷髅王》传颂之物</RC_SkeletronDollLocked>
+  <RC_SkeletronDollOccupied>骷髅王已经在这张地图上了</RC_SkeletronDollOccupied>
+  <RC_SkeletronDollNoSpace>附近没有足够的空间让骷髅王现身</RC_SkeletronDollNoSpace>
+  <RC_SkeletronRematchAwoke>骷髅王再现</RC_SkeletronRematchAwoke>
+  <RC_SkeletronRematchFight>骷髅王循声而来</RC_SkeletronRematchFight>
+</LanguageData>

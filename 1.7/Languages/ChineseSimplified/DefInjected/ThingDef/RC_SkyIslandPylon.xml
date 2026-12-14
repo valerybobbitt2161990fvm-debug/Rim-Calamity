@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SkyIslandPylon.label>空岛晶塔</RC_SkyIslandPylon.label>
+  <RC_SkyIslandPylon.description>连通殖民地与浮空岛屿的晶塔，每次开启时，房屋空岛和天湖空岛各占 35%，嘉登空岛占 30%</RC_SkyIslandPylon.description>
+  <RC_SkyIslandExit.label>返程晶塔</RC_SkyIslandExit.label>
+  <RC_SkyIslandExit.description>返程后空岛连接仍会保留</RC_SkyIslandExit.description>
+</LanguageData>

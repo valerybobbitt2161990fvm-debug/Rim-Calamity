@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_PerforatorHive.label>血肉宿主</RC_PerforatorHive.label>
+  <RC_PerforatorHive.description>会向四周抛出黄色灵液团并留下持续3秒的灵液滩，普通难度仅在50%与25%血量各释放一只小型护卫且灵液弹幕不附加破甲灵液；复仇难度在75%/50%/25%依次释放小、中、大型护卫，弹幕附加破甲灵液，且任意护卫在场时宿主所受伤害减少90%；死亡难度护卫移速提高且大型护卫会间歇性主动突袭</RC_PerforatorHive.description>
+  <RC_PerforatorIchorGlob.label>灵液团</RC_PerforatorIchorGlob.label>
+  <RC_PerforatorIchorPool.label>灵液滩</RC_PerforatorIchorPool.label>
+  <RC_PerforatorWorm.label>血肉寄生者</RC_PerforatorWorm.label>
+  <RC_PerforatorWormPart.label>血肉寄生者体节</RC_PerforatorWormPart.label>
+  <HORG_Tale_PerforatorHive.label>血肉宿主</HORG_Tale_PerforatorHive.label>
+  <HORG_Tale_PerforatorHive.description>血肉宿主的传颂之物</HORG_Tale_PerforatorHive.description>
+</LanguageData>

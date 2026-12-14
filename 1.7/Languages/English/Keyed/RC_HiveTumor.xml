@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_HiveTumor_OtherBoss>A boss is already arriving or active on this map.</RC_HiveTumor_OtherBoss>
+  <RC_HiveTumor_NeedColonist>Choose a colonist on this map to rupture it.</RC_HiveTumor_NeedColonist>
+  <RC_HiveTumor_NeedViolent>This colonist is incapable of violence.</RC_HiveTumor_NeedViolent>
+  <RC_HiveTumor_AlertTitle>The Hive Mind has awoken</RC_HiveTumor_AlertTitle>
+  <RC_HiveTumor_AlertText>The tumor split open and a dull pulse rippled outward. The Hive Mind has awoken.</RC_HiveTumor_AlertText>
+  <RC_HiveTumor_CloseBlocked>The passage cannot be closed while a boss is arriving or active on this map.</RC_HiveTumor_CloseBlocked>
+  <RC_PerforatorCyst_AlertTitle>The Perforator Hive has awoken</RC_PerforatorCyst_AlertTitle>
+  <RC_PerforatorCyst_AlertText>The cyst tore open and the ground began to pulse. The Perforator Hive has awoken.</RC_PerforatorCyst_AlertText>
+</LanguageData>

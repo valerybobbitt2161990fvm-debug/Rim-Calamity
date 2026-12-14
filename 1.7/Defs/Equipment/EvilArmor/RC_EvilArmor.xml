@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_EvilArmorBase" ParentName="ApparelNoQualityBase" Abstract="True">
+    <smeltable>false</smeltable>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>1</Mass>
+      <MarketValue>1</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>false</useWornGraphicMask>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilHelmetBase" ParentName="RC_EvilArmorBase" Abstract="True">
+    <thingCategories><li>ArmorHeadgear</li></thingCategories>
+    <statBases>
+      <WorkToMake>3200</WorkToMake>
+      <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <parentTagDef>ApparelHead</parentTagDef>
+      <bodyPartGroups><li>UpperHead</li></bodyPartGroups>
+      <layers><li>Overhead</li></layers>
+      <renderSkipFlags><li>Hair</li></renderSkipFlags>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilScalemailBase" ParentName="RC_EvilArmorBase" Abstract="True">
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>5000</WorkToMake>
+      <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.40</ArmorRating_Heat>
+      <Insulation_Cold>16</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Arms</li><li>Hands</li></bodyPartGroups>
+      <layers><li>Shell</li></layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef Name="RC_EvilGreavesBase" ParentName="RC_EvilArmorBase" Abstract="True">
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>3000</WorkToMake>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <bodyPartGroups><li>Legs</li><li>Feet</li></bodyPartGroups>
+      <layers><li>OnSkin</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_CrimsonHelmet</defName>
+    <label>crimson helmet</label>
+    <description>An open-faced helm of layered crimson carapace, crowned with pale horns.\n\nEach crimson piece adds 3% attack damage. Wearing all three increases natural injury healing by 50% and leaves red bubbles while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Crimson/Item_Helmet</texPath></graphicData>
+    <statBases>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+    </statBases>
+    <costList><RC_CrimtaneOre>15</RC_CrimtaneOre><RC_TissueSample>15</RC_TissueSample></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Crimson/Helmet</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_BrainOfCthulhu</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_CrimsonScalemail</defName>
+    <label>crimson scalemail</label>
+    <description>A breastplate of overlapping crimson scales.\n\nEach crimson piece adds 3% attack damage. Wearing all three increases natural injury healing by 50% and leaves red bubbles while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Crimson/Item_Armor</texPath></graphicData>
+    <statBases>
+      <Insulation_Cold>18</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <costList><RC_CrimtaneOre>15</RC_CrimtaneOre><RC_TissueSample>15</RC_TissueSample></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Crimson/Armor</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_BrainOfCthulhu</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_CrimsonGreaves</defName>
+    <label>crimson greaves</label>
+    <description>Curved crimson plates that fit beneath the matching scalemail.\n\nEach crimson piece adds 3% attack damage. Wearing all three increases natural injury healing by 50% and leaves red bubbles while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Crimson/Item_Greaves</texPath></graphicData>
+    <statBases>
+      <Insulation_Cold>9</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <costList><RC_CrimtaneOre>15</RC_CrimtaneOre><RC_TissueSample>15</RC_TissueSample></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Crimson/Greaves</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_BrainOfCthulhu</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_ShadowHelmet</defName>
+    <label>shadow helmet</label>
+    <description>An open-faced helm with dark violet plates and swept points.\n\nWearing all three shadow pieces adds 3 cells per second to move speed, then multiplies it by 1.5. It adds 15 percentage points of melee dodge chance and leaves violet afterimages while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Shadow/Item_Helmet</texPath></graphicData>
+    <costList><RC_DemoniteOre>15</RC_DemoniteOre><RC_ShadowScale>15</RC_ShadowScale></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Shadow/Helmet</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_EaterOfWorlds</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_ShadowScalemail</defName>
+    <label>shadow scalemail</label>
+    <description>A dark breastplate fitted with overlapping angular scales.\n\nWearing all three shadow pieces adds 3 cells per second to move speed, then multiplies it by 1.5. It adds 15 percentage points of melee dodge chance and leaves violet afterimages while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Shadow/Item_Armor</texPath></graphicData>
+    <costList><RC_DemoniteOre>15</RC_DemoniteOre><RC_ShadowScale>15</RC_ShadowScale></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Shadow/Armor</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_EaterOfWorlds</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_ShadowGreaves</defName>
+    <label>shadow greaves</label>
+    <description>Angular violet plates that fit beneath the matching scalemail.\n\nWearing all three shadow pieces adds 3 cells per second to move speed, then multiplies it by 1.5. It adds 15 percentage points of melee dodge chance and leaves violet afterimages while moving.</description>
+    <graphicData><texPath>RimCalamity/EvilArmor/Shadow/Item_Greaves</texPath></graphicData>
+    <costList><RC_DemoniteOre>15</RC_DemoniteOre><RC_ShadowScale>15</RC_ShadowScale></costList>
+    <apparel><wornGraphicPath>RimCalamity/EvilArmor/Shadow/Greaves</wornGraphicPath></apparel>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_EaterOfWorlds</researchPrerequisite>
+    </recipeMaker>
+  </ThingDef>
+</Defs>

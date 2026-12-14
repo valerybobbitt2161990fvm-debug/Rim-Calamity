@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_JunglePylon_Enter>进入热带雨林</RC_JunglePylon_Enter>
+  <RC_JunglePylon_Entering>正在进入热带雨林</RC_JunglePylon_Entering>
+  <RC_JunglePylon_Open>晶塔已连通热带雨林，选中殖民者并右键晶塔即可通行</RC_JunglePylon_Open>
+  <RC_JunglePylon_Connect>激活丛林晶塔</RC_JunglePylon_Connect>
+  <RC_JunglePylon_ConnectDesc>连接一处未被占用的热带雨林地块，连通后，选中殖民者并右键晶塔即可通行</RC_JunglePylon_ConnectDesc>
+  <RC_JunglePylon_NoDestination>世界地表没有可连接的热带雨林地块</RC_JunglePylon_NoDestination>
+</LanguageData>

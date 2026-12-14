@@ -1,0 +1,919 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Defs>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>RC_BreakerBlade</defName>
+    <label>breaker blade</label>
+    <description>A massive blade that deals 2.5 times direct melee damage to targets above 90% health. Dropped by the Wall of Flesh.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Melee</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/BreakerBlade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.250000,0.416667)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+    </statBases>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <cooldownTime>2.2</cooldownTime>
+        <armorPenetration>0.28</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>RC_Carnage</defName>
+    <label>carnage</label>
+    <description>Direct hits cause brief heavy bleeding. Killing a hostile pawn releases six blood projectiles; hits heal 7.5% of their damage, at most 1 ordinary wound severity per projectile.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Melee</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/Carnage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.250,0.833)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+    </statBases>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>23</power>
+        <cooldownTime>1.55</cooldownTime>
+        <armorPenetration>0.28</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_Pwnhammer</defName>
+    <label>pwnhammer</label>
+    <description>A heavy gilded hammer awarded by the Wall of Flesh. Increases mining speed by 15% while equipped.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Melee</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/Pwnhammer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.250000,0.416667)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+    </statBases>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>20</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>0.28</armorPenetration>
+      </li>
+    </tools>
+    <equippedStatOffsets>
+      <MiningSpeed>0.15</MiningSpeed>
+    </equippedStatOffsets>
+  </ThingDef>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_ClockworkAssaultRifle</defName>
+    <label>clockwork assault rifle</label>
+    <description>A clockwork rifle firing precise three-round bursts.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Ranged</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/ClockworkAssaultRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.600,0.533)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_ClockworkBullet</defaultProjectile>
+        <range>28</range>
+        <warmupTime>0.5</warmupTime>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <muzzleFlashScale>0.4</muzzleFlashScale>
+        <soundCast>Shot_AssaultRifle</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_LaserRifle</defName>
+    <label>laser rifle</label>
+    <description>A magic rifle firing red bolts that pierce up to three enemies.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Magic</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/LaserRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.600,0.800)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_WallLaser</defaultProjectile>
+        <range>26</range>
+        <warmupTime>0.35</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <muzzleFlashScale>0.4</muzzleFlashScale>
+        <soundCast>Shot_AssaultRifle</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_Meowthrower</defName>
+    <label>meowthrower</label>
+    <description>A short-range pink and blue flame sprayer. Each third shot sends a homing cat projectile.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Ranged</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/Meowthrower</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.600,0.800)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.7</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <verbClass>RimCalamity.Verb_Meowthrower</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_MeowFlame</defaultProjectile>
+        <range>12</range>
+        <warmupTime>0.25</warmupTime>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <muzzleFlashScale>0.4</muzzleFlashScale>
+        <soundCast>Shot_AssaultRifle</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_BlastBarrel</defName>
+    <label>blast barrel</label>
+    <description>Throws a rolling barrel through enemies. It bursts into eight burning fragments on hitting a wall or reaching its range.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Rogue</damageClass>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/BlastBarrel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_WallBarrel</defaultProjectile>
+        <range>19</range>
+        <warmupTime>0.55</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <muzzleFlashScale>0.4</muzzleFlashScale>
+        <soundCast>Shot_AssaultRifle</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_Firecracker</defName>
+    <label>firecracker</label>
+    <description>Marks struck enemies for five seconds. The next successful minion or sentry hit consumes the mark and causes an explosion for 2.75 times that attack damage. Explosions do not hurt allies or retrigger summon effects.</description>
+    <techLevel>Neolithic</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/Firecracker</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700000,0.700000)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>.7</Mass>
+      <MarketValue>800</MarketValue>
+      <WorkToMake>3600</WorkToMake>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+      <RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>RimCalamity.Framework.Whips.Verb_Whip</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_FirecrackerDamage</defaultProjectile>
+        <range>8.5</range>
+        <warmupTime>.25</warmupTime>
+        <requireLineOfSight>true</requireLineOfSight>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <modExtensions>
+      <li Class="RimCalamity.SummonerWhipSettings">
+        <swingDef>RC_FirecrackerSwing</swingDef>
+        <damageFactorStat>RC_WhipDamageFactor</damageFactorStat>
+        <damageDef>Cut</damageDef>
+        <swingTicks>38</swingTicks>
+        <windupEnd>0.16</windupEnd>
+        <crackTime>0.48</crackTime>
+        <recoilStart>0.74</recoilStart>
+        <gripForward>0.12</gripForward>
+        <gripSide>0.10</gripSide>
+        <handleLength>0.42</handleLength>
+        <handleWidth>0.15</handleWidth>
+        <heldGraphic>
+          <texPath>RimCalamity/WallOfFlesh/Loot/Firecracker</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(0.780000,0.780000)</drawSize>
+        </heldGraphic>
+        <handPullback>0.08</handPullback>
+        <handThrust>0.04</handThrust>
+        <trailOpacity>0.10</trailOpacity>
+        <impactFlashTicks>4</impactFlashTicks>
+        <meleeBodyLunge>true</meleeBodyLunge>
+        <releaseSound>Pawn_Melee_Punch_Miss</releaseSound>
+        <hitSound>MeleeHit_Wood</hitSound>
+        <cordWidth>0.075</cordWidth>
+        <thornEvery>0</thornEvery>
+        <sweepAngle>108</sweepAngle>
+        <hitRadius>.4</hitRadius>
+        <secondaryDamageFactor>0.9</secondaryDamageFactor>
+        <rangeFactorStat>RC_WhipRangeFactor</rangeFactorStat>
+        <speedFactorStat>RC_WhipSpeedFactor</speedFactorStat>
+        <segmentStyle>0</segmentStyle>
+        <segmentSpacing>.32</segmentSpacing>
+        <tagDamage>0</tagDamage>
+        <cordColor>(0.75,0.12,0.06)</cordColor>
+        <accentColor>(1,0.55,0.08)</accentColor>
+        <outlineColor>(0.12,0.10,0.08)</outlineColor>
+        <explosiveMark>true</explosiveMark>
+        <meteorDamageFactor>2.75</meteorDamageFactor>
+        <meteorRadius>1.5</meteorRadius>
+      </li>
+    </modExtensions>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+    <recipeMaker IsNull="True"/>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_FirecrackerSwing</defName>
+    <label>firecracker lash</label>
+    <thingClass>RimCalamity.SummonerWhipSwing</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_BlackHawkRemote</defName>
+    <label>black hawk remote</label>
+    <description>Summons a miniature gunship occupying one minion slot. It stays after changing weapons; damage is reduced by 75% when the owner does not hold a whip.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Summon</damageClass>
+      </li>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_BlackHawkMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/BlackHawkRemote</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <MarketValue>800</MarketValue>
+    </statBases>
+    <tools>
+      <li>
+        <label>case</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>3</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_BlackHawkMinion</defName>
+    <label>black hawk gunship</label>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/BlackHawkMinion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.150,0.767)</drawSize>
+    </graphicData>
+    <thingClass>RimCalamity.SummonedCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <modExtensions>
+      <li Class="RimCalamity.CompanionSettings">
+        <kind>Hawk</kind>
+        <projectile>RC_BlackHawkBullet</projectile>
+        <damageDef>Bullet</damageDef>
+        <damage>10</damage>
+        <armorPenetration>0.18</armorPenetration>
+        <attackCooldownTicks>30</attackCooldownTicks>
+        <warmupTicks>6</warmupTicks>
+        <speed>6</speed>
+        <fireRange>17</fireRange>
+        <preferredRange>10</preferredRange>
+        <controlRange>24</controlRange>
+        <autoAcquireRange>16</autoAcquireRange>
+        <recallRange>29</recallRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ClockworkBullet</defName>
+    <label>ClockworkBullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_FirecrackerDamage</defName>
+    <label>FirecrackerDamage</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>35</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WallLaser</defName>
+    <label>WallLaser</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(.6,.22)</drawSize>
+      <color>(1,0.18,0.15)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>44</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Bolt</kind>
+        <range>26</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>3</maxHits>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_MeowFlame</defName>
+    <label>MeowFlame</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(.6,.4)</drawSize>
+      <color>(0.55,0.8,1)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>24</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Bolt</kind>
+        <range>26</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>3</maxHits>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_MeowCreature</defName>
+    <label>MeowCreature</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/MeowCreature</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.350)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>20</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Bolt</kind>
+        <range>26</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>1</maxHits>
+        <homingDegrees>4</homingDegrees>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WallBarrel</defName>
+    <label>WallBarrel</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/BlastBarrel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>12</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Barrel</kind>
+        <range>19</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>32</maxHits>
+        <shatterProjectile>RC_BarrelShard</shatterProjectile>
+        <shatterCount>8</shatterCount>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BarrelShard</defName>
+    <label>BarrelShard</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(.3,.15)</drawSize>
+      <color>(1,0.4,0.1)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>21</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Bolt</kind>
+        <range>26</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>1</maxHits>
+        <affliction>RC_WallHellfire</affliction>
+        <effectTicks>180</effectTicks>
+        <effectDamage>1</effectDamage>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_CarnageBlood</defName>
+    <label>CarnageBlood</label>
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(.35,.18)</drawSize>
+      <color>(0.8,0.08,0.13)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>20</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssShotSettings">
+        <kind>Bolt</kind>
+        <range>26</range>
+        <durationTicks>150</durationTicks>
+        <maxHits>1</maxHits>
+        <homingDegrees>3</homingDegrees>
+        <healFraction>0.075</healFraction>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BlackHawkBullet</defName>
+    <label>BlackHawkBullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>45</speed>
+    </projectile>
+    <thingClass>RimCalamity.SummonProjectile</thingClass>
+    <modExtensions>
+      <li Class="RimCalamity.SummonShotSettings">
+        <damage>10</damage>
+        <armorPenetration>0.18</armorPenetration>
+        <range>21</range>
+        <width>0.08</width>
+        <length>0.25</length>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_WarriorEmblem</defName>
+    <label>Warrior emblem</label>
+    <description>Increases melee damage by 15%. Dropped by the Wall of Flesh.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/WarriorEmblem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.692)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.WallEmblemSettings">
+        <damageClass>Melee</damageClass>
+        <bonus>0.15</bonus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_RangerEmblem</defName>
+    <label>Ranger emblem</label>
+    <description>Increases ranged damage by 15%. Dropped by the Wall of Flesh.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/RangerEmblem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.WallEmblemSettings">
+        <damageClass>Ranged</damageClass>
+        <bonus>0.15</bonus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_SorcererEmblem</defName>
+    <label>Sorcerer emblem</label>
+    <description>Increases magic damage by 15%. Dropped by the Wall of Flesh.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/SorcererEmblem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <modExtensions>
+      <li Class="RimCalamity.WallEmblemSettings">
+        <damageClass>Magic</damageClass>
+        <bonus>0.15</bonus>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_SummonerEmblem</defName>
+    <label>Summoner emblem</label>
+    <description>Increases summon and whip damage by 15%. Dropped by the Wall of Flesh.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/SummonerEmblem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700,0.640)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>700</MarketValue>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>RC_Accessory</li>
+      </layers>
+    </apparel>
+    <equippedStatOffsets>
+      <RC_SummonDamageFactor>0.15</RC_SummonDamageFactor>
+      <RC_WhipDamageFactor>0.15</RC_WhipDamageFactor>
+    </equippedStatOffsets>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DemonHeart</defName>
+    <label>demon heart</label>
+    <description>Permanently grants one additional RC accessory slot to the user. The heart is not consumed on use. Each colonist may benefit once.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/DemonHeart</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.700000,0.700000)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <MarketValue>900</MarketValue>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <stackLimit>10</stackLimit>
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Artifacts</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseArtifact</useJob>
+        <useLabel>Use demon heart</useLabel>
+        <useDuration>60</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="RimCalamity.CompProperties_DemonHeart"/>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_WallOfFleshRelic</defName>
+    <label>Wall of Flesh relic</label>
+    <description>An openwork golden Wall of Flesh memorial above a gilded pedestal. Can be installed or uninstalled.</description>
+    <graphicData>
+      <texPath>RimCalamity/WallOfFlesh/Loot/WallOfFleshRelic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.833333,1.250000)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_DemonHeartCapacity</defName>
+    <label>demon heart: extra accessory slot</label>
+    <description>RC accessory capacity is permanently increased by one.</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_CarnageBleeding</defName>
+    <label>heavy bleeding</label>
+    <description>Brief bleeding caused by Carnage.</description>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <hediffClass>RimCalamity.Hediff_WallWound</hediffClass>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_WallHellfire</defName>
+    <label>hellfire</label>
+    <description>Brief burning from barrel fragments.</description>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <hediffClass>RimCalamity.Hediff_WallWound</hediffClass>
+  </HediffDef>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_WallOfFleshEquipment</defName>
+    <drops>
+      <li>
+        <item>RC_Pwnhammer</item>
+      </li>
+      <li>
+        <item>RC_DemonHeart</item>
+      </li>
+      <li>
+        <item>RC_WallOfFleshRelic</item>
+        <minDifficulty>Revengeance</minDifficulty>
+      </li>
+      <li>
+        <choices>
+          <li>RC_BreakerBlade</li>
+          <li>RC_ClockworkAssaultRifle</li>
+          <li>RC_LaserRifle</li>
+          <li>RC_Firecracker</li>
+          <li>RC_Meowthrower</li>
+          <li>RC_BlackHawkRemote</li>
+          <li>RC_BlastBarrel</li>
+          <li>RC_Carnage</li>
+        </choices>
+      </li>
+      <li>
+        <choices>
+          <li>RC_WarriorEmblem</li>
+          <li>RC_RangerEmblem</li>
+          <li>RC_SummonerEmblem</li>
+        </choices>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

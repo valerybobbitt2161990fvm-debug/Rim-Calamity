@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_UrchinPoison.label>海胆剧毒</RC_UrchinPoison.label>
+  <RC_UrchinPoison.description>硫磺海海胆毒刺注入的剧毒，无视毒抗持续造成酸蚀灼伤</RC_UrchinPoison.description>
+
+  <RC_Irradiated.label>辐射</RC_Irradiated.label>
+  <RC_Irradiated.description>被硫磺酸毒辐射侵蚀，利器与钝器护甲各降低20%，移动速度降低15%</RC_Irradiated.description>
+</LanguageData>

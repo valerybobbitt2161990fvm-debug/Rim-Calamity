@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_Temple_GateSealed>The temple entrance is sealed.</RC_Temple_GateSealed>
+  <RC_Temple_ChestSealed>Temple chest sealed</RC_Temple_ChestSealed>
+  <RC_Temple_PlanteraRequired>Defeat Plantera first.</RC_Temple_PlanteraRequired>
+  <RC_Temple_KeyRequired>Requires one reachable Temple Key.</RC_Temple_KeyRequired>
+  <RC_Temple_Unlock>Unseal with a Temple Key</RC_Temple_Unlock>
+  <RC_Temple_Unreachable>Cannot reach or operate the gate.</RC_Temple_Unreachable>
+  <RC_Temple_Unlocked>The Temple Key dissolves into the seal. The temple entrance is now open.</RC_Temple_Unlocked>
+</LanguageData>

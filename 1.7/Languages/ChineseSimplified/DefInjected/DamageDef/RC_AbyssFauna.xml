@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssVenomDamage.label>深渊毒素伤害</RC_AbyssVenomDamage.label>
+  <RC_AbyssVenomDamage.deathMessage>{0}因深渊毒素造成的损伤死亡</RC_AbyssVenomDamage.deathMessage>
+</LanguageData>

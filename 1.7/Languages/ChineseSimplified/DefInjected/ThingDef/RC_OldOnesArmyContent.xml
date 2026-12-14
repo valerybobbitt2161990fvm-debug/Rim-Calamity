@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_FlameburstRod.label>爆炎魔杖</RC_FlameburstRod.label>
+  <RC_FlameburstRod.description>发射爆炎火球，对落点附近的敌人造成范围灼烧伤害，事件外需先完成一次旧日军团挑战；事件内每座消耗10点共享以太魔力，使用全场共享的4座上限，不占个人栏位，事件结束后收回</RC_FlameburstRod.description>
+  <RC_FlameburstTower.label>爆炎哨兵</RC_FlameburstTower.label>
+  <RC_FlameburstTower.description>发射爆炎火球，对落点附近的敌人造成范围灼烧伤害</RC_FlameburstTower.description>
+  <RC_BallistaRod.label>弩车魔杖</RC_BallistaRod.label>
+  <RC_BallistaRod.description>发射沿直线穿透至多三个敌人的弩箭，需先完成一次旧日军团挑战，事件内每座消耗10点共享以太魔力，使用全场共享的4座上限，不占个人栏位，事件结束后收回</RC_BallistaRod.description>
+  <RC_BallistaTower.label>弩车哨兵</RC_BallistaTower.label>
+  <RC_BallistaTower.description>发射沿直线穿透至多三个敌人的弩箭</RC_BallistaTower.description>
+  <RC_ExplosiveTrapRod.label>爆炸机关魔杖</RC_ExplosiveTrapRod.label>
+  <RC_ExplosiveTrapRod.description>敌人靠近时触发，对周围敌人造成范围伤害，然后重新装填，事件外需先完成一次旧日军团挑战；事件内每座消耗10点共享以太魔力，使用全场共享的4座上限，不占个人栏位，事件结束后收回</RC_ExplosiveTrapRod.description>
+  <RC_ExplosiveTrapTower.label>爆炸机关哨兵</RC_ExplosiveTrapTower.label>
+  <RC_ExplosiveTrapTower.description>敌人靠近时触发，对周围敌人造成范围伤害</RC_ExplosiveTrapTower.description>
+  <RC_LightningAuraRod.label>闪电光环魔杖</RC_LightningAuraRod.label>
+  <RC_LightningAuraRod.description>周期性电击周围范围内的敌人，事件外需先完成一次旧日军团挑战，事件内每座消耗10点共享以太魔力，使用全场共享的4座上限，事件结束后收回</RC_LightningAuraRod.description>
+  <RC_LightningAuraTower.label>闪电光环哨兵</RC_LightningAuraTower.label>
+  <RC_LightningAuraTower.description>周期性电击周围范围内的敌人，选中后可以收回</RC_LightningAuraTower.description>
+  <RC_WarTable.label>战争桌</RC_WarTable.label>
+  <RC_WarTable.description>完成旧日军团挑战后获得的战争桌，安装后选中殖民者，右键使用以获取或取消“战争策略”</RC_WarTable.description>
+  <RC_ApprenticeScarf.label>学徒围巾</RC_ApprenticeScarf.label>
+  <RC_ApprenticeScarf.description>增加1个哨兵栏位与10%召唤伤害</RC_ApprenticeScarf.description>
+  <RC_SquireShield.label>侍卫护盾</RC_SquireShield.label>
+  <RC_SquireShield.description>增加1个哨兵栏位与10%召唤伤害</RC_SquireShield.description>
+</LanguageData>

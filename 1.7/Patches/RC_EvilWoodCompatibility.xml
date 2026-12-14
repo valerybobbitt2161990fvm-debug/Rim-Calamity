@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="TorchBase" or defName="TorchWallLamp" or defName="WoodFiredGenerator" or defName="FueledSmithy" or defName="FueledStove" or defName="Campfire" or defName="PassiveCooler"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter/thingDefs[li="WoodLog"]</xpath>
+    <value><li>RC_Ebonwood</li><li>RC_Shadewood</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_ChemfuelFromWood" or @Name="SurgeryInstallWoodenPartBase"]/ingredients/li/filter/thingDefs[li="WoodLog"] | Defs/RecipeDef[defName="Make_ChemfuelFromWood" or @Name="SurgeryInstallWoodenPartBase"]/fixedIngredientFilter/thingDefs[li="WoodLog"]</xpath>
+    <value><li>RC_Ebonwood</li><li>RC_Shadewood</li></value>
+  </Operation>
+</Patch>

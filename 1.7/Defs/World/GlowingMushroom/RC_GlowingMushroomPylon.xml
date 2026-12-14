@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>RC_GlowingMushroomSite</defName>
+    <label>glowing mushroom pylon site</label>
+    <description>A surface tract of glowing mushroom land linked to a pylon.</description>
+    <worldObjectClass>RimCalamity.MushroomPylonSite</worldObjectClass>
+    <mapGenerator>RC_GlowingMushroomMap</mapGenerator>
+    <texture>RimCalamity/GlowingMushroom/Pylon</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>RimCalamity/GlowingMushroom/Pylon</expandingIconTexture>
+    <expandingIconPriority>70</expandingIconPriority>
+    <canHaveFaction>false</canHaveFaction>
+    <validLaunchTarget>true</validLaunchTarget>
+    <comps><li Class="WorldObjectCompProperties_FormCaravan" /></comps>
+  </WorldObjectDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_GlowingMushroomPylon</defName>
+    <label>mushroom pylon</label>
+    <description>A portal that tunes to an unoccupied surface tile in the glowing mushroom biome. After the connection opens, send people and supplies in either direction. Closing discards the vacant expedition map and starts a 24-hour cooldown.</description>
+    <thingClass>RimCalamity.MushroomPylon</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Pylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.8,2.8)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>3200</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Mass>28</Mass>
+      <Beauty>6</Beauty>
+    </statBases>
+    <researchPrerequisites>
+      <li>HORG_Research_Awakening</li>
+    </researchPrerequisites>
+    <building>
+      <deconstructible>true</deconstructible>
+      <isTargetable>false</isTargetable>
+      <claimable>false</claimable>
+    </building>
+    <portal>
+      <pocketMapGenerator>RC_GlowingMushroomMap</pocketMapGenerator>
+      <pocketMapSize>120</pocketMapSize>
+      <exitDef>RC_GlowingMushroomPylonExit</exitDef>
+      <enteredLetterLabel>Into the glowing mushroom land</enteredLetterLabel>
+      <enteredLetterText>The pylon has connected to an unoccupied surface tile in the glowing mushroom biome. The return pylon leads directly back to your colony.</enteredLetterText>
+      <enteredLetterDef>NeutralEvent</enteredLetterDef>
+    </portal>
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(100,158,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_GlowingMushroomPylonExit</defName>
+    <label>return mushroom pylon</label>
+    <description>Returns the expedition and its supplies to the colony pylon. Leaving does not close the connection.</description>
+    <thingClass>RimCalamity.MushroomPylonExit</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Pylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.8,2.8)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <portal />
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(100,158,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

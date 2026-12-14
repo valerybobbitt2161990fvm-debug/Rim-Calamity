@@ -1,0 +1,22 @@
+# Build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Local backups and temporary files
+备份/
+_tmp_*
+*.bak
+*.bak-*
+*.bak.*
+*.live-old-*
+*.pdb
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

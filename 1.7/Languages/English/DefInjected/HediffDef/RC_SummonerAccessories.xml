@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SpiritGlyphMight.label>spirit blessing: might</RC_SpiritGlyphMight.label>
+  <RC_SpiritGlyphMight.description>Whip and minion damage is increased by 10%.</RC_SpiritGlyphMight.description>
+  <RC_SpiritGlyphWard.label>spirit blessing: ward</RC_SpiritGlyphWard.label>
+  <RC_SpiritGlyphWard.description>Sharp, blunt and heat armor are each increased by 4 percentage points.</RC_SpiritGlyphWard.description>
+  <RC_SpiritGlyphRenewal.label>spirit blessing: renewal</RC_SpiritGlyphRenewal.label>
+  <RC_SpiritGlyphRenewal.description>Heals 0.5 ordinary wound severity per second. Does not restore missing parts or heal permanent wounds.</RC_SpiritGlyphRenewal.description>
+</LanguageData>

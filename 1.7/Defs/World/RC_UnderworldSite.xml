@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef ParentName="Biome_Underground">
+    <defName>RC_UnderworldBiome</defName>
+    <label>the Underworld</label>
+    <description>Hot ash plains, lava lakes and buried cities stretch beneath the surface. The Brimstone Crag and an abandoned laboratory lie at opposite ends.</description>
+    <generatesNaturally>false</generatesNaturally>
+    <animalDensity>0</animalDensity>
+    <plantDensity>0</plantDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <constantOutdoorTemperature>30</constantOutdoorTemperature>
+    <diseases Inherit="False" />
+  </BiomeDef>
+  <WorldObjectDef ParentName="Site">
+    <defName>RC_UnderworldSite</defName>
+    <label>the Underworld</label>
+    <description>A passage reaches a vast volcanic cavern deep beneath the surface. Ashen ruins stand between the Brimstone Crag and an abandoned bio-center.</description>
+    <worldObjectClass>RimCalamity.UnderworldSite</worldObjectClass>
+    <mapGenerator>RC_UnderworldMapGenerator</mapGenerator>
+    <overrideMapSize>(320,1,140)</overrideMapSize>
+    <texture>RimCalamity/Underworld/HellExpress</texture>
+    <expandingIconTexture>RimCalamity/Underworld/HellExpress</expandingIconTexture>
+    <comps Inherit="False">
+      <li Class="WorldObjectCompProperties_FormCaravan" />
+      <li Class="WorldObjectCompProperties_EnterCooldown" />
+      <li Class="WorldObjectCompProperties_TimedDetectionRaids" />
+    </comps>
+  </WorldObjectDef>
+  <SitePartDef>
+    <defName>RC_UnderworldSitePart</defName>
+    <label>Underworld passage</label>
+    <description>A route into the hot caverns under the world.</description>
+    <workerClass>SitePartWorker</workerClass>
+    <siteTexture>RimCalamity/Underworld/HellExpress</siteTexture>
+    <expandingIconTexture>RimCalamity/Underworld/HellExpress</expandingIconTexture>
+    <minMapSize>(320,1,140)</minMapSize>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+  </SitePartDef>
+  <MapGeneratorDef>
+    <defName>RC_UnderworldMapGenerator</defName>
+    <label>the Underworld</label>
+    <isUnderground>true</isUnderground>
+    <disableShadows>true</disableShadows>
+    <disableCallAid>true</disableCallAid>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <defaultUnderGridTerrain>Gravel</defaultUnderGridTerrain>
+    <genSteps><li>RC_UnderworldGeneration</li></genSteps>
+    <customMapComponents><li>RimCalamity.UnderworldAtmosphere</li></customMapComponents>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>RC_UnderworldGeneration</defName>
+    <order>10000</order>
+    <genStep Class="RimCalamity.GenStep_UnderworldLayout" />
+  </GenStepDef>
+</Defs>
+

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>RC_PulseOrbFx</defName>
+    <shaderProgram>
+      <vertexShaderFileName>RC_PulseOrb.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>RC_PulseOrb.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>SrcAlpha</blendSrcFactor>
+      <blendDstFactor>OneMinusSrcAlpha</blendDstFactor>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>3062</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+</Defs>

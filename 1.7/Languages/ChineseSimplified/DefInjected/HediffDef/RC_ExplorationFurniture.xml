@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Sharpened.label>磨砺</RC_Sharpened.label>
+  <RC_Sharpened.description>持有近战武器的直接攻击增加12个百分点护甲穿透，不可叠加，右键已占领的利器站可取消</RC_Sharpened.description>
+  <RC_HeartLamp.label>生命灯庇护</RC_HeartLamp.label>
+  <RC_HeartLamp.description>附近的生命灯使自然伤口愈合加快20%，离开8格范围或视线被阻挡后消失，多盏生命灯不叠加</RC_HeartLamp.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HORG_Tale_Skeletron.label>骷髅王</HORG_Tale_Skeletron.label>
+  <HORG_Tale_Skeletron.description>记述地牢门前的老人，以及施咒于他的古老邪教</HORG_Tale_Skeletron.description>
+  <RC_SkeletronRelic.label>骷髅王圣物</RC_SkeletronRelic.label>
+  <RC_SkeletronRelic.description>一尊镀金雕像，刻着昔日封锁地牢大门的骷髅王</RC_SkeletronRelic.description>
+  <RC_BoneGlove.label>骨头手套</RC_BoneGlove.label>
+  <RC_BoneGlove.description>手背上绑着几片骷髅王的指骨，佩戴者挥击或开火时，会朝目标甩出一枚旋转的交叉骨，交叉骨撞墙反弹，击中一名敌人后还能继续飞向下一名</RC_BoneGlove.description>
+  <RC_BoneGloveProjectile.label>交叉骨</RC_BoneGloveProjectile.label>
+  <RC_SkeletronVoodooDoll.label>神秘巫毒娃娃</RC_SkeletronVoodooDoll.label>
+  <RC_SkeletronVoodooDoll.description>一个穿着旧紫袍的布偶，让殖民者在当前地图使用，召唤骷髅王再战</RC_SkeletronVoodooDoll.description>
+  <RC_SkeletronVoodooDoll.comps.CompUsable.useLabel>使用娃娃召唤骷髅王</RC_SkeletronVoodooDoll.comps.CompUsable.useLabel>
+</LanguageData>

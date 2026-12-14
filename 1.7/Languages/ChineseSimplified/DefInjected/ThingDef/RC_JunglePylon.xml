@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JunglePylon.label>丛林晶塔</RC_JunglePylon.label>
+  <RC_JunglePylon.description>将殖民地连接到一片热带雨林</RC_JunglePylon.description>
+  <RC_JunglePylon.portal.enteredLetterLabel>抵达热带雨林</RC_JunglePylon.portal.enteredLetterLabel>
+  <RC_JunglePylon.portal.enteredLetterText>晶塔已连通热带雨林，北面的林冠上方隐约可见一棵巨型红木</RC_JunglePylon.portal.enteredLetterText>
+  <RC_JunglePylonExit.label>丛林返程晶塔</RC_JunglePylonExit.label>
+  <RC_JunglePylonExit.description>让探索队员和物资返回殖民地，返回后仍保留连接</RC_JunglePylonExit.description>
+</LanguageData>

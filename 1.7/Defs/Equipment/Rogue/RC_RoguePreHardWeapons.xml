@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_RogueWeaponBase" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <smeltable>false</smeltable>
+    <generateCommonality>0</generateCommonality>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>130</MaxHitPoints>
+      <Mass>1.0</Mass>
+      <AccuracyTouch>0.86</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.72</AccuracyMedium>
+      <AccuracyLong>0.54</AccuracyLong>
+      <RangedWeapon_Cooldown>1.35</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Rogue</damageClass>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- 1. Wulfrum Knife -->
+  <ThingDef ParentName="RC_RogueWeaponBase">
+    <defName>RC_WulfrumKnife</defName>
+    <label>wulfrum knife</label>
+    <description>An inexhaustible early rogue throwing knife forged from wulfrum scrap. Throws a rapid three-knife burst.\n\nStealth strike: all three knives pierce one additional enemy and magnetically return 10% maximum rogue stealth per hit.</description>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/WulfrumKnife</texPath>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>2800</WorkToMake>
+      <MarketValue>120</MarketValue>
+      <Mass>0.8</Mass>
+      <RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_WulfrumMetalScrap>10</RC_WulfrumMetalScrap>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>2</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_WulfrumKnifeProjectile</defaultProjectile>
+        <warmupTime>0.55</warmupTime>
+        <range>20</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>Bow_Small</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>6</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_WulfrumKnifeProjectile</defName>
+    <label>wulfrum knife</label>
+    <thingClass>RimCalamity.WulfrumKnifeProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/WulfrumKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.72</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Arrow</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>28</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- 2. Urchin Stinger -->
+  <ThingDef ParentName="RC_RogueWeaponBase">
+    <defName>RC_UrchinStinger</defName>
+    <label>urchin stinger</label>
+    <description>A venomous spine harvested from Sulphurous Sea aquatic urchins. Throws a main stinger flanked by two weaker spread spines that poison targets for 3 seconds.\n\nStealth strike: throws a single concentrated stinger that inflicts 10 seconds of venom and detonates an irradiated acid blast in a 2.6-cell radius, weakening enemy armor and movement speed.</description>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/UrchinStinger</texPath>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>185</MarketValue>
+      <Mass>0.7</Mass>
+      <RangedWeapon_Cooldown>1.35</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_UrchinStingerProjectile</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>21</range>
+        <soundCast>Bow_Small</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>needle</label>
+        <capacities><li>Stab</li></capacities>
+        <power>7</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_UrchinStingerProjectile</defName>
+    <label>urchin stinger</label>
+    <thingClass>RimCalamity.UrchinStingerProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/UrchinStinger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Stab</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>25</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- 3. Contaminated Bile -->
+  <ThingDef ParentName="RC_RogueWeaponBase">
+    <defName>RC_ContaminatedBile</defName>
+    <label>contaminated bile</label>
+    <description>A volatile flask of corrosive Sulphurous Sea bile dropped by gnashers. Shatters on impact into a lingering toxic cloud that burns enemies and inflicts Irradiated for 3 seconds.\n\nStealth strike: expands the toxic cloud and erupts up to six seeking sulphuric acid bubbles at nearby foes.</description>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/ContaminatedBile</texPath>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>210</MarketValue>
+      <Mass>1.1</Mass>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_ContaminatedBileProjectile</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>19</range>
+        <soundCast>ThrowGrenade</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>flask</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>6</power>
+        <cooldownTime>1.9</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_ContaminatedBileProjectile</defName>
+    <label>contaminated bile flask</label>
+    <thingClass>RimCalamity.ContaminatedBileProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/ContaminatedBile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.70</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>17</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_ContaminatedBileCloud</defName>
+    <label>contaminated bile cloud</label>
+    <thingClass>RimCalamity.ContaminatedBileCloud</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>None</drawerType>
+    <selectable>false</selectable>
+    <useHitPoints>false</useHitPoints>
+    <altitudeLayer>Projectile</altitudeLayer>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BileAcidBubble</defName>
+    <label>sulphuric acid bubble</label>
+    <thingClass>RimCalamity.BileAcidBubbleProjectile</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.62,0.95,0.24,1)</color>
+      <drawSize>0.62</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>15</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- 4. Gilded Dagger -->
+  <ThingDef ParentName="RC_RogueWeaponBase">
+    <defName>RC_GildedDagger</defName>
+    <label>gilded dagger</label>
+    <description>A finely balanced golden throwing dagger. Automatically ricochets to one nearby unhit enemy after striking a target.\n\nStealth strike: deals heightened damage and chains up to four enemy hits via homing ricochets, with each bounce increasing damage by 10%.</description>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/GildedDagger</texPath>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>4200</WorkToMake>
+      <MarketValue>320</MarketValue>
+      <Mass>1.0</Mass>
+      <RangedWeapon_Cooldown>1.40</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Gold>20</Gold>
+      <Silver>100</Silver>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_GildedDaggerProjectile</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>22</range>
+        <soundCast>Bow_Small</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_GildedDaggerProjectile</defName>
+    <label>gilded dagger</label>
+    <thingClass>RimCalamity.GildedDaggerProjectile</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/RogueWeapons/GildedDagger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.78</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Cut</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>29</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- Debuffs for Urchin Stinger & Contaminated Bile -->
+  <HediffDef>
+    <defName>RC_UrchinPoison</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>urchin venom</label>
+    <description>Potent sulphurous sea urchin venom courses through the body, inflicting steady acid burns regardless of toxin resistance.</description>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180</disappearsAfterTicks>
+      </li>
+      <li Class="RimCalamity.HediffCompProperties_RogueAcidDot">
+        <tickInterval>30</tickInterval>
+        <burnDamage>1.3</burnDamage>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>RC_Irradiated</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>irradiated</label>
+    <description>Corrosive sulphurous radiation weakens armor and slows movement.</description>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>-0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>-0.20</ArmorRating_Blunt>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.15</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

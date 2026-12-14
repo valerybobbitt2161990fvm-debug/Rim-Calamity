@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_MushroomPylon_CannotSettle>This site is reserved for the pylon expedition.</RC_MushroomPylon_CannotSettle>
+  <RC_MushroomPylon_Enter>Enter glowing mushroom land</RC_MushroomPylon_Enter>
+  <RC_MushroomPylon_Entering>Entering glowing mushroom land</RC_MushroomPylon_Entering>
+  <RC_MushroomPylon_Return>Return to the colony</RC_MushroomPylon_Return>
+  <RC_MushroomPylon_Returning>Returning to the colony</RC_MushroomPylon_Returning>
+  <RC_MushroomPylon_Opening>Locating a surface site…</RC_MushroomPylon_Opening>
+  <RC_MushroomPylon_Open>The pylon is linked. Select colonists and right-click the pylon to send them through.</RC_MushroomPylon_Open>
+  <RC_MushroomPylon_Cooldown>Pylon recharging: {0} remaining.</RC_MushroomPylon_Cooldown>
+  <RC_MushroomPylon_Ready>Activate the pylon to open the connection.</RC_MushroomPylon_Ready>
+  <RC_MushroomPylon_Connect>Activate mushroom pylon</RC_MushroomPylon_Connect>
+  <RC_MushroomPylon_ConnectDesc>Link to an unoccupied glowing mushroom tile on the world surface. Once connected, select colonists and right-click the pylon to cross.</RC_MushroomPylon_ConnectDesc>
+  <RC_MushroomPylon_Locate>View destination tile</RC_MushroomPylon_Locate>
+  <RC_MushroomPylon_LocateDesc>Find this pylon’s destination on the world map.</RC_MushroomPylon_LocateDesc>
+  <RC_MushroomPylon_Close>Close pylon connection</RC_MushroomPylon_Close>
+  <RC_MushroomPylon_CloseDesc>Once the expedition has returned, close the connection and remove its map. The pylon recharges for 24 hours.</RC_MushroomPylon_CloseDesc>
+  <RC_MushroomPylon_CloseConfirm>Close the connection? Any supplies still at the destination will be lost. The pylon will recharge for 24 hours.</RC_MushroomPylon_CloseConfirm>
+  <RC_MushroomPylon_ColonyOnly>Activate the pylon in a player colony.</RC_MushroomPylon_ColonyOnly>
+  <RC_MushroomPylon_NoDestination>No unoccupied glowing mushroom tile is available on the world surface.</RC_MushroomPylon_NoDestination>
+  <RC_MushroomPylon_ConnectFailed>The pylon could not connect to the expedition site.</RC_MushroomPylon_ConnectFailed>
+  <RC_MushroomPylon_Busy>People or supplies are preparing to cross.</RC_MushroomPylon_Busy>
+  <RC_MushroomPylon_PawnsRemain>Bring back all expedition members, animals and protected people before closing.</RC_MushroomPylon_PawnsRemain>
+  <RC_MushroomPylon_Closed>The connection is closed. The pylon will recharge for 24 hours.</RC_MushroomPylon_Closed>
+  <RC_MushroomPylon_CloseFirst>Close the pylon connection before dismantling the building.</RC_MushroomPylon_CloseFirst>
+  <RC_MushroomPylon_EntranceMissing>The colony pylon is unavailable. Leave by forming a caravan.</RC_MushroomPylon_EntranceMissing>
+  <RC_EnterPortalOrganize>Organize transfer (pawns and cargo)...</RC_EnterPortalOrganize>
+</LanguageData>

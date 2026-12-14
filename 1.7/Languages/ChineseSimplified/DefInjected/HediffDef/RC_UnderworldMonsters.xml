@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BrimstoneFlames.label>硫火焚烧</RC_BrimstoneFlames.label>
+  <RC_BrimstoneFlames.description>持续造成灼烧伤害并略微减速，重复命中只刷新持续时间</RC_BrimstoneFlames.description>
+</LanguageData>

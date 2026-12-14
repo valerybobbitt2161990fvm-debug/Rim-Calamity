@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <!-- Blue slimes are no longer part of biome wildAnimals. RC_SlimeSurfacePopulation
+           keeps a fixed, capped pack population on temperate/tropical player maps. -->
+      <!-- These vanilla refuelable filters already consume WoodLog 1:1.
+           Never broaden chemfuel, nutrient, ammunition or mod-specific fuel filters. -->
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="TorchBase" or defName="TorchWallLamp" or defName="WoodFiredGenerator" or defName="FueledSmithy" or defName="FueledStove" or defName="Campfire" or defName="PassiveCooler"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter/thingDefs[li="WoodLog"]</xpath>
+        <value><li>RC_Gel</li></value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

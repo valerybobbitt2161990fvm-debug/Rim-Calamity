@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_AbyssWeaponBase" ParentName="BaseGunWithQuality" Abstract="True">
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/>
+    <recipeMaker IsNull="True"/><smeltable>false</smeltable><tradeability>None</tradeability><relicChance>0</relicChance>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>1.05</drawSize></graphicData>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Mass>1.5</Mass><AccuracyTouch>0.9</AccuracyTouch><AccuracyShort>0.87</AccuracyShort><AccuracyMedium>0.8</AccuracyMedium><AccuracyLong>0.68</AccuracyLong></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_Archerfish</defName><label>Archerfish</label>
+    <description>A living water gun. Each shot sends a narrow jet through up to two targets and a shorter, weaker water ring along the same direction. The jet causes two seconds of Riptide, dealing one point of internal damage per second.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Archerfish</texPath></graphicData>
+    <statBases><MarketValue>510</MarketValue><RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_ArcherfishWater</defaultProjectile><range>25</range><warmupTime>0.38</warmupTime><soundCast>Shot_Revolver</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Ranged</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_BallOFugu</defName><label>Ball O' Fugu</label>
+    <description>A venomous pufferfish flail. After a short wind-up it flies toward its target, then retracts on contact or at maximum reach. Retraction releases six small homing spines. The ball poisons for three seconds; the spines poison for two seconds and can pierce two targets. Poison refreshes instead of stacking. Only one ball can be extended per wielder. Uses melee damage bonuses.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/BallOFugu</texPath><drawSize>1.12</drawSize></graphicData>
+    <statBases><MarketValue>530</MarketValue><Mass>2.4</Mass><RangedWeapon_Cooldown>1.15</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>RimCalamity.Verb_AbyssFlail</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_BallOFuguHead</defaultProjectile><range>11</range><warmupTime>1.25</warmupTime><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Melee</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_BlackAnurian</defName><label>Black Anurian</label>
+    <description>This strange fish releases a gently curving violet bubble together with two smaller homing plankton. The three projectiles strike independently and stop at solid obstacles or projectile shields.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/BlackAnurian</texPath></graphicData>
+    <statBases><MarketValue>540</MarketValue><RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_BlackAnurianBubble</defaultProjectile><range>23</range><warmupTime>0.55</warmupTime><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Magic</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_Lionfish</defName><label>Lionfish</label>
+    <description>A thrown venomous fish that attaches to the target for four seconds. At most three fish can remain attached to one victim, each dealing 1.5 venom damage per second. An expired fish bursts harmlessly.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Lionfish</texPath></graphicData>
+    <statBases><MarketValue>520</MarketValue><RangedWeapon_Cooldown>1.15</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_LionfishShot</defaultProjectile><range>22</range><warmupTime>0.55</warmupTime><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Rogue</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponBase">
+    <defName>RC_DepthCrusher</defName><label>Depth Crusher</label>
+    <description>A heavy spinning blade that rebounds from targets and walls up to three times, losing a fifth of its impact damage each time. Wall rebounds release one seeking water bolt; its final break releases three. Water bolts inflict three seconds of Riptide. Uses melee damage bonuses.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/DepthCrusher</texPath><drawSize>1.12</drawSize></graphicData>
+    <statBases><MarketValue>470</MarketValue><Mass>2.6</Mass><RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>RC_DepthCrusherShot</defaultProjectile><range>21</range><warmupTime>0.85</warmupTime><soundCast>Bow_Small</soundCast><muzzleFlashScale>0</muzzleFlashScale><targetParams><canTargetLocations>true</canTargetLocations></targetParams></li></verbs>
+    <modExtensions><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Melee</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_HerringStaff</defName><label>Herring Staff</label>
+    <description>Summons a school of three herring that rushes enemies with a single coordinated strike. Each school occupies one minion slot. It remains after changing weapons. Without a whip equipped, its damage is reduced by 75%.</description>
+    <techLevel>Medieval</techLevel><generateCommonality>0</generateCommonality><smeltable>false</smeltable><tradeability>None</tradeability><relicChance>0</relicChance><recipeMaker IsNull="True"/>
+    <weaponTags Inherit="False"/><thingSetMakerTags Inherit="False"/>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/HerringStaff</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.95</drawSize></graphicData>
+    <statBases><MaxHitPoints>150</MaxHitPoints><Mass>0.9</Mass><MarketValue>550</MarketValue></statBases>
+    <tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>4</power><cooldownTime>2</cooldownTime></li></tools>
+    <modExtensions><li Class="RimCalamity.SummonStaffSettings"><minion>RC_HerringSchool</minion><summonCooldownTicks>60</summonCooldownTicks></li><li Class="RimCalamity.AbyssWeaponSettings"><damageClass>Summon</damageClass></li></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_HerringSchool</defName><label>herring school</label><description>Three herring moving as one school. Uses one minion slot and makes one damage calculation per rush.</description>
+    <thingClass>RimCalamity.SummonedHerringSchool</thingClass><category>Ethereal</category><altitudeLayer>Pawn</altitudeLayer><drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable><rotatable>true</rotatable>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/HerringMinion</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>0.65</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.SummonedMinionSettings"><damageDef>Bite</damageDef><damage>16</damage><armorPenetration>0.15</armorPenetration><attackCooldownTicks>80</attackCooldownTicks><controlRange>21</controlRange><autoAcquireRange>12</autoAcquireRange><recallRange>28</recallRange><contactRange>1</contactRange></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef Name="RC_AbyssWeaponShot" ParentName="BaseBullet" Abstract="True">
+    <thingClass>RimCalamity.AbyssWeaponProjectile</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>0.55</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_ArcherfishWater</defName><label>Archerfish water jet</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/ArcherfishWater</texPath><drawSize>(0.42,0.8)</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>11</damageAmountBase><armorPenetrationBase>0.13</armorPenetrationBase><speed>36</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Water</kind><maxHits>2</maxHits><range>25</range><affliction>RC_AbyssWeaponRiptide</affliction><effectTicks>120</effectTicks><durationTicks>90</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_ArcherfishRing</defName><label>Archerfish water ring</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/ArcherfishWater</texPath><drawSize>(1.3,0.6)</drawSize><color>(155,211,226)</color></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>5</damageAmountBase><armorPenetrationBase>0.08</armorPenetrationBase><speed>24</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Ring</kind><maxHits>2</maxHits><range>8</range><durationTicks>45</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_BallOFuguHead</defName><label>pufferfish flail head</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/BallOFuguHead</texPath><drawSize>0.78</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>19</damageAmountBase><armorPenetrationBase>0.2</armorPenetrationBase><speed>23</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Fugu</kind><range>11</range><affliction>RC_AbyssWeaponVenom</affliction><effectTicks>180</effectTicks><durationTicks>140</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_FuguSpike</defName><label>pufferfish spine</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/FuguSpike</texPath><drawSize>0.36</drawSize></graphicData>
+    <projectile><damageDef>Stab</damageDef><damageAmountBase>5</damageAmountBase><armorPenetrationBase>0.1</armorPenetrationBase><speed>18</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Spine</kind><maxHits>2</maxHits><range>13</range><homingDegrees>5</homingDegrees><affliction>RC_AbyssWeaponVenom</affliction><effectTicks>120</effectTicks><durationTicks>90</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_BlackAnurianBubble</defName><label>violet abyss bubble</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/BlackAnurianShot</texPath><drawSize>0.76</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>14</damageAmountBase><armorPenetrationBase>0.16</armorPenetrationBase><speed>18</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Bubble</kind><range>23</range><durationTicks>100</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_BlackAnurianPlankton</defName><label>homing plankton</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/BlackAnurianShot</texPath><drawSize>0.36</drawSize><color>(170,131,215)</color></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.12</armorPenetrationBase><speed>20</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Plankton</kind><range>22</range><homingDegrees>4</homingDegrees><durationTicks>100</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_LionfishShot</defName><label>thrown lionfish</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Lionfish</texPath><drawSize>0.68</drawSize></graphicData>
+    <projectile><damageDef>Stab</damageDef><damageAmountBase>14</damageAmountBase><armorPenetrationBase>0.18</armorPenetrationBase><speed>26</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Lionfish</kind><range>22</range><durationTicks>90</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_DepthCrusherShot</defName><label>spinning depth crusher</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/DepthCrusher</texPath><drawSize>0.9</drawSize></graphicData>
+    <projectile><damageDef>Cut</damageDef><damageAmountBase>24</damageAmountBase><armorPenetrationBase>0.22</armorPenetrationBase><speed>18</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>Crusher</kind><maxHits>4</maxHits><range>21</range><durationTicks>220</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssWeaponShot"><defName>RC_DepthCrusherWater</defName><label>seeking water energy</label>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/ArcherfishWater</texPath><drawSize>0.52</drawSize></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>7</damageAmountBase><armorPenetrationBase>0.1</armorPenetrationBase><speed>23</speed></projectile>
+    <modExtensions><li Class="RimCalamity.AbyssShotSettings"><kind>WaterEnergy</kind><range>15</range><homingDegrees>4</homingDegrees><affliction>RC_AbyssWeaponRiptide</affliction><effectTicks>180</effectTicks><durationTicks>90</durationTicks></li></modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_LionfishLatch</defName><label>attached lionfish</label><thingClass>RimCalamity.AbyssLionfishLatch</thingClass><category>Ethereal</category><altitudeLayer>Projectile</altitudeLayer><drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Lionfish</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.46</drawSize></graphicData>
+  </ThingDef>
+  <HediffDef><defName>RC_AbyssWeaponVenom</defName><label>pufferfish poison</label><description>A short poison that deals one point of internal damage each second. Another hit refreshes its duration rather than adding a new stack.</description><hediffClass>RimCalamity.Hediff_AbyssWeaponAffliction</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><stages><li><becomeVisible>true</becomeVisible></li></stages></HediffDef>
+  <HediffDef><defName>RC_AbyssWeaponRiptide</defName><label>Riptide</label><description>Lingering abyssal pressure deals one point of internal damage each second. Repeated hits refresh the duration.</description><hediffClass>RimCalamity.Hediff_AbyssWeaponAffliction</hediffClass><isBad>true</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><stages><li><becomeVisible>true</becomeVisible></li></stages></HediffDef>
+  <DamageDef><defName>RC_AbyssPressureDamage</defName><label>abyssal pressure</label><workerClass>DamageWorker_AddInjury</workerClass><hediff>RC_AbyssPressureInjury</hediff><externalViolence>false</externalViolence><hasForcefulImpact>false</hasForcefulImpact><makesBlood>false</makesBlood><canInterruptJobs>false</canInterruptJobs><makesAnimalsFlee>false</makesAnimalsFlee><ignoreShields>true</ignoreShields><deathMessage>{0} died from abyssal pressure.</deathMessage></DamageDef>
+  <HediffDef ParentName="InjuryBase"><defName>RC_AbyssPressureInjury</defName><label>pressure injury</label><labelNoun>pressure injury</labelNoun><description>Internal tissue damage caused by lingering abyssal pressure. It does not bleed.</description><displayWound>false</displayWound><tendable>false</tendable><injuryProps><painPerSeverity>0.004</painPerSeverity><bleedRate>0</bleedRate><canMerge>true</canMerge><destroyedLabel>Destroyed by pressure</destroyedLabel></injuryProps></HediffDef>
+</Defs>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_LabCacheBase" Abstract="True" ParentName="CrateBase">
+    <thingClass>RimCalamity.SunkenSeaLabCache</thingClass>
+    <rotatable>false</rotatable>
+    <fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>200</MaxHitPoints><Flammability>0</Flammability><Beauty>0</Beauty></statBases>
+    <building><claimable>false</claimable></building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_LabCacheBase">
+    <defName>RC_LabArchive</defName>
+    <label>嘉登实验室安全箱</label>
+    <description>保存蓝图或研究日志的密封资料箱</description>
+    <size>(1,1)</size>
+    <graphicData><texPath>Things/SunkenSeaLab/LabSecurityChest</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1,1)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <comps><li Class="CompProperties_EmptyStateGraphic"><graphicData><texPath>Things/SunkenSeaLab/LabSecurityChestOpen</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1,1)</drawSize><drawRotated>false</drawRotated></graphicData></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabCacheBase">
+    <defName>RC_LabSupplyCrate</defName>
+    <label>嘉登实验室补给箱</label>
+    <description>密封保存的实验室零件,可取出可疑镀层与神秘电路</description>
+    <size>(1,1)</size>
+    <graphicData><texPath>Things/Building/Ruins/AncientHermeticCrate</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(1,1)</drawSize><color>(0.78,0.80,0.90)</color></graphicData>
+    <comps><li Class="CompProperties_EmptyStateGraphic"><graphicData><texPath>Things/Building/Ruins/AncientHermeticCrateOpen</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(1,1)</drawSize><color>(0.78,0.80,0.90)</color></graphicData></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DubiousPlating</defName><label>可疑镀层</label>
+    <description>从嘉登实验室回收的加工甲片，轻薄的外壳内部含有陌生的复合层，是研究其设备与武器制造工艺的材料</description>
+    <graphicData><texPath>Things/SunkenSea/Lab/Plating</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit><tradeability>None</tradeability>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MaxHitPoints>80</MaxHitPoints><MarketValue>8</MarketValue><Mass>0.2</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_MysteriousCircuitry</defName><label>神秘电路</label>
+    <description>从嘉登实验室回收的微型电路，回路结构与常见工业元件不同</description>
+    <graphicData><texPath>Things/SunkenSea/Lab/Circuitry</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit><tradeability>None</tradeability>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <statBases><MaxHitPoints>60</MaxHitPoints><MarketValue>10</MarketValue><Mass>0.1</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+
+  <ThingDef Name="RC_LabDocumentBase" Abstract="True" ParentName="ResourceBase">
+    <thingClass>ThingWithComps</thingClass><stackLimit>10</stackLimit><tradeability>None</tradeability>
+    <thingCategories><li>Techprints</li></thingCategories>
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>0</MarketValue><Mass>0.15</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+    <comps><li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>阅读 {0_label}</useLabel><useDuration>120</useDuration><showUseGizmo>true</showUseGizmo></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_SchematicSunkenSea</defName><label>蓝图：沉沦之海</label>
+    <description>从沉沦之海实验室取得的基础设备蓝图，阅读后可登记研究，解锁解密计算机和嘉登能源电池的配方</description>
+    <graphicData><texPath>Things/SunkenSea/Lab/Schematic</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <comps><li Class="RimCalamity.CompProperties_LabDocument">
+      <title>蓝图：沉沦之海</title><research>RC_Research_SunkenSeaSchematic</research>
+      <text>全息屏上展开了实验室设备与基础武器的结构图
+
+档案说明：实验人员配备的武器主要用于自卫，以处理失控的实验室机械与造物，
+
+档案中附有解密计算机和嘉登能源电池的设计，把组装好的计算机安装到密码破译基站，接通电网并装入电池，即可读取低轨实验室的加密蓝图</text>
+    </li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_LabDocumentBase">
+    <defName>RC_MarineBiologyLog</defName><label>嘉登研究日志：海洋生物</label>
+    <description>沉沦之海实验室保存的海洋生物研究记录</description>
+    <graphicData><texPath>Things/SunkenSea/Lab/Log</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <comps><li Class="RimCalamity.CompProperties_LabDocument">
+      <title>嘉登研究日志：海洋生物</title>
+      <text>【生物研究 · 沉沦之海】
+
+这片洞海保存着战争后的部分水生生命，许多物种已经消失，但仍有生物在残存的水域中繁衍，实验室为观察它们提供了条件，
+
+部分洞穴生物的视力与颜色辨识能力有限，它们借助海棱晶的光芒辨认环境，粗糙的表皮和背部的晶体结构，也被列入了研究记录，
+
+后续图像记录还涉及沉沦之海的大型蛤蜊，
+
+——《海洋生物日志》节录</text>
+    </li></comps>
+  </ThingDef>
+
+  <ResearchProjectDef>
+    <defName>RC_Research_SunkenSeaSchematic</defName><label>嘉登蓝图：沉沦之海</label>
+    <description>读取沉沦之海实验室的蓝图后，登记嘉登技术档案的初始层级，解锁组装解密计算机</description>
+    <baseCost>1</baseCost><techLevel>Industrial</techLevel><tab>HuntOfRimGods_ResearchTab</tab><researchViewX>0</researchViewX><researchViewY>4.6</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension"/></modExtensions>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_LabWaterTurret</defName><label>实验室水流炮台</label>
+    <description>仍在运行的自动防御装置，对接近的入侵者连射高压水流</description>
+    <thingClass>RimCalamity.SunkenSeaWaterTurret</thingClass><drawerType>MapMeshAndRealTime</drawerType><drawHighlight>true</drawHighlight><drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData><texPath>Things/SunkenSea/Lab/TurretBase</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.2,2.2)</drawSize></graphicData>
+    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath><rotatable>false</rotatable><size>(1,1)</size><tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability><pathCost>50</pathCost><fillPercent>0.4</fillPercent><leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability><Mass>12</Mass><Beauty>-5</Beauty><ShootingAccuracyTurret>0.85</ShootingAccuracyTurret></statBases>
+    <building><turretGunDef>RC_Gun_WaterTurret</turretGunDef><turretTopDrawSize>2.2</turretTopDrawSize><turretBurstWarmupTime>0.6</turretBurstWarmupTime><turretBurstCooldownTime>2.4</turretBurstCooldownTime><turretInitialCooldownTime>2</turretInitialCooldownTime><claimable>false</claimable></building>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>RC_Gun_WaterTurret</defName><label>高压水流喷口</label><description>实验室水流炮台的高压喷口</description>
+    <graphicData><texPath>Things/Building/Security/TurretMini_Top</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.35,0.80,1)</color></graphicData>
+    <statBases><AccuracyTouch>0.85</AccuracyTouch><AccuracyShort>0.80</AccuracyShort><AccuracyMedium>0.65</AccuracyMedium><AccuracyLong>0.40</AccuracyLong><RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown><DeteriorationRate>0</DeteriorationRate><Mass>5</Mass><Flammability>0</Flammability></statBases>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><defaultProjectile>RC_Projectile_WaterJet</defaultProjectile><warmupTime>0</warmupTime><range>20</range><ticksBetweenBurstShots>7</ticksBetweenBurstShots><burstShotCount>3</burstShotCount><soundCast>EmergeFromWater</soundCast><muzzleFlashScale>0</muzzleFlashScale></li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_Projectile_WaterJet</defName><label>高压水流</label>
+    <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.75,0.75)</drawSize><color>(0.25,0.85,1)</color></graphicData>
+    <projectile><damageDef>Blunt</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.05</armorPenetrationBase><speed>38</speed><stoppingPower>0.1</stoppingPower></projectile>
+  </ThingDef>
+</Defs>

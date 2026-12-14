@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_EterniaCrystalStand</defName>
+    <label>埃特尼亚水晶</label>
+    <description>旧日军团的防守核心\n\n开战前显示双侧传送门位置，两个入口都必须有可步行到水晶旁的通路；墙体、关闭的门或其他障碍完全封路时无法启动，战斗中封路会发出警告，持续封闭会结束本场挑战，掩体、陷阱和留有通道的围墙可以使用，\n\n水晶耐久为250，无法由殖民者在战斗中维修，仅在波次间恢复少量耐久</description>
+    <thingClass>RimCalamity.Building_EterniaCrystalStand</thingClass>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/EterniaCrystalPedestal</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.7,1.7)</drawSize></graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.EterniaCrystalGraphics">
+        <installedGraphic><texPath>RimCalamity/OldOnesArmy/EterniaCrystalStand</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(1.7,1.7)</drawSize></installedGraphic>
+      </li>
+    </modExtensions>
+    <size>(1,1)</size><rotatable>false</rotatable><altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability><fillPercent>1</fillPercent>
+    <designationCategory>RC_Architect</designationCategory>
+    <placeWorkers><li>RimCalamity.PlaceWorker_EterniaCrystalGate</li></placeWorkers>
+    <statBases><MaxHitPoints>250</MaxHitPoints><Mass>30</Mass><WorkToBuild>3000</WorkToBuild><Flammability>0</Flammability><Beauty>5</Beauty></statBases>
+    <costList><Steel>80</Steel><WoodLog>30</WoodLog><Silver>25</Silver></costList>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <building><isEdifice>true</isEdifice><claimable>true</claimable><deconstructible>true</deconstructible><repairable>false</repairable></building>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_EterniaCrystal</defName><label>埃特尼亚水晶核心</label>
+    <description>用于激活旧日军团挑战的消耗品；场地或道路检查未通过时不会消耗</description>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/EterniaCrystal</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit><tradeability>None</tradeability>
+    <statBases><MaxHitPoints>75</MaxHitPoints><Mass>0.2</Mass><MarketValue>35</MarketValue><Flammability>0</Flammability></statBases>
+    <thingCategories><li>Manufactured</li></thingCategories>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_DefenderMedal</defName><label>护卫奖章</label>
+    <description>防守旧日军团获得的奖章，在工匠作坊兑换哨兵武器和饰品</description>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/DefenderMedal</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>500</stackLimit><tradeability>None</tradeability>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.01</Mass><MarketValue>5</MarketValue><Flammability>0</Flammability></statBases>
+    <thingCategories><li>Manufactured</li></thingCategories>
+  </ThingDef>
+  <ThingDef>
+    <defName>RC_EtherianPortal</defName><label>埃特尼亚传送门</label>
+    <thingClass>RimCalamity.Thing_EtherianPortal</thingClass><category>Ethereal</category>
+    <altitudeLayer>BuildingOnTop</altitudeLayer><drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints><selectable>false</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/OldOnesArmy/EtherianPortal</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3,3)</drawSize><shaderType>Transparent</shaderType></graphicData>
+  </ThingDef>
+  <RecipeDef>
+    <defName>RC_MakeEterniaCrystal</defName><label>制作埃特尼亚水晶核心</label>
+    <description>埃特尼亚水晶核心</description>
+    <jobString>正在制作埃特尼亚水晶核心</jobString><workerClass>RimCalamity.RecipeWorker_EterniaCrystalGate</workerClass>
+    <modExtensions><li Class="RimCalamity.OldOnesArmyExchangeSettings"><requiresVictory>false</requiresVictory></li></modExtensions>
+    <workAmount>400</workAmount><workSpeedStat>GeneralLaborSpeed</workSpeedStat><effectWorking>ConstructMetal</effectWorking><soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><RC_EterniaCrystal>1</RC_EterniaCrystal></products>
+    <recipeUsers><li>RC_TinkerersWorkshop</li></recipeUsers><workSkill>Crafting</workSkill>
+  </RecipeDef>
+</Defs>

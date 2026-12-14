@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MakeDivingHelmet.label>制作潜水头盔</RC_MakeDivingHelmet.label>
+  <RC_MakeDivingHelmet.description>在工匠作坊制作潜水头盔</RC_MakeDivingHelmet.description>
+  <RC_MakeDivingHelmet.jobString>正在制作潜水头盔</RC_MakeDivingHelmet.jobString>
+  <RC_MakeFlipper.label>制作脚蹼</RC_MakeFlipper.label>
+  <RC_MakeFlipper.description>在工匠作坊制作脚蹼</RC_MakeFlipper.description>
+  <RC_MakeFlipper.jobString>正在制作脚蹼</RC_MakeFlipper.jobString>
+  <RC_MakeJellyfishNecklace.label>制作水母项链</RC_MakeJellyfishNecklace.label>
+  <RC_MakeJellyfishNecklace.description>在工匠作坊制作水母项链</RC_MakeJellyfishNecklace.description>
+  <RC_MakeJellyfishNecklace.jobString>正在制作水母项链</RC_MakeJellyfishNecklace.jobString>
+  <RC_MakeDivingGear.label>制作潜水装备</RC_MakeDivingGear.label>
+  <RC_MakeDivingGear.description>在工匠作坊制作潜水装备</RC_MakeDivingGear.description>
+  <RC_MakeDivingGear.jobString>正在制作潜水装备</RC_MakeDivingGear.jobString>
+  <RC_MakeJellyfishDivingGear.label>制作水母潜水装备</RC_MakeJellyfishDivingGear.label>
+  <RC_MakeJellyfishDivingGear.description>在工匠作坊制作水母潜水装备</RC_MakeJellyfishDivingGear.description>
+  <RC_MakeJellyfishDivingGear.jobString>正在制作水母潜水装备</RC_MakeJellyfishDivingGear.jobString>
+</LanguageData>

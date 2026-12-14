@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>RC_CrimsonArmorSet</defName>
+    <label>crimson armor set</label>
+    <description>All three pieces of crimson armor are worn.\n\nAttack damage: +9%\nNatural injury healing speed: +50%\nRed bubbles trail the wearer while moving.</description>
+    <hediffClass>RimCalamity.Hediff_EvilArmorSet</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <defaultLabelColor>(1,0.56,0.59)</defaultLabelColor>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_ShadowArmorSet</defName>
+    <label>shadow armor set</label>
+    <description>All three pieces of shadow armor are worn.\n\nMove speed: +3 cells per second, then ×1.5\nMelee dodge chance: +15 percentage points\nViolet afterimages trail the wearer while moving.</description>
+    <hediffClass>RimCalamity.Hediff_EvilArmorSet</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <defaultLabelColor>(0.76,0.61,1)</defaultLabelColor>
+  </HediffDef>
+</Defs>

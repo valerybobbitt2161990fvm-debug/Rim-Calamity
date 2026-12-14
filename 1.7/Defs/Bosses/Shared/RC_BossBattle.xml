@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Boss encounters that grant the boss battle buff. Old Gods bosses are
+       detected through their existing DefModExtension_OldGodKind marker. -->
+  <RimCalamity.BossBattleDef>
+    <defName>RC_BossBattles</defName>
+    <kinds>
+      <li>HORG_DesertWorm</li>
+      <li>HORG_DesertWormMinion</li>
+      <li>RC_EyeOfCthulhuKind</li>
+      <li>RC_KingSlimeKind</li>
+      <li>RC_CrabulonKind</li>
+      <li>RC_EaterOfWorldsKind</li>
+      <li>RC_EaterOfWorldsPartKind</li>
+      <li>RC_BrainOfCthulhuKind</li>
+      <li>RC_HiveMindKind</li>
+      <li>RC_PerforatorHiveKind</li>
+      <li>RC_SkeletronKind</li>
+      <li>RC_CrimulanPaladinKind</li>
+      <li>RC_EbonianPaladinKind</li>
+      <li>RC_SplitCrimulanPaladinKind</li>
+      <li>RC_SplitEbonianPaladinKind</li>
+      <li>RC_WallOfFleshKind</li>
+      <li>RC_QueenBeeKind</li>
+      <li>RC_GiantClam</li>
+    </kinds>
+    <things>
+      <li>RC_SlimeGodCore</li>
+    </things>
+  </RimCalamity.BossBattleDef>
+
+  <HediffDef>
+    <defName>RC_BossBattleFocus</defName>
+    <hediffClass>RimCalamity.Hediff_BossBattleAura</hediffClass>
+    <label>fighting spirit</label>
+    <description>While fighting an RC boss, reduces ranged cooldown, removes melee stagger, and increases movement speed.</description>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>2</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <RangedCooldownFactor>0.2</RangedCooldownFactor>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

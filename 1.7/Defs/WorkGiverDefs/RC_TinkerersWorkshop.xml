@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <WorkGiverDef>
+    <defName>RC_DoBillsTinkerersWorkshop</defName>
+    <label>make and combine accessories</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>98</priorityInType>
+    <verb>craft at</verb>
+    <gerund>crafting at</gerund>
+    <prioritizeSustains>true</prioritizeSustains>
+    <fixedBillGiverDefs>
+      <li>RC_TinkerersWorkshop</li>
+    </fixedBillGiverDefs>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

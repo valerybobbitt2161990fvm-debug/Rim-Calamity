@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_SeaFloraBase" ParentName="PlantBaseNonEdible" Abstract="True">
+    <thingClass>RimCalamity.SunkenSeaPlant</thingClass>
+    <selectable>true</selectable>
+    <pathCost>0</pathCost>
+    <fillPercent>0</fillPercent>
+    <statBases>
+      <MaxHitPoints>45</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutPlant</shaderType>
+    </graphicData>
+    <plant>
+      <fertilityMin>0</fertilityMin>
+      <completelyIgnoreFertility>true</completelyIgnoreFertility>
+      <growDays>4</growDays>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <lifespanDaysPerGrowDays>0</lifespanDaysPerGrowDays>
+      <canDeteriorate>false</canDeteriorate>
+      <dieIfNoSunlight>false</dieIfNoSunlight>
+      <dieIfLeafless>false</dieIfLeafless>
+      <dieFromToxicFallout>false</dieFromToxicFallout>
+      <destroyedByFlooding>false</destroyedByFlooding>
+      <neverBlightable>true</neverBlightable>
+      <harvestWork>100</harvestWork>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.85~1.05</visualSizeRange>
+      <topWindExposure>0.15</topWindExposure>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="RC_SeaFloraBase">
+    <defName>RC_SeaGrass</defName>
+    <label>沉海水草</label>
+    <description>沿浅水与石缝生长的蓝绿色水草，宽阔的叶片随水流轻轻舒展</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/SeaGrass</texPath>
+      <drawSize>(2.7,1.8)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_SeaFloraBase">
+    <defName>RC_SeaKelp</defName>
+    <label>沉海长叶藻</label>
+    <description>成簇扎根在海床边缘的长叶藻，细长的青绿色叶带向水中伸展</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/SeaKelp</texPath>
+      <drawSize>(2.1,3.15)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_SeaFloraBase">
+    <defName>RC_SeaKelpLong</defName>
+    <label>沉海长带海藻</label>
+    <description>在石壁与浅水边成片生长的长带海藻，修长的叶片沿水流舒展，形成高低错落的海底藻林</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/SeaKelpLong</texPath>
+      <drawSize>(2.4,3.6)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_SeaFloraBase">
+    <defName>RC_SeaKelpShort</defName>
+    <label>沉海短带海藻</label>
+    <description>低矮而柔软的带状海藻，常与宽叶水草交错生长</description>
+    <graphicData>
+      <texPath>Things/SunkenSea/SeaKelpShort</texPath>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

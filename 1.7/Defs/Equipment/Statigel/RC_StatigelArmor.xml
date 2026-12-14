@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_StatigelHelmBase" ParentName="RC_EvilHelmetBase" Abstract="True">
+    <costList>
+      <RC_PurifiedGel>8</RC_PurifiedGel>
+      <Steel>12</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>RC_SlimeGodTaleResearch</researchPrerequisite>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_StatigelHelmBase">
+    <defName>RC_StatigelMeleeHelm</defName>
+    <label>statigel warrior helm</label>
+    <description>A close-fitting warrior helm reinforced with purified gel. Wear it with the statigel breastplate and greaves for 14% more melee damage and 8% more move speed.</description>
+    <graphicData><texPath>RimCalamity/StatigelGear/Item_MeleeHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <MarketValue>180</MarketValue>
+      <Mass>1.25</Mass>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>RimCalamity/StatigelGear/MeleeHelm</wornGraphicPath>
+      <renderSkipFlags Inherit="False"><li>Hair</li><li>Beard</li></renderSkipFlags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_StatigelHelmBase">
+    <defName>RC_StatigelRangedHelm</defName>
+    <label>statigel marksman helm</label>
+    <description>A light, open-faced helm reinforced with purified gel. Wear it with the statigel breastplate and greaves for 15% less aiming time and 8% more move speed.</description>
+    <graphicData><texPath>RimCalamity/StatigelGear/Item_RangedHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>180</MarketValue>
+      <Mass>0.85</Mass>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+    </statBases>
+    <apparel><wornGraphicPath>RimCalamity/StatigelGear/RangedHelm</wornGraphicPath></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_StatigelHelmBase">
+    <defName>RC_StatigelHeadgear</defName>
+    <label>statigel rogue headgear</label>
+    <description>A nimble rogue headgear reinforced with purified gel. Wear it with the statigel breastplate and greaves for 100 base maximum rogue stealth, 12% more rogue weapon damage, 10% less aiming time and 8% more move speed.</description>
+    <graphicData><texPath>RimCalamity/StatigelGear/Item_RogueHelm</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>180</MarketValue>
+      <Mass>0.85</Mass>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>RimCalamity/StatigelGear/RogueHelm</wornGraphicPath>
+      <renderSkipFlags Inherit="False"><li>Hair</li><li>Beard</li></renderSkipFlags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_StatigelBreastplate</defName>
+    <label>statigel breastplate</label>
+    <description>A complete blue gel cuirass covering the chest, sides and upper arms, with pink shoulder plates and a broad overlapping pink waist guard. Wear with matching greaves and either statigel helm to activate that helm's set bonus.</description>
+    <graphicData><texPath>RimCalamity/StatigelGear/Item_Breastplate</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>235</MaxHitPoints>
+      <MarketValue>300</MarketValue>
+      <Mass>3.30</Mass>
+      <ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.39</ArmorRating_Heat>
+      <Insulation_Cold>24</Insulation_Cold>
+      <Insulation_Heat>18</Insulation_Heat>
+    </statBases>
+    <costList>
+      <RC_PurifiedGel>13</RC_PurifiedGel>
+      <Steel>20</Steel>
+    </costList>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Statigel breastplate</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Body</workerClass>
+          <texPath>RimCalamity/StatigelGear/Breastplate</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>24</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>RC_SlimeGodTaleResearch</researchPrerequisite>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_StatigelGreaves</defName>
+    <label>statigel greaves</label>
+    <description>Compact, overlapping blue and pink gel plates form a single protective garment for the waist, legs and feet. They complete either statigel set together with its helm and the shared breastplate.</description>
+    <graphicData><texPath>RimCalamity/StatigelGear/Item_Greaves</texPath></graphicData>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <MarketValue>205</MarketValue>
+      <Mass>1.60</Mass>
+      <ArmorRating_Sharp>0.26</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+      <Insulation_Cold>11</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+    </statBases>
+    <costList>
+      <RC_PurifiedGel>9</RC_PurifiedGel>
+      <Steel>14</Steel>
+    </costList>
+    <apparel>
+      <layers Inherit="False">
+        <li>Middle</li>
+      </layers>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Statigel greaves</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_AerialiteGreaves</workerClass>
+          <texPath>RimCalamity/StatigelGear/Greaves</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>21.5</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>RC_SlimeGodTaleResearch</researchPrerequisite>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+</Defs>

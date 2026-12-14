@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Vilethorn.label>魔刺</RC_Vilethorn.label>
+  <RC_Vilethorn.description>从杖尖伸出一根紫色长刺，穿过近处的敌人和墙壁，短暂停留后消散</RC_Vilethorn.description>
+  <RC_VilethornBolt.label>腐化尖刺</RC_VilethornBolt.label>
+  <RC_VilethornGrowth.label>腐化长刺</RC_VilethornGrowth.label>
+  <RC_CrimsonRod.label>猩红魔杖</RC_CrimsonRod.label>
+  <RC_CrimsonRod.description>把一朵红云送到瞄准处，每朵云在原地降下血雨，伤害下方敌人，持续12秒，多朵红云可以同时降雨</RC_CrimsonRod.description>
+  <RC_CrimsonRodClot.label>猩红血块</RC_CrimsonRodClot.label>
+  <RC_CrimsonRodCloudShot.label>飞行中的血云</RC_CrimsonRodCloudShot.label>
+  <RC_CrimsonRodCloud.label>血云</RC_CrimsonRodCloud.label>
+  <RC_BallOHurt.label>链球</RC_BallOHurt.label>
+  <RC_BallOHurt.description>一件沉重的腐化近战武器，球头能造成有力的钝击，挥动间隔较长</RC_BallOHurt.description>
+  <RC_BandOfStarpower.label>星力手环</RC_BandOfStarpower.label>
+  <RC_BandOfStarpower.description>佩戴时提高灵敏度，增加热神经上限</RC_BandOfStarpower.description>
+  <RC_PanicNecklace.label>恐慌项链</RC_PanicNecklace.label>
+  <RC_PanicNecklace.description>受到伤害时，佩戴者的移动速度提高25%，持续5秒</RC_PanicNecklace.description>
+  <RC_ShadowOrbCharm.label>暗影珠饰品</RC_ShadowOrbCharm.label>
+  <RC_ShadowOrbCharm.description>一颗完好的小暗影珠，佩戴时会漂浮跟随，发出紫光照亮周围，向黑暗中的目标射击时，佩戴者免受黑暗造成的命中惩罚</RC_ShadowOrbCharm.description>
+  <RC_CrimsonHeartCharm.label>猩红之心饰品</RC_CrimsonHeartCharm.label>
+  <RC_CrimsonHeartCharm.description>一颗仍在跳动的小心脏，佩戴时会蹦跳跟随，发出红光照亮周围，向黑暗中的目标射击时，佩戴者免受黑暗造成的命中惩罚</RC_CrimsonHeartCharm.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <!-- Other bosses can inherit this template and explicitly add beliefs later -->
+  <RimCalamity.OldGodIdeologyTemplateDef Name="RC_EmptyIdeologyTemplate" Abstract="True">
+    <culture>HORG_OldGodCulture</culture>
+    <icon MayRequire="Ludeon.RimWorld.Ideology">AbstractsA</icon>
+    <memes />
+    <precepts />
+  </RimCalamity.OldGodIdeologyTemplateDef>
+  <RimCalamity.OldGodIdeologyTemplateDef ParentName="RC_EmptyIdeologyTemplate">
+    <defName>HORG_BlankOldGodIdeology</defName>
+    <label>空白意识形态</label>
+    <description>尚未设定信条的意识形态</description>
+    <adjective>空白</adjective>
+    <memberName>旅者</memberName>
+  </RimCalamity.OldGodIdeologyTemplateDef>
+</Defs>

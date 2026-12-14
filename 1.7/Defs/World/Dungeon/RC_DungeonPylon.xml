@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_DungeonPylon</defName>
+    <label>dungeon pylon</label>
+    <description>A blue crystal held between two crenellated towers. It connects the colony to the dungeon entrance. Each expedition returns to the same dungeon.</description>
+    <thingClass>RimCalamity.DungeonPylon</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/Pylon</texPath>
+      <drawSize>(1.75,2.90)</drawSize>
+    </graphicData>
+    <portal>
+      <pocketMapSize>200</pocketMapSize>
+      <pocketMapGenerator>RC_DungeonMapGenerator</pocketMapGenerator>
+      <exitDef>RC_DungeonPylonExit</exitDef>
+      <enteredLetterLabel>At the dungeon gates</enteredLetterLabel>
+      <enteredLetterText>Your expedition has reached the dungeon. The return pylon stands outside its entrance.</enteredLetterText>
+    </portal>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(109,153,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_DungeonPylonExit</defName>
+    <label>dungeon return pylon</label>
+    <description>Returns the expedition and its supplies to the pylon in the colony. The dungeon can be explored again on a later visit.</description>
+    <!-- The colony pylon removes its paired gate when this route closes. -->
+    <destroyable>true</destroyable>
+    <graphicData>
+      <texPath>RimCalamity/Dungeon/Pylon</texPath>
+      <drawSize>(1.75,2.90)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(109,153,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JungleSpores.label>丛林孢子</RC_JungleSpores.label>
+  <RC_JungleSpores.description>从地下丛林地面的孢子簇中采集到的发光孢子</RC_JungleSpores.description>
+  <RC_JungleVine.label>藤蔓</RC_JungleVine.label>
+  <RC_JungleVine.description>从地下丛林蔓生植物中割下的一段坚韧藤蔓</RC_JungleVine.description>
+  <RC_Stinger.label>蜂刺</RC_Stinger.label>
+  <RC_Stinger.description>坚硬尖刺</RC_Stinger.description>
+  <RC_JungleSporeCluster.label>孢子簇</RC_JungleSporeCluster.label>
+  <RC_JungleSporeCluster.description>贴着洞穴地面生长的发光孢子簇，可收获丛林孢子</RC_JungleSporeCluster.description>
+  <RC_JungleVinePatch.label>丛林藤蔓丛</RC_JungleVinePatch.label>
+  <RC_JungleVinePatch.description>在洞穴地面盘结生长的坚韧藤蔓，割除或收获成熟植株</RC_JungleVinePatch.description>
+</LanguageData>

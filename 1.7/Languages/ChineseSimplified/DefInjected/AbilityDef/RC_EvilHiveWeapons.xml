@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_PerfectDarkShot.label>挥出暗影球</RC_PerfectDarkShot.label>
+  <RC_PerfectDarkShot.description>向 8 格内的一名敌人挥出追踪暗影球，命中后使目标脑腐，持续 4 秒</RC_PerfectDarkShot.description>
+  <RC_VeinBursterShot.label>挥出血球</RC_VeinBursterShot.label>
+  <RC_VeinBursterShot.description>向 7 格内挥出一团猩红血球，血球撞击时或落地片刻后炸开，使溅射范围内的敌人受到血液灼烧</RC_VeinBursterShot.description>
+</LanguageData>

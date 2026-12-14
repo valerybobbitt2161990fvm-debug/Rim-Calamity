@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_BossRelicBase">
+    <defName>RC_KingSlimeRelic</defName>
+    <label>史莱姆王圣物</label>
+    <description>记录史莱姆王被击败的纪念摆件</description>
+    <graphicData><texPath>RimCalamity/Rewards/KingSlimeRelic</texPath></graphicData>
+  </ThingDef>
+</Defs>

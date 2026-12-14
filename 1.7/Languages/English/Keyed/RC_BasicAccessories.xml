@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_RocketBootsFlight>Rocket boost</RC_RocketBootsFlight>
+  <RC_RocketBootsFlightDesc>Boost to a safe position within 6 cells, with a 10-second cooldown. The entire route must be clear of walls, closed doors and roofs.</RC_RocketBootsFlightDesc>
+</LanguageData>

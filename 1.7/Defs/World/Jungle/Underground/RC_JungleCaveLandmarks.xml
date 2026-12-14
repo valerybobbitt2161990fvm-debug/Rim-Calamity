@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_JungleCaveMoss</defName>
+    <label>mossy jungle soil</label>
+    <description>Soft underground soil covered with moss and fine roots.</description>
+    <texturePath>Terrain/Surfaces/SoilRich</texturePath>
+    <pollutedTexturePath>Terrain/Surfaces/SoilRichPolluted</pollutedTexturePath>
+    <color>(112,134,76)</color>
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>340</renderPrecedence>
+    <pathCost>4</pathCost>
+    <fertility>1.15</fertility>
+    <takeFootprints>true</takeFootprints>
+    <generatedFilth>Filth_Dirt</generatedFilth>
+    <affordances Inherit="False"><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li><li>Walkable</li></affordances>
+  </TerrainDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_JungleGreenTorch</defName>
+    <label>green jungle torch</label>
+    <description>A soft green light marks this old passage through the jungle caves.</description>
+    <graphicData>
+      <texPath>Things/Building/Misc/TorchLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <color>(156,231,102)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.12</fillPercent>
+    <statBases><MaxHitPoints>75</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><claimable>false</claimable><isInert>true</isInert></building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>8</glowRadius>
+        <glowColor>(85,166,65,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_JungleCaveRootHollow</defName>
+    <label>hollow mahogany roots</label>
+    <description>Old mahogany buttress roots curl around a hollow large enough to shelter a traveler.</description>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Hive/RootExit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,4)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.3</fillPercent>
+    <statBases><MaxHitPoints>175</MaxHitPoints><Flammability>0.45</Flammability></statBases>
+    <building><claimable>false</claimable><isInert>true</isInert></building>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_TrackingDisk.label>P-LSR：空域侦击器</RC_TrackingDisk.label>
+  <RC_TrackingDisk.description>解读沉沦之海嘉登蓝图后可锻造的嘉登盗贼武器，常态投掷抛出1枚旋转悬空的空域侦击器，伸出红色激光持续锁定敌人，每隔约0.7秒造成一次激光灼伤
+
+潜伏攻击：交替抛出2枚空域侦击器，每枚侦击器最多可同时以红光激光锁定5名敌人，同样隔约0.7秒结算强化的潜伏激光伤害</RC_TrackingDisk.description>
+  <RC_TrackingDiskShot.label>空域侦击器</RC_TrackingDiskShot.label>
+  <RC_TrackingDiskDrone.label>空域侦击器</RC_TrackingDiskDrone.label>
+</LanguageData>

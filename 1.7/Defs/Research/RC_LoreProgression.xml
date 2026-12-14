@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Lore nodes complete when read, not by working at a research bench. -->
+  <ResearchProjectDef>
+    <defName>HORG_Research_Awakening</defName>
+    <label>awakening</label>
+    <description>Welcome to the rimworld.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>0</researchViewX><researchViewY>0.3</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>HORG_Research_KingSlime</defName>
+    <label>king slime</label>
+    <description>Defeat King Slime and read its lore item to unlock crafting the spark sprayer and building the sky island pylon.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.00</researchViewX><researchViewY>0.30</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>HORG_Research_DesertScourge</defName>
+    <label>desert scourge</label>
+    <description>Defeat the desert scourge and read its lore item to unlock crafting the scourge javelin. Each javelin costs 15 carapaces.</description>
+    <baseCost>1</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>HuntOfRimGods_ResearchTab</tab>
+    <researchViewX>1.00</researchViewX><researchViewY>0.90</researchViewY>
+    <modExtensions><li Class="RimCalamity.LoreResearchExtension" /></modExtensions>
+  </ResearchProjectDef>
+</Defs>

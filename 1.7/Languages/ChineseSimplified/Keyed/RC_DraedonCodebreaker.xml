@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DraedonDecrypt_Action>在嘉登密码破译基站破译小行星蓝图</RC_DraedonDecrypt_Action>
+  <RC_DraedonDecrypt_AlreadyDone>小行星蓝图已破译</RC_DraedonDecrypt_AlreadyDone>
+  <RC_DraedonDecrypt_NeedSea>请先阅读沉沦之海蓝图</RC_DraedonDecrypt_NeedSea>
+  <RC_DraedonDecrypt_NeedStation>此地图上需要一座嘉登密码破译基站</RC_DraedonDecrypt_NeedStation>
+  <RC_DraedonDecrypt_NeedComputer>请先给密码破译基站安装解密计算机</RC_DraedonDecrypt_NeedComputer>
+  <RC_DraedonDecrypt_NoPower>嘉登密码破译基站需要供电</RC_DraedonDecrypt_NoPower>
+  <RC_DraedonDecrypt_NeedCells>基站需要装入 {0} 枚嘉登能源电池</RC_DraedonDecrypt_NeedCells>
+  <RC_DraedonDecrypt_BlueprintUnavailable>蓝图被禁用、占用或无法到达</RC_DraedonDecrypt_BlueprintUnavailable>
+  <RC_DraedonDecrypt_StationUnavailable>基站被禁用、占用或无法到达</RC_DraedonDecrypt_StationUnavailable>
+  <RC_DraedonDecrypt_Complete>已破译并登记嘉登蓝图：小行星</RC_DraedonDecrypt_Complete>
+  <RC_DraedonInstall_Action>安装解密计算机</RC_DraedonInstall_Action>
+  <RC_DraedonInstall_NeedComponent>需要一件可拿取的解密计算机</RC_DraedonInstall_NeedComponent>
+  <RC_DraedonInstall_StationUnavailable>基站被禁用、占用或无法到达</RC_DraedonInstall_StationUnavailable>
+  <RC_DraedonInstall_Complete>已安装解密计算机</RC_DraedonInstall_Complete>
+  <RC_DraedonInstall_Installed>已安装解密计算机</RC_DraedonInstall_Installed>
+  <RC_DraedonInstall_Empty>解密计算机插槽为空</RC_DraedonInstall_Empty>
+  <RC_DraedonDecrypt_JungleAction>在嘉登密码破译基站破译丛林蓝图</RC_DraedonDecrypt_JungleAction>
+  <RC_DraedonDecrypt_JungleAlreadyDone>丛林蓝图已破译</RC_DraedonDecrypt_JungleAlreadyDone>
+  <RC_DraedonDecrypt_NeedPlanetoid>请先破译小行星蓝图</RC_DraedonDecrypt_NeedPlanetoid>
+  <RC_DraedonDecrypt_NeedSensor>请先给破译基站安装远程传感器阵列</RC_DraedonDecrypt_NeedSensor>
+  <RC_DraedonDecrypt_JungleComplete>已破译嘉登蓝图：丛林，解锁高级显示屏和瘟疫炮塔</RC_DraedonDecrypt_JungleComplete>
+  <RC_DraedonInstall_UpgradeAction>安装{0}</RC_DraedonInstall_UpgradeAction>
+  <RC_DraedonInstall_UpgradeNeedComponent>需要一件可拿取的{0}</RC_DraedonInstall_UpgradeNeedComponent>
+  <RC_DraedonInstall_UpgradeComplete>已安装{0}</RC_DraedonInstall_UpgradeComplete>
+  <RC_DraedonInstall_SensorInstalled>已安装远程传感器阵列</RC_DraedonInstall_SensorInstalled>
+  <RC_DraedonInstall_DisplayInstalled>已安装高级显示屏</RC_DraedonInstall_DisplayInstalled>
+</LanguageData>

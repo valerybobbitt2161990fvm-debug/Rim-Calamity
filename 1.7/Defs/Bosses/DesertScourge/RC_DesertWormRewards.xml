@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>HORG_DesertWormCarapace</defName>
+    <label>desert scourge carapace</label>
+    <description>Mineral-hardened shell plates recovered from the desert scourge. Used exclusively to craft weapons. Fifteen plates make one scourge javelin.</description>
+    <graphicData>
+      <texPath>Things/Pawn/DesertWorm/Body</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>5</MarketValue>
+      <Mass>0.15</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="OldGod_TaleBase">
+    <defName>HORG_Tale_DesertWorm</defName>
+    <label>desert scourge</label>
+    <description>A keepsake of the desert scourge's defeat. Right-click with a colonist selected to read.</description>
+    <graphicData>
+      <texPath>Things/Tales/DesertScourge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>0</MarketValue>
+    </statBases>
+    <tradeability>None</tradeability>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <comps Inherit="False">
+      <li Class="RimCalamity.CompProperties_ResearchTale">
+        <research>HORG_Research_DesertScourge</research>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

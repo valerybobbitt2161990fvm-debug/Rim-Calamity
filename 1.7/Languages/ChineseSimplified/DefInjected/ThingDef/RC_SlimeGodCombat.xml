@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_CrimulanPaladin.label>血化圣卫</RC_CrimulanPaladin.label>
+  <RC_CrimulanPaladin.description>史莱姆之神以枯萎凝胶塑成的猩红守卫</RC_CrimulanPaladin.description>
+  <RC_EbonianPaladin.label>黑檀圣卫</RC_EbonianPaladin.label>
+  <RC_EbonianPaladin.description>史莱姆之神的腐化守卫</RC_EbonianPaladin.description>
+  <RC_SplitCrimulanPaladin.label>血化圣卫分体</RC_SplitCrimulanPaladin.label>
+  <RC_SplitCrimulanPaladin.description>血化圣卫分裂出的守卫之一</RC_SplitCrimulanPaladin.description>
+  <RC_SplitEbonianPaladin.label>黑檀圣卫分体</RC_SplitEbonianPaladin.label>
+  <RC_SplitEbonianPaladin.description>黑檀圣卫分裂出的守卫之一</RC_SplitEbonianPaladin.description>
+  <RC_CrimulanSlimeSpawn.label>血化小史莱姆</RC_CrimulanSlimeSpawn.label>
+  <RC_CrimulanSlimeSpawn.description>从血化圣卫身上脱落的活凝胶，依靠短距离弹跳冲撞敌人</RC_CrimulanSlimeSpawn.description>
+  <RC_EbonianSlimeSpawn.label>黑檀小史莱姆</RC_EbonianSlimeSpawn.label>
+  <RC_EbonianSlimeSpawn.description>从黑檀圣卫身上脱落的史莱姆</RC_EbonianSlimeSpawn.description>
+  <RC_CrimulanGlob.label>血化凝胶球</RC_CrimulanGlob.label>
+  <RC_CrimulanGlob.description>从血化圣卫身上溅出的凝胶球，在空中划出弧线后落地</RC_CrimulanGlob.description>
+  <RC_EbonianGlob.label>黑檀凝胶球</RC_EbonianGlob.label>
+  <RC_EbonianGlob.description>沿地面逐渐加速、遇到阻碍破裂的腐化凝胶</RC_EbonianGlob.description>
+</LanguageData>

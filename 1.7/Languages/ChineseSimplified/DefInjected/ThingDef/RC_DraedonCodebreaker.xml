@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DraedonCodebreakerBase.label>嘉登密码破译基站</RC_DraedonCodebreakerBase.label>
+  <RC_DraedonCodebreakerBase.description>用于破译嘉登加密蓝图的模块化基站，可进行安装升级，接通电网后，消耗嘉登电池破译蓝图</RC_DraedonCodebreakerBase.description>
+  <RC_DraedonCodebreakerBase.comps.2.fuelLabel>已装入的电池</RC_DraedonCodebreakerBase.comps.2.fuelLabel>
+  <RC_DraedonCodebreakerBase.comps.2.fuelGizmoLabel>能源电池</RC_DraedonCodebreakerBase.comps.2.fuelGizmoLabel>
+  <RC_DraedonCodebreakerBase.comps.2.outOfFuelMessage>需要嘉登能源电池</RC_DraedonCodebreakerBase.comps.2.outOfFuelMessage>
+  <RC_DraedonDecryptionComputer.label>解密计算机</RC_DraedonDecryptionComputer.label>
+  <RC_DraedonDecryptionComputer.description>嘉登密码破译基站的基础升级配件，可让殖民者安装</RC_DraedonDecryptionComputer.description>
+  <RC_DraedonPowerCell.label>嘉登能源电池</RC_DraedonPowerCell.label>
+  <RC_DraedonPowerCell.description>密封的能源电池，为嘉登密码破译基站供能</RC_DraedonPowerCell.description>
+</LanguageData>

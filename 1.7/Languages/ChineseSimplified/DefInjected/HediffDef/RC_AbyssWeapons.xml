@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssWeaponVenom.label>河豚毒素</RC_AbyssWeaponVenom.label>
+  <RC_AbyssWeaponVenom.description>短暂的毒素效果，每秒造成1点内部损伤</RC_AbyssWeaponVenom.description>
+  <RC_AbyssWeaponRiptide.label>激流</RC_AbyssWeaponRiptide.label>
+  <RC_AbyssWeaponRiptide.description>残留的深渊水压每秒造成1点内部损伤</RC_AbyssWeaponRiptide.description>
+  <RC_AbyssPressureInjury.label>水压损伤</RC_AbyssPressureInjury.label>
+  <RC_AbyssPressureInjury.description>残留深渊水压造成的内部组织损伤</RC_AbyssPressureInjury.description>
+  <RC_AbyssPressureInjury.labelNoun>水压损伤</RC_AbyssPressureInjury.labelNoun>
+  <RC_AbyssPressureInjury.injuryProps.destroyedLabel>被水压摧毁</RC_AbyssPressureInjury.injuryProps.destroyedLabel>
+</LanguageData>

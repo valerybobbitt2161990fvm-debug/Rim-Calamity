@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BalloonJump>气球跳跃</RC_BalloonJump>
+  <RC_BalloonJumpDesc>跳跃到半径6格内可站立的位置，可越过墙壁和屋顶，冷却10秒，不能落在墙体、深水、云海或其他无法站立的位置</RC_BalloonJumpDesc>
+  <RC_FledglingFlight>短程飞行</RC_FledglingFlight>
+  <RC_FledglingFlightDesc>飞行到半径8格内可站立的位置，冷却10秒，起点、终点及途中均不能有墙壁、关闭的门或屋顶；可以飞越水面和缺口</RC_FledglingFlightDesc>
+  <RC_SkyMobilityCooldownLabel>{0}（{1}秒）</RC_SkyMobilityCooldownLabel>
+  <RC_SkyMobilityCoolingDown>冷却中：还需{0}秒</RC_SkyMobilityCoolingDown>
+  <RC_SkyMobilityUnavailable>佩戴者必须站立、能够移动且未被击倒或眩晕，也不能正在使用其他位移技能</RC_SkyMobilityUnavailable>
+  <RC_FledglingWingsNeedOpenSky>雏翼需要在没有墙壁和屋顶遮挡的位置起飞</RC_FledglingWingsNeedOpenSky>
+</LanguageData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Boss 难度切换音效：选择复仇/死亡档位时播放 -->
+  <SoundDef>
+    <defName>RC_SelectRevengeance</defName>
+    <label>RC select revengeance mode</label>
+    <context>Any</context>
+    <subSounds>
+      <li>
+        <onCamera>True</onCamera>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>RimCalamity/UI/RC_RevengeanceSelect</clipPath>
+          </li>
+        </grains>
+        <volumeRange>80~90</volumeRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>RC_SelectDeath</defName>
+    <label>RC select death mode</label>
+    <context>Any</context>
+    <subSounds>
+      <li>
+        <onCamera>True</onCamera>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>RimCalamity/UI/RC_DeathSelect</clipPath>
+          </li>
+        </grains>
+        <volumeRange>80~90</volumeRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

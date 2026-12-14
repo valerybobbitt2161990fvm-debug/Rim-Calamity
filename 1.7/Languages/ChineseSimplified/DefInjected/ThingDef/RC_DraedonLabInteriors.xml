@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DraedonHologram.label>嘉登全息投影仪</RC_DraedonHologram.label>
+  <RC_DraedonHologram.description>投影仪仍在循环播放嘉登的影像</RC_DraedonHologram.description>
+  <RC_DraedonMonitor.label>实验室监测屏</RC_DraedonMonitor.label>
+  <RC_DraedonMonitor.description>显示实验区读数和设备状态的监测屏</RC_DraedonMonitor.description>
+  <RC_DraedonSampleCabinet.label>实验室样本柜</RC_DraedonSampleCabinet.label>
+  <RC_DraedonSampleCabinet.description>仪器停机后，保存在密封容器里的样本仍清晰可见</RC_DraedonSampleCabinet.description>
+  <RC_DraedonCharger.label>嘉登充能台</RC_DraedonCharger.label>
+  <RC_DraedonCharger.description>用于嘉登能源电池为实验室装备充能</RC_DraedonCharger.description>
+  <RC_DraedonPowerCellFactory.label>嘉登能源电池工厂</RC_DraedonPowerCellFactory.label>
+  <RC_DraedonPowerCellFactory.description>占领后每小时生产 1 枚嘉登能源电池</RC_DraedonPowerCellFactory.description>
+  <RC_DraedonSeaPrismRig.label>海棱晶观测仪</RC_DraedonSeaPrismRig.label>
+  <RC_DraedonSeaPrismRig.description>夹臂托住一枚巨大的海棱晶，光线透过观察池，在舱壁之间缓缓散开</RC_DraedonSeaPrismRig.description>
+  <RC_DraedonSeaPump.label>海水循环泵</RC_DraedonSeaPump.label>
+  <RC_DraedonSeaPump.description>将培养区和观察池连接起来的双转子循环泵</RC_DraedonSeaPump.description>
+  <RC_DraedonSampleBench.label>样本分析台</RC_DraedonSampleBench.label>
+  <RC_DraedonSampleBench.description>实验台上留着显微镜和封装的样本</RC_DraedonSampleBench.description>
+  <RC_DraedonSkyGrowCabinet.label>低轨培养柜</RC_DraedonSkyGrowCabinet.label>
+  <RC_DraedonSkyGrowCabinet.description>密封玻璃下面保留着几株低轨种植试验的幼苗</RC_DraedonSkyGrowCabinet.description>
+  <RC_DraedonCinderCore.label>狱烬石核心</RC_DraedonCinderCore.label>
+  <RC_DraedonCinderCore.description>低轨实验室的暗红核心</RC_DraedonCinderCore.description>
+  <RC_DraedonSkyArchive.label>低轨实验室安全箱</RC_DraedonSkyArchive.label>
+  <RC_DraedonSkyArchive.description>固定在档案区的安全箱</RC_DraedonSkyArchive.description>
+  <RC_DraedonSkySupplies.label>低轨实验室补给箱</RC_DraedonSkySupplies.label>
+  <RC_DraedonSkySupplies.description>封装的维修零件，可回收其中的材料</RC_DraedonSkySupplies.description>
+  <RC_LowOrbitStudyLog.label>嘉登研究日志：低轨观测</RC_LowOrbitStudyLog.label>
+  <RC_LowOrbitStudyLog.description>从低轨实验室回收的日志，可重复阅读</RC_LowOrbitStudyLog.description>
+  <RC_SchematicPlanetoid.label>加密蓝图：小行星</RC_SchematicPlanetoid.label>
+  <RC_SchematicPlanetoid.description>从嘉登低轨实验室回收的加密蓝图，可在密码破译基站破译</RC_SchematicPlanetoid.description>
+  <RC_DraedonSkyTurret.label>低轨实验室激光炮台</RC_DraedonSkyTurret.label>
+  <RC_DraedonSkyTurret.description>以短促的黄色激光守卫实验室的小型自动炮台</RC_DraedonSkyTurret.description>
+  <RC_Gun_DraedonSkyTurret.label>激光发射器</RC_Gun_DraedonSkyTurret.label>
+  <RC_Gun_DraedonSkyTurret.description>低轨实验室防卫炮台的短距发射器</RC_Gun_DraedonSkyTurret.description>
+  <RC_Projectile_DraedonPulse.label>黄色激光</RC_Projectile_DraedonPulse.label>
+  <RC_LowOrbitStudyLog.comps.0.useLabel>阅读 {0_label}</RC_LowOrbitStudyLog.comps.0.useLabel>
+  <RC_SchematicPlanetoid.comps.0.useLabel>查看 {0_label}</RC_SchematicPlanetoid.comps.0.useLabel>
+</LanguageData>

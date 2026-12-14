@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Acidwood.label>酸木</RC_Acidwood.label>
+  <RC_Acidwood.description>砍伐酸木树获得的黄褐色木材</RC_Acidwood.description>
+  <RC_AcidwoodTree.label>酸木树</RC_AcidwoodTree.label>
+  <RC_AcidwoodTree.description>适应硫磺沙岸的耐腐蚀树木</RC_AcidwoodTree.description>
+  <RC_SulphurousGrass.label>硫磺草</RC_SulphurousGrass.label>
+  <RC_SulphurousGrass.description>在受侵蚀的沙土中生长的低矮黄绿色草</RC_SulphurousGrass.description>
+  <RC_CorrodedFossil.label>侵蚀化石</RC_CorrodedFossil.label>
+  <RC_CorrodedFossil.description>半埋在硫磺沙中的古老肋骨化石</RC_CorrodedFossil.description>
+  <RC_SulphurousSteamVent.label>硫磺蒸汽喷口</RC_SulphurousSteamVent.label>
+  <RC_SulphurousSteamVent.description>定期喷出灼热蒸汽的裂隙</RC_SulphurousSteamVent.description>
+  <RC_SulphurousSandstone.label>硫磺砂岩</RC_SulphurousSandstone.label>
+  <RC_SulphurousSandstone.description>硫磺海岸被侵蚀的砂岩</RC_SulphurousSandstone.description>
+  <RC_SmoothedSulphurousStone.label>磨平的硫磺砂岩</RC_SmoothedSulphurousStone.label>
+  <RC_SmoothedSulphurousStone.description>磨平后的硫磺砂岩墙面</RC_SmoothedSulphurousStone.description>
+  <RC_SulphurousSandstoneChunk.label>硫磺砂岩块</RC_SulphurousSandstoneChunk.label>
+  <RC_SulphurousSandstoneChunk.description>硫磺砂岩块</RC_SulphurousSandstoneChunk.description>
+  <RC_SulphurousSandstoneBlocks.label>硫磺砂岩砖</RC_SulphurousSandstoneBlocks.label>
+  <RC_SulphurousSandstoneBlocks.description>灰黄色的硫磺砂岩砖</RC_SulphurousSandstoneBlocks.description>
+  <RC_Acidwood.stuffProps.stuffAdjective>酸木</RC_Acidwood.stuffProps.stuffAdjective>
+  <RC_SulphurousSandstoneBlocks.stuffProps.stuffAdjective>硫磺砂岩</RC_SulphurousSandstoneBlocks.stuffProps.stuffAdjective>
+</LanguageData>

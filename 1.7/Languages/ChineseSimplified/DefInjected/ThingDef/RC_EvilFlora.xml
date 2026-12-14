@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Ebonwood.label>乌木</RC_Ebonwood.label>
+  <RC_Ebonwood.description>从腐化之地的歪曲树木上砍下的深紫色木材</RC_Ebonwood.description>
+  <RC_Ebonwood.stuffProps.stuffAdjective>乌木</RC_Ebonwood.stuffProps.stuffAdjective>
+  <RC_Shadewood.label>暗影木</RC_Shadewood.label>
+  <RC_Shadewood.description>从猩红之地的阔冠树木上砍下的深红色木材</RC_Shadewood.description>
+  <RC_Shadewood.stuffProps.stuffAdjective>暗影木</RC_Shadewood.stuffProps.stuffAdjective>
+  <RC_EbonwoodTree.label>乌木树</RC_EbonwoodTree.label>
+  <RC_EbonwoodTree.description>枝杈锐利、树冠深紫的歪曲树木</RC_EbonwoodTree.description>
+  <RC_ShadewoodTree.label>暗影木树</RC_ShadewoodTree.label>
+  <RC_ShadewoodTree.description>暗红树冠下露出粗壮的树根</RC_ShadewoodTree.description>
+  <RC_CorruptionMushroom.label>魔菇</RC_CorruptionMushroom.label>
+  <RC_CorruptionMushroom.description>伞盖坚硬的紫色蘑菇，常在腐化的地面上成簇生长</RC_CorruptionMushroom.description>
+  <RC_CrimsonMushroom.label>毒蘑菇</RC_CrimsonMushroom.label>
+  <RC_CrimsonMushroom.description>成簇生在潮湿的猩红土上，伞盖厚实，颜色暗红</RC_CrimsonMushroom.description>
+</LanguageData>

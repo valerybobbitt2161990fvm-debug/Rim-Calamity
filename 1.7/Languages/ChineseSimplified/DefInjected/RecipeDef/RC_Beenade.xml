@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_MakeBeenade.label>制作蜜蜂手雷</RC_MakeBeenade.label>
+  <RC_MakeBeenade.description>用瓶装蜂蜜改造破片手雷，让它每次爆炸后都能放出三只小蜜蜂</RC_MakeBeenade.description>
+  <RC_MakeBeenade.jobString>正在制作蜜蜂手雷</RC_MakeBeenade.jobString>
+</LanguageData>

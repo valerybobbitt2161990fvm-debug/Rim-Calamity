@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_EvilPylon_Crimson>the Crimson</RC_EvilPylon_Crimson>
+  <RC_EvilPylon_Corruption>the Corruption</RC_EvilPylon_Corruption>
+  <RC_EvilPylon_Enter>Enter {0}</RC_EvilPylon_Enter>
+  <RC_EvilPylon_Entering>Entering {0}</RC_EvilPylon_Entering>
+  <RC_EvilPylon_Open>The pylon is linked to {0}. Select colonists and right-click the pylon to send them through.</RC_EvilPylon_Open>
+  <RC_EvilPylon_Connect>Connect to {0}</RC_EvilPylon_Connect>
+  <RC_EvilPylon_ConnectDesc>Link to an unoccupied surface tile in {0}. Once connected, select colonists and right-click the pylon to cross.</RC_EvilPylon_ConnectDesc>
+  <RC_EvilPylon_NoDestination>No unoccupied surface tile in {0} is available.</RC_EvilPylon_NoDestination>
+  <RC_EvilPylon_ReturnSurface>Return to the surface</RC_EvilPylon_ReturnSurface>
+  <RC_EvilPylon_ReturningSurface>Returning to the surface</RC_EvilPylon_ReturningSurface>
+  <RC_EvilPylon_SurfaceMissing>The entrance is unavailable.</RC_EvilPylon_SurfaceMissing>
+  <RC_EvilPylon_NaturalEntrance>This passage occurs naturally in its surface biome.</RC_EvilPylon_NaturalEntrance>
+  <RC_EvilPylon_CloseCavernFirst>Close the underground cavern passage before disconnecting from this surface map.</RC_EvilPylon_CloseCavernFirst>
+</LanguageData>

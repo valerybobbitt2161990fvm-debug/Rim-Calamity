@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BeeGun.label>蜜蜂枪</RC_BeeGun.label>
+  <RC_BeeGun.description>每轮快速射出三只蜜蜂，蜜蜂在飞行中会追击附近敌人，每只造成 5 点基础伤害</RC_BeeGun.description>
+  <RC_BeesKnees.label>蜂膝弓</RC_BeesKnees.label>
+  <RC_BeesKnees.description>一次扇射三只追踪蜂</RC_BeesKnees.description>
+  <RC_BowBee.label>追踪蜜蜂</RC_BowBee.label>
+  <RC_WeaponBee.label>追踪蜜蜂</RC_WeaponBee.label>
+  <RC_HiveBeeArrow.label>蜜蜂箭</RC_HiveBeeArrow.label>
+  <RC_BottledHoney.label>瓶装蜂蜜</RC_BottledHoney.label>
+  <RC_BottledHoney.description>从巨型蜂巢取得的香甜蜂蜜，饮用后，伤口自然愈合速度提高 35%，持续 6 小时</RC_BottledHoney.description>
+  <RC_BottledHoney.ingestible.ingestCommandString>饮用{0}</RC_BottledHoney.ingestible.ingestCommandString>
+  <RC_BottledHoney.ingestible.ingestReportString>正在饮用{0}</RC_BottledHoney.ingestible.ingestReportString>
+</LanguageData>

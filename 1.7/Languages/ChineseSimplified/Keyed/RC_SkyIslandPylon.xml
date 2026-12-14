@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SkyPylon_Enter>前往空岛</RC_SkyPylon_Enter>
+  <RC_SkyPylon_Cancel>取消传送</RC_SkyPylon_Cancel>
+  <RC_SkyPylon_Entering>正在前往空岛</RC_SkyPylon_Entering>
+  <RC_SkyPylon_Return>返回殖民地</RC_SkyPylon_Return>
+  <RC_SkyPylon_Returning>正在返回殖民地</RC_SkyPylon_Returning>
+  <RC_SkyPylon_EntranceMissing>殖民地的晶塔已断开连接</RC_SkyPylon_EntranceMissing>
+  <RC_SkyPylon_ExitMissing>空岛的返程晶塔已断开连接</RC_SkyPylon_ExitMissing>
+  <RC_SkyPylon_Ready>空岛晶塔待命</RC_SkyPylon_Ready>
+  <RC_SkyPylon_Open>开启空岛连接</RC_SkyPylon_Open>
+  <RC_SkyPylon_OpenDesc>开启新连接时，房屋空岛和天湖空岛各占 35%，嘉登空岛占 30%</RC_SkyPylon_OpenDesc>
+  <RC_SkyPylon_OpenSelectDesc>选择要连接的目标空岛地形</RC_SkyPylon_OpenSelectDesc>
+  <RC_SkyPylon_KindHouse>房屋空岛</RC_SkyPylon_KindHouse>
+  <RC_SkyPylon_KindLake>天湖空岛</RC_SkyPylon_KindLake>
+  <RC_SkyPylon_KindDraedonLab>嘉登低轨实验室</RC_SkyPylon_KindDraedonLab>
+  <RC_Portal_KindRandom>随机地形</RC_Portal_KindRandom>
+  <RC_SkyPylon_OpenDraedon>已连接嘉登低轨实验室</RC_SkyPylon_OpenDraedon>
+  <RC_SkyPylon_OpenLake>已连接天湖空岛</RC_SkyPylon_OpenLake>
+  <RC_SkyPylon_OpenHouse>已连接房屋空岛</RC_SkyPylon_OpenHouse>
+  <RC_SkyPylon_OpenFailed>未能连接空岛</RC_SkyPylon_OpenFailed>
+  <RC_SkyPylon_Close>关闭空岛连接</RC_SkyPylon_Close>
+  <RC_SkyPylon_CloseDesc>舍弃这座空岛与留在岛上的物资，晶塔将在24 小时后准备就绪</RC_SkyPylon_CloseDesc>
+  <RC_SkyPylon_CloseConfirm>关闭后，这座空岛和留在岛上的物资都会消失，确定关闭连接？</RC_SkyPylon_CloseConfirm>
+  <RC_SkyPylon_PawnsRemain>空岛上还有人或动物，请先带他们返回</RC_SkyPylon_PawnsRemain>
+  <RC_SkyPylon_Closed>空岛连接已关闭</RC_SkyPylon_Closed>
+  <RC_SkyPylon_CloseFirst>拆除晶塔前必须先关闭空岛连接</RC_SkyPylon_CloseFirst>
+</LanguageData>

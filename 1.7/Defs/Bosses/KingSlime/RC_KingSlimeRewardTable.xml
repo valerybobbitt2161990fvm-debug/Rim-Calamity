@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_KingSlime</defName>
+    <drops>
+      <li><item>RC_Gel</item><count>30</count></li>
+      <li><item>RC_KingSlimeRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_CrownJewel</item></li>
+      <li><item>HORG_Tale_KingSlime</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

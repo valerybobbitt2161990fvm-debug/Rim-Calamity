@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_QueenBee</defName>
+    <label>queen bee</label>
+    <description>The queen rises when colonists break her egg. Watch the direction of her charges and use the hive walls as cover from her venomous stingers.</description>
+    <thingClass>RimCalamity.QueenBeePawn</thingClass>
+    <race><baseBodySize>4.5</baseBodySize><baseHealthScale>4</baseHealthScale></race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_QueenBeeKind</defName>
+    <label>queen bee</label>
+    <race>RC_QueenBee</race>
+    <combatPower>230</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Queen</texPath><drawSize>5.4</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+        <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Queen</texPath><drawSize>5.4</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_QueenBeeWorker</defName>
+    <label>hive worker bee</label>
+    <description>A small defender called out by the queen to chase intruders.</description>
+    <thingClass>RimCalamity.QueenBeeWorkerPawn</thingClass>
+    <race><baseBodySize>0.48</baseBodySize><baseHealthScale>0.25</baseHealthScale></race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_QueenBeeWorkerKind</defName>
+    <label>hive worker bee</label>
+    <race>RC_QueenBeeWorker</race>
+    <combatPower>18</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages>
+      <li>
+        <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Worker</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+        <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Worker</texPath><drawSize>1.35</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_QueenBeeStinger</defName>
+    <label>venomous stinger</label>
+    <thingClass>RimCalamity.QueenBeeStinger</thingClass>
+    <graphicData><texPath>RimCalamity/QueenBee/Stinger</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>8</damageAmountBase><armorPenetrationBase>0</armorPenetrationBase><speed>23</speed></projectile>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_QueenBeeVenom</defName>
+    <label>bee venom</label>
+    <description>Venom from the queen's stinger slows movement for a short time.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>0.88</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>540</disappearsAfterTicks></li></comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_QueenBeeNest</defName>
+    <label>queen bee egg</label>
+    <description>A wax-encased larva in the main hall of the giant bee hive. Attack and break the egg or have a colonist break it by hand to summon the queen.</description>
+    <thingClass>RimCalamity.QueenBeeNest</thingClass>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/QueenBee/Nest</texPath><drawSize>(3.8,3.8)</drawSize><drawRotated>false</drawRotated></graphicData>
+    <size>(3,3)</size>
+    <rotatable>false</rotatable>
+    <passability>Impassable</passability>
+    <useHitPoints>true</useHitPoints>
+    <destroyable>true</destroyable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases><MaxHitPoints>60</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><isInert>true</isInert><isTargetable>true</isTargetable><draftAttackNonDeconstructable>true</draftAttackNonDeconstructable><deconstructible>false</deconstructible><claimable>false</claimable></building>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>TriggerObject</useJob><useLabel>Break the egg (summons the Queen Bee)</useLabel><useDuration>90</useDuration></li>
+      <li Class="RimCalamity.CompProperties_DisturbQueenBeeNest" />
+    </comps>
+  </ThingDef>
+</Defs>

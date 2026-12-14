@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Snapthorn.label>草鞭</RC_Snapthorn.label>
+  <RC_Snapthorn.description>由丛林藤蔓和坚硬蜂刺编成的鞭子\n\n有效命中血肉生物时有20%概率使其中毒3秒，每秒受到1点腐蚀伤害；重复中毒刷新持续时间</RC_Snapthorn.description>
+  <RC_Snapthorn.tools.0.label>鞭柄</RC_Snapthorn.tools.0.label>
+  <RC_SnapthornDamage.label>草鞭抽击</RC_SnapthornDamage.label>
+  <RC_SnapthornSwing.label>草鞭抽击</RC_SnapthornSwing.label>
+</LanguageData>

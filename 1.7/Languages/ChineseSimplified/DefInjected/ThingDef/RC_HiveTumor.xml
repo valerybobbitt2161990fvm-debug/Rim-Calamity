@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_HiveTumor.label>腐化肿瘤</RC_HiveTumor.label>
+  <RC_HiveTumor.description>一团不断搏动的腐化组织，偶尔可在腐化之地的地表找到</RC_HiveTumor.description>
+  <RC_HiveTumor.comps.CompUsable.useLabel>撕开腐化肿瘤（召唤腐巢意志）</RC_HiveTumor.comps.CompUsable.useLabel>
+  <RC_PerforatorCyst.label>血肉囊</RC_PerforatorCyst.label>
+  <RC_PerforatorCyst.description>一个被血液撑得鼓胀的囊体，偶尔可在猩红之地的地表找到</RC_PerforatorCyst.description>
+  <RC_PerforatorCyst.comps.CompUsable.useLabel>撕开血肉囊（召唤血肉宿主）</RC_PerforatorCyst.comps.CompUsable.useLabel>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AquaticUrchin.label>水生海胆</RC_AquaticUrchin.label>
+  <RC_AquaticUrchin.description>适应硫磺海酸性水域的海胆，通常静静停留在水底，受到攻击后，只会刺伤仍停留在近身范围内的攻击者</RC_AquaticUrchin.description>
+  <RC_Gnasher.label>噬咬龟</RC_Gnasher.label>
+  <RC_Gnasher.description>背负厚重尖壳的变异鳄龟，生活在硫磺海浅水和附近岸边，平时缓慢游荡；受袭后会用坚硬的颚近身自卫</RC_Gnasher.description>
+  <RC_Toxicatfish.label>剧毒鲶鱼</RC_Toxicatfish.label>
+  <RC_Toxicatfish.description>适应酸性海水的鲶鱼，在浅水、深水和海沟中游动，遭到攻击后只在水中短暂追咬攻击者</RC_Toxicatfish.description>
+  <RC_Trasher.label>拾荒鳄</RC_Trasher.label>
+  <RC_Trasher.description>栖息在硫磺海水域与岸边的两栖鳄类，平时中立，不把殖民者当作猎物；受袭后短暂反击，伤势严重时移动得更快</RC_Trasher.description>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BreakerBlade.label>毁灭刃</RC_BreakerBlade.label>
+  <RC_BreakerBlade.description>巨大的宽刃剑，对生命状态高于 90% 的目标，直接近战命中造成 2.5 倍伤害</RC_BreakerBlade.description>
+  <RC_Carnage.label>血腥屠戮</RC_Carnage.label>
+  <RC_Carnage.description>直接命中造成短暂重度出血，击杀敌对生物时散出 6 枚血液弹；血液弹命中敌人时，以实际伤害的 7.5% 治疗使用者的普通伤口，每枚最多治疗 1 点</RC_Carnage.description>
+  <RC_Pwnhammer.label>神锤</RC_Pwnhammer.label>
+  <RC_Pwnhammer.description>血肉之墙掉落的镀金重锤，持有时采矿速度提高 15%</RC_Pwnhammer.description>
+  <RC_ClockworkAssaultRifle.label>发条式突击步枪</RC_ClockworkAssaultRifle.label>
+  <RC_ClockworkAssaultRifle.description>以三发点射攻击的发条步枪</RC_ClockworkAssaultRifle.description>
+  <RC_LaserRifle.label>激光步枪</RC_LaserRifle.label>
+  <RC_LaserRifle.description>发射红色魔法激光，最多贯穿 3 个敌人</RC_LaserRifle.description>
+  <RC_Meowthrower.label>喵星人喷火器</RC_Meowthrower.label>
+  <RC_Meowthrower.description>喷射粉蓝色短程火焰，火焰最多贯穿 3 个敌人</RC_Meowthrower.description>
+  <RC_BlastBarrel.label>爆破桶</RC_BlastBarrel.label>
+  <RC_BlastBarrel.description>投出滚动的爆破桶，穿过沿途敌人；碰壁或到达射程后炸出 8 枚燃烧碎片，碎片造成短暂狱火灼烧</RC_BlastBarrel.description>
+  <RC_Firecracker.label>鞭炮</RC_Firecracker.label>
+  <RC_Firecracker.description>抽中敌人后留下持续 5 秒的引爆标记，所属召唤物或哨兵下一次有效命中会消耗标记，引发伤害为该次攻击 2.75 倍的小范围爆炸，爆炸无友伤，也不会再次触发召唤物连锁效果</RC_Firecracker.description>
+  <RC_BlackHawkRemote.label>黑鹰遥控器</RC_BlackHawkRemote.label>
+  <RC_BlackHawkRemote.description>召唤一架占用 1 个召唤栏位的黑鹰战机，跟随主人并向敌人射击</RC_BlackHawkRemote.description>
+  <RC_BlackHawkMinion.label>黑鹰战机</RC_BlackHawkMinion.label>
+  <RC_WarriorEmblem.label>战士徽章</RC_WarriorEmblem.label>
+  <RC_WarriorEmblem.description>近战伤害提高 15%，血肉之墙掉落</RC_WarriorEmblem.description>
+  <RC_RangerEmblem.label>游侠徽章</RC_RangerEmblem.label>
+  <RC_RangerEmblem.description>射手伤害提高 15%</RC_RangerEmblem.description>
+  <RC_SorcererEmblem.label>巫士徽章</RC_SorcererEmblem.label>
+  <RC_SorcererEmblem.description>魔法伤害提高 15%</RC_SorcererEmblem.description>
+  <RC_SummonerEmblem.label>召唤师徽章</RC_SummonerEmblem.label>
+  <RC_SummonerEmblem.description>召唤物与鞭子伤害提高 15%</RC_SummonerEmblem.description>
+  <RC_DemonHeart.label>恶魔之心</RC_DemonHeart.label>
+  <RC_DemonHeart.description>永久为使用者增加 1 个 RC 饰品栏位，使上限由 4件变为 5 件</RC_DemonHeart.description>
+  <RC_DemonHeart.comps.CompUsable.useLabel>使用恶魔之心</RC_DemonHeart.comps.CompUsable.useLabel>
+  <RC_WallOfFleshRelic.label>血肉之墙圣物</RC_WallOfFleshRelic.label>
+  <RC_WallOfFleshRelic.description>立于基座上的金色血肉之墙雕像</RC_WallOfFleshRelic.description>
+</LanguageData>

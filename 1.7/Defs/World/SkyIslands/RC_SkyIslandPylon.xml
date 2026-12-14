@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_SkyIslandPylon</defName>
+    <label>sky island pylon</label>
+    <description>Links the colony to a floating island. Each new connection leads to a house island (35%), a sky lake island (35%), or Draedon's low-orbit lab (30%). Closing the connection discards the island and starts a 24-hour cooldown.</description>
+    <thingClass>RimCalamity.SkyIslandPylon</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/SkyIsland/Pylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.85,2.65)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <passability>Standable</passability>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <designationCategory>RC_Architect</designationCategory>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList><Steel>80</Steel><ComponentIndustrial>2</ComponentIndustrial><WoodLog>20</WoodLog></costList>
+    <statBases><WorkToBuild>3200</WorkToBuild><Flammability>0</Flammability><Mass>28</Mass><Beauty>6</Beauty></statBases>
+    <researchPrerequisites><li>HORG_Research_Awakening</li></researchPrerequisites>
+    <building><deconstructible>true</deconstructible><isTargetable>false</isTargetable><claimable>false</claimable></building>
+    <portal>
+      <pocketMapGenerator>RC_SkyIslandPocket</pocketMapGenerator>
+      <pocketMapSize>100</pocketMapSize>
+      <exitDef>RC_SkyIslandExit</exitDef>
+    </portal>
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps><li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(86,188,211,0)</glowColor></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PocketMapExit">
+    <defName>RC_SkyIslandExit</defName>
+    <label>return sky island pylon</label>
+    <description>Returns the expedition to the colony. Returning leaves the connection open.</description>
+    <thingClass>RimCalamity.SkyIslandExit</thingClass>
+    <graphicData>
+      <texPath>RimCalamity/SkyIsland/Pylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.4,2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <portal />
+    <inspectorTabs><li>ITab_ContentsMapPortal</li></inspectorTabs>
+    <comps><li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(86,188,211,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

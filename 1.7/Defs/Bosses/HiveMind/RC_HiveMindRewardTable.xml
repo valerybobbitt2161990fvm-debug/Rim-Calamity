@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_HiveMind</defName>
+    <drops>
+      <li><item>HORG_Tale_HiveMind</item></li>
+      <li><item>RC_HiveMindRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_RottenBrain</item></li>
+      <li><item>RC_PerfectDark</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

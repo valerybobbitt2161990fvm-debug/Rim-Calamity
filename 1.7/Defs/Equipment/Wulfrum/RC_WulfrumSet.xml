@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RimCalamity.Framework.Equipment.EquipmentSetDef>
+    <defName>RC_WulfrumSummonerSet</defName><label>钨钢召唤师套装</label>
+    <description>钨钢召唤师套装效果：额外获得一个召唤栏位和10%召唤物伤害系数</description>
+    <requiredApparel><li>RC_WulfrumHat</li><li>RC_WulfrumJacket</li><li>RC_WulfrumOveralls</li></requiredApparel>
+    <statOffsets><RC_SummonCapacity>1</RC_SummonCapacity><RC_SummonDamageFactor>0.10</RC_SummonDamageFactor></statOffsets>
+    <statusHediff>RC_WulfrumSummonerSetStatus</statusHediff>
+  </RimCalamity.Framework.Equipment.EquipmentSetDef>
+  <HediffDef>
+    <defName>RC_WulfrumSummonerSetStatus</defName>
+    <label>wulfrum summoner set</label>
+    <description>All three wulfrum summoner pieces are worn.\n\nSummon capacity: +1\nSummon damage factor: +10%</description>
+    <hediffClass>RimCalamity.Framework.Equipment.Hediff_EquipmentSetReadout</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+</Defs>

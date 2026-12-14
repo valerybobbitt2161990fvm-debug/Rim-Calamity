@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Burn's native injury/heat-armor worker, marked ranged so shield belts can absorb it. -->
+  <DamageDef ParentName="Flame">
+    <defName>RC_GelSparkBurn</defName>
+    <label>spark burn</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <isRanged>true</isRanged>
+    <isExplosive>false</isExplosive>
+  </DamageDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>RC_SparkSprayer</defName>
+    <label>spark sprayer</label>
+    <description>A compact gel-fed sprayer that fires three small sparks in a rapid burst. Each spark inflicts light burns and can continue through creatures, igniting flammable targets along its path. Walls and shields stop the sparks. Gel is used during construction; no separate ammunition is required.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/Weapon/SparkSprayer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.15</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>3500</WorkToMake>
+      <Mass>2.1</Mass>
+      <AccuracyTouch>0.90</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <RC_Gel>40</RC_Gel>
+      <Steel>20</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>HORG_Research_KingSlime</researchPrerequisite>
+      <skillRequirements><Crafting>3</Crafting></skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <displayPriority>440</displayPriority>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_GelSpark</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>18</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>3</muzzleFlashScale>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>5</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_GelSpark</defName>
+    <label>gel spark</label>
+    <thingClass>RimCalamity.GelSpark</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/GelSpark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>RC_GelSparkBurn</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>24</speed>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+    </projectile>
+  </ThingDef>
+</Defs>

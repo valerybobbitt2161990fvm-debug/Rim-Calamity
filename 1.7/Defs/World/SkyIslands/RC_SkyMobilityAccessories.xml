@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_ShinyRedBalloon</defName>
+    <label>shiny red balloon</label>
+    <description>A buoyant balloon found in a Skyware chest. Grants a jump to a standable location within 6 cells, with a 10-second cooldown. The jump can cross walls and roofs. Occupies one of the three Rim Calamity accessory slots.</description>
+    <thingClass>RimCalamity.Apparel_ShinyRedBalloon</thingClass>
+    <graphicData><texPath>RimCalamity/SkyLoot/ShinyRedBalloon</texPath></graphicData>
+    <statBases><Mass>0.1</Mass></statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_FledglingWings</defName>
+    <label>fledgling wings</label>
+    <description>A small pair of wings found in a Skyware chest. Grants short flight to a standable location within 8 cells, with a 10-second cooldown. The entire flight must be free of walls, closed doors and roofs. Occupies one of the three Rim Calamity accessory slots.</description>
+    <thingClass>RimCalamity.Apparel_FledglingWings</thingClass>
+    <graphicData><texPath>RimCalamity/SkyLoot/FledglingWings</texPath></graphicData>
+    <statBases><Mass>0.3</Mass></statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+      <useWornGraphicMask>false</useWornGraphicMask>
+      <!-- Explicit body node uses the three facing textures directly, without
+           looking for separate Male/Female/Fat/Hulk/Thin worn-graphic paths. -->
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Fledgling wings</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_ClonedApparel</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Body</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <texPath>RimCalamity/SkyLoot/Worn/FledglingWings</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>93</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <drawData>
+            <scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+            <defaultData><offset>(0,0,0.06)</offset></defaultData>
+            <!-- Use the native backpack layering: behind the torso from the
+                 front, above the back of coats/armor from behind. -->
+            <dataSouth><layer>-3</layer></dataSouth>
+            <dataEast><offset>(-0.10,0,0.06)</offset></dataEast>
+            <dataWest><offset>(0.10,0,0.06)</offset></dataWest>
+          </drawData>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>RC_BalloonFlyer</defName>
+    <label>balloon jump</label>
+    <thingClass>RimCalamity.SkyMobilityFlyer</thingClass>
+    <pawnFlyer><flightDurationMin>0.6</flightDurationMin><flightSpeed>8</flightSpeed><heightFactor>2.4</heightFactor></pawnFlyer>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>RC_FledglingFlyer</defName>
+    <label>short flight</label>
+    <thingClass>RimCalamity.SkyMobilityFlyer</thingClass>
+    <pawnFlyer><flightDurationMin>0.6</flightDurationMin><flightSpeed>9</flightSpeed><heightFactor>0.65</heightFactor></pawnFlyer>
+  </ThingDef>
+</Defs>

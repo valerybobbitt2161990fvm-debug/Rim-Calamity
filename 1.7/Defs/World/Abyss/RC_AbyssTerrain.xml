@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GenStepDef>
+    <defName>RC_AbyssTerrain</defName>
+    <order>100</order>
+    <genStep Class="RimCalamity.GenStep_AbyssTerrain" />
+  </GenStepDef>
+
+  <!-- Walkable underwater bed, following the existing Sunken Sea adaptation. -->
+  <TerrainDef Name="RC_AbyssBedBase" ParentName="NaturalTerrainBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/Sand</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <pathCost>3</pathCost>
+    <fertility>0</fertility>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li></affordances>
+    <statBases><Beauty>0</Beauty><BeautyOutdoors>0</BeautyOutdoors></statBases>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssUpperBed</defName><label>sulphuric depths seabed</label>
+    <description>A submerged passage through the first layer of the Abyss. Expeditions can traverse this seabed.</description>
+    <color>(88,140,131)</color><renderPrecedence>361</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssLowerBed</defName><label>murky abyss seabed</label>
+    <description>A dark submerged passage through the second layer of the Abyss. Expeditions can traverse this seabed.</description>
+    <color>(62,98,111)</color><renderPrecedence>363</renderPrecedence><pathCost>4</pathCost>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssUpperShelf</defName><label>submerged shale shelf</label>
+    <description>Silt gathered against the fractured ledges of the Sulphuric Depths.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><color>(105,136,117)</color><renderPrecedence>362</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssLowerShelf</defName><label>submerged abyss gravel shelf</label>
+    <description>Coarse dark sediment gathered against the ledges of the Murky Waters.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><color>(80,100,110)</color><renderPrecedence>364</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssShaleFloor</defName><label>sulphurous shale bedrock</label>
+    <description>Muted grey-olive stone beneath the upper Abyss.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><color>(78,84,70)</color><renderPrecedence>359</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_AbyssBedBase">
+    <defName>RC_AbyssGravelFloor</defName><label>abyss gravel bedrock</label>
+    <description>Dense blue-grey stone beneath the Murky Waters.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath><color>(45,51,69)</color><renderPrecedence>360</renderPrecedence>
+  </TerrainDef>
+
+  <ThingDef ParentName="SandstoneBase">
+    <defName>RC_AbyssShaleRock</defName><label>sulphurous shale</label>
+    <description>Layered sulphurous stone forming the walls and ledges of the upper Abyss. Mining can recover sulphurous stone chunks for stonecutting.</description>
+    <graphicData><color>(105,109,91)</color></graphicData>
+    <building>
+      <isNaturalRock>false</isNaturalRock><claimable>false</claimable>
+      <mineableThing>RC_SulphurousSandstoneChunk</mineableThing><mineableYield>1</mineableYield><mineableDropChance>0.25</mineableDropChance>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite><smoothedThing />
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="RockBase">
+    <defName>RC_AbyssGravelRock</defName><label>abyss gravel formation</label>
+    <description>Dense blue-grey gravel compressed into the walls of the second Abyss layer. Mining recovers coarse abyss gravel.</description>
+    <graphicData><color>(65,73,98)</color></graphicData>
+    <statBases><MaxHitPoints>650</MaxHitPoints></statBases>
+    <building>
+      <isNaturalRock>false</isNaturalRock><claimable>false</claimable>
+      <mineableThing>RC_AbyssGravel</mineableThing><mineableYield>8</mineableYield><mineableDropChance>1</mineableDropChance>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite><smoothedThing />
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_AbyssGravel</defName><label>abyss gravel</label>
+    <description>Coarse blue-grey mineral fragments gathered from the Murky Waters.</description>
+    <graphicData><texPath>Things/Item/Chunk/ChunkStone</texPath><graphicClass>Graphic_Random</graphicClass><color>(65,73,98)</color><drawSize>0.6</drawSize></graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories><stackLimit>75</stackLimit>
+    <statBases><MaxHitPoints>100</MaxHitPoints><MarketValue>0.5</MarketValue><Mass>0.5</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_PlantyMush</defName><label>planty mush</label>
+    <description>Compacted organic matter from the vegetation-covered ledges of the second Abyss layer.</description>
+    <graphicData><texPath>Things/SunkenSea/SeaGrass</texPath><graphicClass>Graphic_Single</graphicClass><color>(171,177,108)</color><drawSize>0.55</drawSize></graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories><stackLimit>75</stackLimit>
+    <statBases><MaxHitPoints>80</MaxHitPoints><MarketValue>1.2</MarketValue><Mass>0.2</Mass><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingNaturalBase">
+    <defName>RC_PlantyMushPatch</defName><label>planty mush growth</label>
+    <description>A low mat of organic material rooted beside an abyss gravel ledge. It can be gathered by mining.</description>
+    <thingClass>Mineable</thingClass><mineable>true</mineable><rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability><pathCost>4</pathCost><fillPercent>0.05</fillPercent><holdsRoof>false</holdsRoof><filthLeaving />
+    <graphicData><texPath>Things/SunkenSea/SeaGrass</texPath><graphicClass>Graphic_Single</graphicClass><color>(171,177,108)</color><drawSize>(1.7,1.3)</drawSize></graphicData>
+    <statBases><MaxHitPoints>90</MaxHitPoints><Beauty>2</Beauty><Flammability>0</Flammability></statBases>
+    <building><isResourceRock>true</isResourceRock><isNaturalRock>false</isNaturalRock><mineableThing>RC_PlantyMush</mineableThing><mineableYield>8</mineableYield><mineableDropChance>1</mineableDropChance><deconstructible>false</deconstructible><mineablePreventMeteorite>true</mineablePreventMeteorite></building>
+  </ThingDef>
+
+  <ThingDef Name="RC_AbyssStaticFloraBase" ParentName="BuildingNaturalBase" Abstract="True">
+    <thingClass>Building</thingClass><rotatable>false</rotatable><tickerType>Never</tickerType>
+    <altitudeLayer>Building</altitudeLayer><passability>Standable</passability><fillPercent>0</fillPercent><filthLeaving />
+    <graphicData><graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType></graphicData>
+    <statBases><MaxHitPoints>70</MaxHitPoints><Beauty>2</Beauty><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><isInert>true</isInert><isTargetable>false</isTargetable></building>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssStaticFloraBase">
+    <defName>RC_AbyssCoral</defName><label>sulphur tentacle coral</label>
+    <description>A small coral colony whose faint blue light outlines a ledge in the Sulphuric Depths.</description>
+    <graphicData><texPath>Things/SunkenSea/CoralBranch</texPath><color>(143,189,177)</color><drawSize>(1.65,1.65)</drawSize></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>3.2</glowRadius><glowColor>(90,150,155,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_AbyssStaticFloraBase">
+    <defName>RC_AbyssKelp</defName><label>abyss kelp</label>
+    <description>Dark kelp with a faint amber glow, growing beside the ledges of the Murky Waters.</description>
+    <graphicData><texPath>Things/SunkenSea/SeaKelpShort</texPath><color>(172,159,94)</color><drawSize>(1.4,1.65)</drawSize></graphicData>
+    <comps><li Class="CompProperties_Glower"><glowRadius>2.4</glowRadius><glowColor>(145,112,59,0)</glowColor></li></comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_WulfrumBattery</defName><label>wulfrum battery</label>
+    <description>A compact battery salvaged from a wulfrum robot. Increases whip and minion damage by 7% and lets minions cast a pale green light, which can be switched off. Kills by the wearer or their minions have a 50% chance to yield an extra wulfrum scrap when defeating a wulfrum robot. Its damage bonus stacks with the Jelly-Charged Battery. Wulfrum robots have a 7% chance to drop one.</description>
+    <thingClass>RimCalamity.Apparel_SummonerAccessory</thingClass>
+    <graphicData><texPath>RimCalamity/Summoner/Accessories/WulfrumBattery</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.58</drawSize></graphicData>
+    <statBases><MarketValue>280</MarketValue><WorkToMake>4800</WorkToMake></statBases>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+    <equippedStatOffsets><RC_SummonDamageFactor>0.07</RC_SummonDamageFactor><RC_WhipDamageFactor>0.07</RC_WhipDamageFactor></equippedStatOffsets>
+    <modExtensions><li Class="RimCalamity.SummonerAccessorySettings"><dropChance>0.07</dropChance><extraScrapChance>0.50</extraScrapChance><minionLight>true</minionLight><lightRadius>4</lightRadius><lightColor>(150,225,105,0)</lightColor></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_VoltaicJelly</defName><label>voltaic jelly</label>
+    <description>A living jelly with a restless electric charge. Adds one minion slot. Minion hits have a 20% chance to electrify an enemy for 1 second: it takes 2.5 burn damage per second while still, or 10 while moving, before armor. Repeated shocks refresh the duration. The slot and discharge chance do not stack with the Jelly-Charged Battery. Adult Ghost Bells have a 20% chance to drop it after the Desert Scourge is defeated.</description>
+    <thingClass>RimCalamity.Apparel_SummonerAccessory</thingClass>
+    <graphicData><texPath>RimCalamity/Summoner/Accessories/VoltaicJelly</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.58</drawSize></graphicData>
+    <statBases><MarketValue>280</MarketValue><WorkToMake>4800</WorkToMake></statBases>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+    <equippedStatOffsets><RC_SummonCapacity>1</RC_SummonCapacity></equippedStatOffsets>
+    <modExtensions><li Class="RimCalamity.SummonerAccessorySettings"><dropChance>0.20</dropChance><staticChance>0.20</staticChance><staticDurationTicks>60</staticDurationTicks><staticPulseTicks>12</staticPulseTicks><staticIdleDamagePerSecond>2.5</staticIdleDamagePerSecond><staticMovingDamagePerSecond>10</staticMovingDamagePerSecond></li></modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_JellyChargedBattery</defName><label>jelly-charged battery</label>
+    <description>A wulfrum battery brought to life by charged jelly. Adds one minion slot and increases whip and minion damage by 7%. Minion hits have a 20% chance to electrify an enemy for 1 second: 2.5 burn damage per second while still, or 10 while moving, before armor. Once per second, a minion hit also launches a small energy ball from the wearer, dealing 15 base burn damage and electrifying its victim for 1.5 seconds. Repeated shocks refresh the duration. Its slot and discharge chance do not stack with Voltaic Jelly. It provides neither the Wulfrum Battery's light nor its extra scrap.</description>
+    <thingClass>RimCalamity.Apparel_SummonerAccessory</thingClass>
+    <graphicData><texPath>RimCalamity/Summoner/Accessories/JellyChargedBattery</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.58</drawSize></graphicData>
+    <statBases><MarketValue>650</MarketValue><WorkToMake>4800</WorkToMake></statBases>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+    <equippedStatOffsets><RC_SummonCapacity>1</RC_SummonCapacity><RC_SummonDamageFactor>0.07</RC_SummonDamageFactor><RC_WhipDamageFactor>0.07</RC_WhipDamageFactor></equippedStatOffsets>
+    <modExtensions><li Class="RimCalamity.SummonerAccessorySettings"><staticChance>0.20</staticChance><staticDurationTicks>60</staticDurationTicks><staticPulseTicks>12</staticPulseTicks><staticIdleDamagePerSecond>2.5</staticIdleDamagePerSecond><staticMovingDamagePerSecond>10</staticMovingDamagePerSecond><orbDamage>15</orbDamage><orbStaticDurationTicks>90</orbStaticDurationTicks><orbCooldownTicks>60</orbCooldownTicks><orbSpeed>0.28</orbSpeed><orbLifeTicks>120</orbLifeTicks></li></modExtensions>
+    <costList><RC_WulfrumBattery>1</RC_WulfrumBattery><RC_VoltaicJelly>1</RC_VoltaicJelly><RC_PurifiedGel>10</RC_PurifiedGel><RC_EnergyCore>2</RC_EnergyCore></costList>
+    <recipeMaker><workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking><soundWorking>Recipe_Smith</soundWorking><recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li></recipeUsers><skillRequirements><Crafting>4</Crafting></skillRequirements></recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_SpiritGlyph</defName><label>spirit glyph</label>
+    <description>An engraved charm resonating with the attacks of summoned creatures. Each successful minion hit grants one random blessing for 2 seconds: 10% more whip and minion damage, 4 percentage points of sharp, blunt and heat armor, or healing 0.5 ordinary wound severity each second. Different blessings can coexist; repeating a blessing refreshes it. Removing the glyph ends its blessings.</description>
+    <thingClass>RimCalamity.Apparel_SummonerAccessory</thingClass>
+    <graphicData><texPath>RimCalamity/Summoner/Accessories/SpiritGlyph</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.58</drawSize></graphicData>
+    <statBases><MarketValue>650</MarketValue><WorkToMake>3600</WorkToMake></statBases>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+    <modExtensions><li Class="RimCalamity.SummonerAccessorySettings"><glyphBuffDurationTicks>120</glyphBuffDurationTicks></li></modExtensions>
+    <costList><RC_SeaPrism>5</RC_SeaPrism><BlocksSlate>15</BlocksSlate></costList>
+    <recipeMaker><workSpeedStat>GeneralLaborSpeed</workSpeedStat><workSkill>Crafting</workSkill><effectWorking>Smith</effectWorking><soundWorking>Recipe_Smith</soundWorking><recipeUsers><li>FueledSmithy</li><li>ElectricSmithy</li></recipeUsers><skillRequirements><Crafting>3</Crafting></skillRequirements></recipeMaker>
+  </ThingDef>
+  <ThingDef><defName>RC_SummonerStaticCharge</defName><label>static charge</label>
+    <thingClass>RimCalamity.SummonerStaticCharge</thingClass><category>Ethereal</category><altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable><rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef><defName>RC_SummonerEnergyOrb</defName><label>energy ball</label>
+    <thingClass>RimCalamity.SummonerEnergyOrb</thingClass><category>Ethereal</category><altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType><useHitPoints>false</useHitPoints><selectable>false</selectable><rotatable>false</rotatable>
+  </ThingDef>
+  <HediffDef><defName>RC_SpiritGlyphMight</defName><label>spirit blessing: might</label><description>Whip and minion damage is increased by 10%.</description>
+    <hediffClass>RimCalamity.Hediff_SpiritGlyph</hediffClass><isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><stages><li><statOffsets><RC_SummonDamageFactor>0.10</RC_SummonDamageFactor><RC_WhipDamageFactor>0.10</RC_WhipDamageFactor></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef><defName>RC_SpiritGlyphWard</defName><label>spirit blessing: ward</label><description>Sharp, blunt and heat armor are each increased by 4 percentage points.</description>
+    <hediffClass>RimCalamity.Hediff_SpiritGlyph</hediffClass><isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><stages><li><statOffsets><ArmorRating_Sharp>0.04</ArmorRating_Sharp><ArmorRating_Blunt>0.04</ArmorRating_Blunt><ArmorRating_Heat>0.04</ArmorRating_Heat></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef><defName>RC_SpiritGlyphRenewal</defName><label>spirit blessing: renewal</label><description>Heals 0.5 ordinary wound severity per second. Does not restore missing parts or heal permanent wounds.</description>
+    <hediffClass>RimCalamity.Hediff_SpiritGlyph</hediffClass><isBad>false</isBad><initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity><stages><li></li></stages><modExtensions><li Class="RimCalamity.SpiritGlyphBuffSettings"><healPerSecond>0.5</healPerSecond></li></modExtensions>
+  </HediffDef>
+</Defs>

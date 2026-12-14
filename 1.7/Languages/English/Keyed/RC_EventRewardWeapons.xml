@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_EquipSpikyBallStack>Equip stack of spiky balls ({0})</RC_EquipSpikyBallStack>
+  <RC_ClearSpikyBall>Clear ball</RC_ClearSpikyBall>
+  <RC_ClearSpikyBallDesc>Remove this deployed ball. It cannot be recovered as an item.</RC_ClearSpikyBallDesc>
+  <RC_SpikyBallRemaining>Contacts remaining: {0}
+Time remaining: {1} seconds</RC_SpikyBallRemaining>
+</LanguageData>

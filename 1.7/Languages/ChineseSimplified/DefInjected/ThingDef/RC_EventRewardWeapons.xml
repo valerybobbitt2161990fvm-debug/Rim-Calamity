@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Toxibow.label>毒弓</RC_Toxibow.label>
+  <RC_ParasiticScepter.label>寄生权杖</RC_ParasiticScepter.label>
+  <RC_Harpoon.label>鱼叉</RC_Harpoon.label>
+  <RC_SpikyBall.label>尖球</RC_SpikyBall.label>
+  <RC_ToxibowArrow.label>剧毒箭</RC_ToxibowArrow.label>
+  <RC_ParasiticLeechProjectile.label>放射性水蛭</RC_ParasiticLeechProjectile.label>
+  <RC_HarpoonProjectile.label>锁链鱼叉</RC_HarpoonProjectile.label>
+  <RC_SpikyBallProjectile.label>投出的尖球</RC_SpikyBallProjectile.label>
+  <RC_ParasiticLeechLatch.label>附着的水蛭</RC_ParasiticLeechLatch.label>
+  <RC_SpikyBallField.label>落地尖球</RC_SpikyBallField.label>
+  <RC_Toxibow.description>发射缓慢的剧毒箭，造成12点命中伤害，并在1.2格内溅射6点辐射伤害，命中血肉目标后留下8秒辐射，每秒造成0.5点伤害，重复命中只刷新时间，溅射不伤及友军或建筑</RC_Toxibow.description>
+  <RC_ParasiticScepter.description>三连发放射性水蛭，每只命中造成4点伤害，并附着在血肉目标身上3秒，每秒造成1点辐射伤害，单个目标最多附着3只</RC_ParasiticScepter.description>
+  <RC_Harpoon.description>发射一柄由锁链牵引的鱼叉，最多穿透3个目标后回收；撞墙或达到最大射程也会回收，回收过程不再造成伤害，命中血肉目标留下8秒流血，每秒造成0.5点伤害并暂停自然愈合，哥布林入侵敌人有2%概率掉落</RC_Harpoon.description>
+  <RC_SpikyBall.description>落地后持续80秒，或接触敌人7次后消失，每次造成6点伤害，无法减速或打出硬直，不会伤害友军，同格尖球相互替换，地图最多保留64颗，同一目标每0.75秒最多受到一次接触伤害</RC_SpikyBall.description>
+</LanguageData>

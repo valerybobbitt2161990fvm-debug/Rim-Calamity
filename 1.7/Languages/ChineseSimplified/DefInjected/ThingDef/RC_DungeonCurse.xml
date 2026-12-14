@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonCursedGate.label>被诅咒的地牢大门</RC_DungeonCursedGate.label>
+  <RC_DungeonCursedGate.description>与老人交谈，击败骷髅王，就能打开这扇门</RC_DungeonCursedGate.description>
+  <RC_Skeletron.label>骷髅王</RC_Skeletron.label>
+  <RC_Skeletron.description>盘旋在地牢入口的骷髅王，普通难度仅在手掌拍击与低速头颅旋转撞击间切换；复仇难度下旋转移速恢复正常，手掌存活时头颅享有90%免伤并间歇发射单个骷髅弹，双手击破进入二阶段后会轮流施放三次三发扇射或十连射骷髅弹再转入旋转撞击；死亡难度骷髅弹弹速提高，且二阶段旋转状态下头颅拥有50%免伤</RC_Skeletron.description>
+  <RC_SkeletronHand.label>骷髅王之手</RC_SkeletronHand.label>
+  <RC_SkeletronHand.description>骷髅王之手</RC_SkeletronHand.description>
+</LanguageData>

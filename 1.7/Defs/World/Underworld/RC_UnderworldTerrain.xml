@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef Name="RC_UnderworldNaturalBase" ParentName="NaturalTerrainBase" Abstract="True">
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <fertility>0</fertility>
+    <pathCost>2</pathCost>
+    <takeFootprints>false</takeFootprints>
+    <holdSnowOrSand>false</holdSnowOrSand>
+    <affordances>
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+    </affordances>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldNaturalBase">
+    <defName>RC_UnderworldAsh</defName>
+    <label>underworld ash</label>
+    <description>厚重的灰烬覆盖在凝固的熔岩上，脚步会扬起细细的黑尘</description>
+    <color>(155,147,150)</color>
+    <renderPrecedence>330</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldNaturalBase">
+    <defName>RC_UnderworldBasalt</defName>
+    <label>cooled basalt</label>
+    <description>熔岩冷却后留下的暗色岩层，裂纹在坚硬的表面蜿蜒</description>
+    <color>(100,94,106)</color>
+    <renderPrecedence>331</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldNaturalBase">
+    <defName>RC_BrimstoneSlag</defName>
+    <label>brimstone slag</label>
+    <description>深红与焦黑交织的熔渣覆盖着古城遗址，炽热的裂隙藏在岩层深处</description>
+    <color>(142,83,95)</color>
+    <renderPrecedence>332</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldNaturalBase">
+    <defName>RC_ScorchedRemains</defName>
+    <label>scorched remains</label>
+    <description>被烈火反复灼烧的灰土，白色骨屑与暗红色的余烬散落其中</description>
+    <color>(170,119,123)</color>
+    <renderPrecedence>333</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef Name="RC_UnderworldLavaBase" Abstract="True">
+    <texturePath>RimCalamity/Underworld/Lava</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <passability>Impassable</passability>
+    <pathCost>10000</pathCost>
+    <renderPrecedence>345</renderPrecedence>
+    <fertility>0</fertility>
+    <changeable>false</changeable>
+    <takeFootprints>false</takeFootprints>
+    <holdSnowOrSand>false</holdSnowOrSand>
+    <canEverTerraform>false</canEverTerraform>
+    <forcePassableByFlyingPawns>true</forcePassableByFlyingPawns>
+    <filthAcceptanceMask>
+      <li>None</li>
+    </filthAcceptanceMask>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldLavaBase">
+    <defName>RC_UnderworldLava</defName>
+    <label>lava</label>
+    <description>缓慢翻涌的炽热熔岩，普通行走无法穿过</description>
+    <color>(255,230,205)</color>
+  </TerrainDef>
+  <TerrainDef ParentName="RC_UnderworldLavaBase">
+    <defName>RC_BrimstoneLava</defName>
+    <label>searing brimstone lava</label>
+    <description>硫火废墟中的暗红熔岩，炽热的液面无法供普通行走通过</description>
+    <color>(235,136,166)</color>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>RC_ObsidianBrickFloor</defName>
+    <label>obsidian brick paving</label>
+    <description>暗紫色黑曜石砖铺成的旧地面，边缘残留着火山灰</description>
+    <designationCategory IsNull="True" />
+    <texturePath>RimCalamity/Underworld/ObsidianBricks</texturePath>
+    <customShader>RC_UnderworldScaledFloor</customShader>
+    <customShaderParameters>
+      <_TileScale>2</_TileScale>
+    </customShaderParameters>
+    <color>(255,255,255)</color>
+    <renderPrecedence>385</renderPrecedence>
+    <edgeType>Hard</edgeType>
+    <holdSnowOrSand>false</holdSnowOrSand>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>RC_HellstoneBrickFloor</defName>
+    <label>hellstone brick paving</label>
+    <description>火红色的古老砖石，铺在地狱遗迹的房间与走廊中</description>
+    <designationCategory IsNull="True" />
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(148,67,48)</color>
+    <renderPrecedence>386</renderPrecedence>
+    <edgeType>Hard</edgeType>
+    <holdSnowOrSand>false</holdSnowOrSand>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>RC_BrimstoneSlabFloor</defName>
+    <label>brimstone slab paving</label>
+    <description>硫火古城留下的深红色石板，长年的侵蚀使接缝越发明显</description>
+    <designationCategory IsNull="True" />
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(135,75,83)</color>
+    <renderPrecedence>387</renderPrecedence>
+    <edgeType>Hard</edgeType>
+    <holdSnowOrSand>false</holdSnowOrSand>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>RC_UnderworldHavocplate</defName>
+    <label>havocplate</label>
+    <description>地狱生物中心的耐热核心镀层，深红色装甲隔开了灼热的能源循环与检修通道</description>
+    <designationCategory IsNull="True" />
+    <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
+    <color>(110,48,51)</color>
+    <renderPrecedence>388</renderPrecedence>
+    <edgeType>Hard</edgeType>
+    <holdSnowOrSand>false</holdSnowOrSand>
+  </TerrainDef>
+</Defs>

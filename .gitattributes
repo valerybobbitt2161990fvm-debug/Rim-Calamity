@@ -1,0 +1,10 @@
+* text=auto
+*.cs text
+*.csproj text
+*.xml text
+*.md text
+*.glsl text
+*.png binary
+*.jpg binary
+*.ogg binary
+*.dll binary

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_Archerfish.label>射水鱼</RC_Archerfish.label>
+  <RC_Archerfish.description>能够发射水流的活体水枪，每次射击会射出一道最多贯穿两个目标的水流，以及一道同方向、射程更短、伤害更低的水环，水流造成持续两秒的激流效果，每秒造成1点内部损伤</RC_Archerfish.description>
+  <RC_BallOFugu.label>河豚链球</RC_BallOFugu.label>
+  <RC_BallOFugu.description>带毒的河豚连枷，短暂蓄力后甩出链球，命中目标或达到最大距离时收回，并释放六根追踪毒刺，链球造成持续三秒的中毒，毒刺造成持续两秒的中毒且最多贯穿两个目标</RC_BallOFugu.description>
+  <RC_BlackAnurian.label>黑尿鱼</RC_BlackAnurian.label>
+  <RC_BlackAnurian.description>这条奇异的鱼会同时吐出一颗沿弧线前进的紫色泡泡和两个较小的追踪浮游生物</RC_BlackAnurian.description>
+  <RC_Lionfish.label>狮子鱼</RC_Lionfish.label>
+  <RC_Lionfish.description>投出一条剧毒狮子鱼，命中后会附着在目标身上四秒，每个目标最多同时附着三条，每条每秒造成1.5点毒素损伤，附着结束时狮子鱼会无害地迸散</RC_Lionfish.description>
+  <RC_DepthCrusher.label>深渊碾碎者</RC_DepthCrusher.label>
+  <RC_DepthCrusher.description>沉重的旋转投刃，接触敌人或墙壁后最多反弹三次，每次反弹后碰撞伤害降低五分之一，撞墙释放一道追踪水能量，最终碎裂时释放三道，水能量会造成持续三秒的激流效果</RC_DepthCrusher.description>
+  <RC_HerringStaff.label>鲱鱼法杖</RC_HerringStaff.label>
+  <RC_HerringStaff.description>召唤由三条鲱鱼组成的鱼群，以一次协同冲刺攻击敌人</RC_HerringStaff.description>
+  <RC_HerringStaff.tools.0.label>杖身</RC_HerringStaff.tools.0.label>
+  <RC_HerringSchool.label>鲱鱼群</RC_HerringSchool.label>
+  <RC_HerringSchool.description>协同行动的三条鲱鱼，每次冲刺只结算一次攻击伤害</RC_HerringSchool.description>
+  <RC_ArcherfishWater.label>射水鱼水流</RC_ArcherfishWater.label>
+  <RC_ArcherfishRing.label>射水鱼水环</RC_ArcherfishRing.label>
+  <RC_BallOFuguHead.label>河豚链球头</RC_BallOFuguHead.label>
+  <RC_FuguSpike.label>河豚毒刺</RC_FuguSpike.label>
+  <RC_BlackAnurianBubble.label>深渊紫泡</RC_BlackAnurianBubble.label>
+  <RC_BlackAnurianPlankton.label>追踪浮游生物</RC_BlackAnurianPlankton.label>
+  <RC_LionfishShot.label>投掷狮子鱼</RC_LionfishShot.label>
+  <RC_DepthCrusherShot.label>旋转深渊碾碎者</RC_DepthCrusherShot.label>
+  <RC_DepthCrusherWater.label>追踪水能量</RC_DepthCrusherWater.label>
+  <RC_LionfishLatch.label>附着狮子鱼</RC_LionfishLatch.label>
+</LanguageData>

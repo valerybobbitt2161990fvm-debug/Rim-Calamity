@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DraedonLongRangeSensor.label>远程传感器阵列</RC_DraedonLongRangeSensor.label>
+  <RC_DraedonLongRangeSensor.description>嘉登密码破译基站的长距离感应组件，安装在已有解密计算机的基站上</RC_DraedonLongRangeSensor.description>
+  <RC_DraedonAdvancedDisplay.label>高级显示屏</RC_DraedonAdvancedDisplay.label>
+  <RC_DraedonAdvancedDisplay.description>嘉登密码破译基站的高分辨率显示模块</RC_DraedonAdvancedDisplay.description>
+</LanguageData>

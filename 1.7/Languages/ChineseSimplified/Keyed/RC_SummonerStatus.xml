@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SummonerMinionSlots>召唤栏位</RC_SummonerMinionSlots>
+  <RC_SummonerSentrySlots>哨兵栏位</RC_SummonerSentrySlots>
+  <RC_SummonerPanelTip>召唤栏位：{0} / {1}
+哨兵栏位：{2} / {3}
+
+倒地等情况下暂时收回的随从仍占用已保留的召唤栏位</RC_SummonerPanelTip>
+  <RC_SummonerWhipReady>主手已装备鞭子：召唤伤害无削弱</RC_SummonerWhipReady>
+  <RC_SummonerWhipPenalty>主手未装备鞭子：召唤及其联动伤害仅保留{0}%，背包携带鞭子不算装备</RC_SummonerWhipPenalty>
+  <RC_SummonerEffectiveDamage>当前召唤伤害倍率：{0}%（含装备加成和持鞭修正；标记伤害另计）</RC_SummonerEffectiveDamage>
+  <RC_SentryRemainingShort>剩余{0}秒</RC_SentryRemainingShort>
+</LanguageData>

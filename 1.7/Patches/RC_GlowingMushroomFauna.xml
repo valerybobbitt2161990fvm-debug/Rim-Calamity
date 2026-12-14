@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/BiomeDef[defName="RC_GlowingMushroomBiome"]/wildAnimals</xpath>
+    <value>
+      <RC_MushroomSnailKind>0.46</RC_MushroomSnailKind>
+      <RC_MushroomMothKind>0.55</RC_MushroomMothKind>
+      <RC_MushroomBisonKind>0.24</RC_MushroomBisonKind>
+    </value>
+  </Operation>
+</Patch>

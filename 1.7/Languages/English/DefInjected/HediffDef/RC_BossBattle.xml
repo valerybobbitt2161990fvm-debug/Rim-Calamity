@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BossBattleFocus.label>fighting spirit</RC_BossBattleFocus.label>
+  <RC_BossBattleFocus.description>While fighting an RC boss, reduces ranged cooldown, removes melee stagger, and increases movement speed.</RC_BossBattleFocus.description>
+</LanguageData>

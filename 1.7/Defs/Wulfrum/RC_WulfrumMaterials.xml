@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_WulfrumMaterialBase" ParentName="ResourceBase" Abstract="True"><statBases><MaxHitPoints>100</MaxHitPoints><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate><Mass>0.1</Mass></statBases><stackLimit>999</stackLimit><thingCategories><li>ResourcesRaw</li></thingCategories></ThingDef>
+  <ThingDef ParentName="RC_WulfrumMaterialBase"><defName>RC_WulfrumMetalScrap</defName><label>钨钢金属碎片</label><description>从地表钨钢机器人的残骸中回收的金属零件</description><graphicData><texPath>RimCalamity/Wulfrum/WulfrumMetalScrap</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.60</drawSize></graphicData><statBases><MarketValue>2</MarketValue></statBases></ThingDef>
+  <ThingDef ParentName="RC_WulfrumMaterialBase"><defName>RC_EnergyCore</defName><label>能源核心</label><description>仍在运作的小型钨钢能源核心，击毁钨钢增幅器，或在增幅器过载效果生效时击毁其他钨钢机器人，可以回收此物</description><graphicData><texPath>RimCalamity/Wulfrum/EnergyCore</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.55</drawSize></graphicData><statBases><MarketValue>10</MarketValue></statBases></ThingDef>
+</Defs>

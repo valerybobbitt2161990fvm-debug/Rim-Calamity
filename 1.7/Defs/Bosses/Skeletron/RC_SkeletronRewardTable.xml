@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_Skeletron</defName>
+    <drops>
+      <li>
+        <item>HORG_Tale_Skeletron</item>
+      </li>
+      <li>
+        <item>RC_SkeletronRelic</item>
+        <minDifficulty>Revengeance</minDifficulty>
+      </li>
+      <li>
+        <item>RC_BoneGlove</item>
+      </li>
+      <li>
+        <item>RC_DungeonBone</item>
+        <count>90~120</count>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_SkeletronRematch</defName>
+    <drops>
+      <li>
+        <item>RC_SkeletronRelic</item>
+        <minDifficulty>Revengeance</minDifficulty>
+      </li>
+      <li>
+        <item>RC_BoneGlove</item>
+      </li>
+      <li>
+        <item>RC_DungeonBone</item>
+        <count>90~120</count>
+      </li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

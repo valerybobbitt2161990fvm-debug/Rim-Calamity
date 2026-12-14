@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BrainOfConfusion.label>混乱之脑</RC_BrainOfConfusion.label>
+  <RC_BrainOfConfusion.description>一块会环绕佩戴者的灵能碎片，就绪时，有50%的概率闪避一次任意类型的伤害，闪避成功后，移动速度提高25%，持续3秒，同时进入5秒冷却</RC_BrainOfConfusion.description>
+</LanguageData>

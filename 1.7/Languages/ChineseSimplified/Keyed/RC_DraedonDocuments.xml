@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_LabDocument_ResearchRecorded>已记录：{0}</RC_LabDocument_ResearchRecorded>
+  <RC_SchematicSunkenSea_Document_Title>蓝图：沉沦之海</RC_SchematicSunkenSea_Document_Title>
+  <RC_SchematicSunkenSea_Document_Text>全息屏上展开了实验室设备和基础武器的结构图，这是嘉登技术档案的第一卷\n\n档案说明：实验人员配发的武器用于自卫，应付失控的实验室机械和造物，\n\n卷末附有解密计算机和嘉登能源电池的设计，将组装好的计算机安装到密码破译基站，再接通电网并装入电池，就可以破译低轨实验室的小行星蓝图</RC_SchematicSunkenSea_Document_Text>
+  <RC_MarineBiologyLog_Document_Title>嘉登研究日志：海洋生物</RC_MarineBiologyLog_Document_Title>
+  <RC_MarineBiologyLog_Document_Text>【生物研究 · 沉沦之海】\n\n战后，这片洞海里仍有一些水生物种在残存的水域中繁衍，我在洞海深处建了这座实验室，记录它们的生活，\n\n部分洞穴生物难以辨认颜色，我观察到它们会沿着发光的海棱晶移动，我也记录了它们粗糙的表皮和背部的晶体结构，\n\n另附几页大型蛤蜊的影像记录，\n\n——嘉登</RC_MarineBiologyLog_Document_Text>
+  <RC_LowOrbitStudyLog_Document_Title>嘉登研究日志：低轨观测</RC_LowOrbitStudyLog_Document_Title>
+  <RC_LowOrbitStudyLog_Document_Text>【岩芯测绘 · 低轨实验室】\n\n从空岛钻取的岩芯，与地表样本有几层相同的矿物沉积，若地表曾遭到一次猛烈撞击，或许一部分岩层就在那时被抛到了云层上方，\n\n培养柜暂时保持密封，下一组对照样本将帮助我判断，幼苗的变化来自这些岩层风化后的土壤，还是云层上方的光照，\n\n——嘉登</RC_LowOrbitStudyLog_Document_Text>
+  <RC_SchematicPlanetoid_Document_Title>加密蓝图：小行星</RC_SchematicPlanetoid_Document_Title>
+  <RC_SchematicPlanetoid_Document_Text>图纸仍处于加密状态</RC_SchematicPlanetoid_Document_Text>
+  <RC_SchematicPlanetoid_Document_Decrypted_Title>蓝图：小行星</RC_SchematicPlanetoid_Document_Decrypted_Title>
+  <RC_SchematicPlanetoid_Document_Decrypted_Text>档案已经解密，远程传感器阵列的结构图重新显现，\n\n嘉登在卷首留下了一条备注：装备与操作者应各司其职，再精密的仪器，交给不懂如何使用它的人也无济于事，\n\n殖民地已登记这份研究档案</RC_SchematicPlanetoid_Document_Decrypted_Text>
+</LanguageData>

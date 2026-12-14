@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>RC_JungleUndergroundFaunaAI</defName>
+    <thinkRoot Class="RimCalamity.JobGiver_JungleUndergroundFauna" />
+  </ThinkTreeDef>
+
+  <JobDef>
+    <defName>RC_JungleFaunaShoot</defName>
+    <driverClass>RimCalamity.JobDriver_JungleFaunaShoot</driverClass>
+    <reportString>attacking TargetA.</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+  </JobDef>
+
+  <ThingDef Name="RC_JungleCaveAnimalBase" ParentName="RC_EvilCreatureBase" Abstract="True">
+    <thingClass>RimCalamity.JungleCaveAnimal</thingClass>
+    <statBases>
+      <ShootingAccuracyPawn>0.70</ShootingAccuracyPawn>
+      <RangedCooldownFactor>1</RangedCooldownFactor>
+    </statBases>
+    <race>
+      <thinkTreeMain>RC_JungleUndergroundFaunaAI</thinkTreeMain>
+      <baseBodySize>0.45</baseBodySize>
+    </race>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleCaveAnimalBase">
+    <defName>RC_JungleBat</defName>
+    <label>jungle bat</label>
+    <description>A quick cave bat that flies low and bites intruders near its roost.</description>
+    <statBases><MoveSpeed>3.8</MoveSpeed><Mass>5</Mass></statBases>
+    <race><baseHealthScale>0.25</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>fangs</label><capacities><li>Bite</li></capacities><power>5</power><cooldownTime>2.35</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleCaveAnimalBase">
+    <defName>RC_JungleHornet</defName>
+    <label>hornet</label>
+    <description>It hovers in open chambers and fires slow stingers. Its venom briefly slows its victims.</description>
+    <statBases><MoveSpeed>2.8</MoveSpeed><Mass>6</Mass></statBases>
+    <race><baseHealthScale>0.29</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>mandibles</label><capacities><li>Bite</li></capacities><power>3</power><cooldownTime>2.5</cooldownTime></li>
+    </tools>
+    <verbs>
+      <li>
+        <label>fire a stinger</label>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>false</hasStandardCommand>
+        <defaultProjectile>RC_JungleHornetStinger</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <defaultCooldownTime>2.4</defaultCooldownTime>
+        <range>11.9</range>
+        <requireLineOfSight>true</requireLineOfSight>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleCaveAnimalBase">
+    <defName>RC_SpikedJungleSlime</defName>
+    <label>spiked jungle slime</label>
+    <description>A slowly hopping mass of jungle gel. It shoots a fan of three venomous spikes at close range.</description>
+    <statBases><MoveSpeed>2.45</MoveSpeed><Mass>10</Mass></statBases>
+    <race><body>RC_SlimeBody</body><bloodDef/><bloodSmearDef/><baseHealthScale>1.1</baseHealthScale></race>
+    <tools Inherit="False">
+      <li><label>spiked gel</label><capacities><li>Blunt</li></capacities><power>5</power><cooldownTime>2.45</cooldownTime></li>
+    </tools>
+    <verbs>
+      <li>
+        <label>spray spikes</label>
+        <verbClass>RimCalamity.Verb_JungleSlimeSpikes</verbClass>
+        <hasStandardCommand>false</hasStandardCommand>
+        <defaultProjectile>RC_SpikedJungleSlimeSpike</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <defaultCooldownTime>3.3</defaultCooldownTime>
+        <range>6.9</range>
+        <requireLineOfSight>true</requireLineOfSight>
+      </li>
+    </verbs>
+    <butcherProducts><RC_Gel>10</RC_Gel></butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef Name="RC_JungleCaveAnimalKindBase" ParentName="AnimalKindBase" Abstract="True">
+    <canArriveManhunter>false</canArriveManhunter>
+    <ecoSystemWeight>0</ecoSystemWeight>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_JungleCaveAnimalBase">
+    <defName>RC_JungleManEater</defName>
+    <label>jungle snatcher</label>
+    <description>A carnivorous plant attached to a rock block by a green vine. Its head can pass through walls and meanders within 10 cells of its anchor, occasionally lunging at nearby intruders. Attacks against the head damage the plant.</description>
+    <thingClass>RimCalamity.JungleManEater</thingClass>
+    <statBases><MoveSpeed>3</MoveSpeed><Mass>12</Mass></statBases>
+    <race><thinkTreeMain>RC_EvilBossAI</thinkTreeMain><doesntMove>true</doesntMove><baseHealthScale>0.5</baseHealthScale><bloodDef/><bloodSmearDef/></race>
+    <tools Inherit="False">
+      <li><label>jaws</label><capacities><li>Bite</li></capacities><power>7</power><cooldownTime>2.5</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="RC_JungleCaveAnimalKindBase">
+    <defName>RC_JungleManEaterKind</defName>
+    <label>jungle snatcher</label>
+    <race>RC_JungleManEater</race>
+    <combatPower>28</combatPower>
+    <canMeleeAttack>false</canMeleeAttack>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/ManEater</texPath><drawSize>1.4</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/ManEater</texPath><drawSize>1.4</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RC_JungleCaveAnimalKindBase">
+    <defName>RC_JungleBatKind</defName>
+    <label>jungle bat</label>
+    <race>RC_JungleBat</race>
+    <combatPower>17</combatPower>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/JungleBat</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/JungleBat</texPath><drawSize>1.15</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RC_JungleCaveAnimalKindBase">
+    <defName>RC_JungleHornetKind</defName>
+    <label>hornet</label>
+    <race>RC_JungleHornet</race>
+    <combatPower>23</combatPower>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/Hornet</texPath><drawSize>1.38</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/Hornet</texPath><drawSize>1.38</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="RC_JungleCaveAnimalKindBase">
+    <defName>RC_SpikedJungleSlimeKind</defName>
+    <label>spiked jungle slime</label>
+    <race>RC_SpikedJungleSlime</race>
+    <combatPower>22</combatPower>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/SpikedJungleSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/Jungle/Fauna/SpikedJungleSlime</texPath><drawSize>1.25</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_JungleHornetStinger</defName>
+    <label>hornet stinger</label>
+    <thingClass>RimCalamity.JungleVenomProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/QueenBee/Stinger</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.68</drawSize></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>6</damageAmountBase><armorPenetrationBase>0.08</armorPenetrationBase><speed>15</speed></projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_SpikedJungleSlimeSpike</defName>
+    <label>jungle slime spike</label>
+    <thingClass>RimCalamity.JungleVenomProjectile</thingClass>
+    <graphicData><texPath>RimCalamity/QueenBee/Stinger</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.46</drawSize><color>(140,200,113)</color></graphicData>
+    <projectile><damageDef>Arrow</damageDef><damageAmountBase>3</damageAmountBase><armorPenetrationBase>0.03</armorPenetrationBase><speed>15</speed></projectile>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>RC_JungleVenom</defName>
+    <label>jungle venom</label>
+    <description>A short-lived venom that slows movement. Repeated exposure refreshes its duration.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity><maxSeverity>1</maxSeverity>
+    <stages><li><statFactors><MoveSpeed>0.90</MoveSpeed></statFactors></li></stages>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>360</disappearsAfterTicks></li></comps>
+  </HediffDef>
+</Defs>

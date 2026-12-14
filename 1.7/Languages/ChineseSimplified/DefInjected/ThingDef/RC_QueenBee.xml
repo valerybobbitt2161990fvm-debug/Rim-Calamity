@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_QueenBee.label>蜂王</RC_QueenBee.label>
+  <RC_QueenBee.description>蜂卵被打破后，会激怒蜂王</RC_QueenBee.description>
+  <RC_QueenBeeWorker.label>工蜂</RC_QueenBeeWorker.label>
+  <RC_QueenBeeWorker.description>蜂王召来的小型护卫</RC_QueenBeeWorker.description>
+  <RC_QueenBeeStinger.label>毒刺</RC_QueenBeeStinger.label>
+  <RC_QueenBeeNest.label>蜂卵</RC_QueenBeeNest.label>
+  <RC_QueenBeeNest.description>巨型蜂巢主厅里被蜡膜包住的幼虫，打破蜂卵会激怒蜂王</RC_QueenBeeNest.description>
+  <RC_QueenBeeNest.comps.CompUsable.useLabel>打破蜂卵（召唤蜂王）</RC_QueenBeeNest.comps.CompUsable.useLabel>
+</LanguageData>

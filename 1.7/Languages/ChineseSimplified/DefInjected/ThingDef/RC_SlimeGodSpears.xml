@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_CrimulanGelPierce.label>凝胶穿刺</RC_CrimulanGelPierce.label>
+  <RC_CrimulanGelPierce.description>地面泛起一圈猩红凝胶，数支长枪随即从中刺出</RC_CrimulanGelPierce.description>
+  <RC_EbonianGelLanceCast.label>凝聚中的黑檀胶枪</RC_EbonianGelLanceCast.label>
+  <RC_EbonianGelLanceCast.description>一支漆黑的凝胶长枪悬浮在圣卫身侧，枪尖逐渐转向目标</RC_EbonianGelLanceCast.description>
+  <RC_EbonianGelLance.label>黑檀凝胶长枪</RC_EbonianGelLance.label>
+  <RC_EbonianGelLance.description>由黑檀圣卫发射的凝胶长枪，枪脊透出一线紫光</RC_EbonianGelLance.description>
+</LanguageData>

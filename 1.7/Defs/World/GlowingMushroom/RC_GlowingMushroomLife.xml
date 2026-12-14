@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <!-- Dedicated overhead sprites: north-facing art rotates with native facing.
+       Ordinary animal workers retain native size, wounds, corpses and firefoam. -->
+  <PawnRenderTreeDef>
+    <defName>RC_MushroomAnimalRenderTree</defName>
+    <root Class="PawnRenderNodeProperties_Parent">
+      <debugLabel>Root</debugLabel>
+      <tagDef>Root</tagDef>
+      <children>
+        <li>
+          <debugLabel>Body</debugLabel>
+          <tagDef>Body</tagDef>
+          <nodeClass>PawnRenderNode_AnimalPart_Body</nodeClass>
+          <workerClass>PawnRenderNodeWorker_AnimalBody</workerClass>
+          <useRottenColor>true</useRottenColor>
+          <drawData>
+            <dataNorth><rotationOffset>0</rotationOffset></dataNorth>
+            <dataEast><rotationOffset>90</rotationOffset></dataEast>
+            <dataSouth><rotationOffset>180</rotationOffset></dataSouth>
+            <dataWest><rotationOffset>270</rotationOffset></dataWest>
+          </drawData>
+          <children>
+            <li>
+              <debugLabel>Wounds</debugLabel>
+              <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+              <workerClass>PawnRenderNodeWorker_OverlayWounds</workerClass>
+              <overlayLayer>Body</overlayLayer>
+              <useGraphic>false</useGraphic>
+              <baseLayer>3</baseLayer>
+            </li>
+            <li>
+              <debugLabel>Firefoam</debugLabel>
+              <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+              <workerClass>PawnRenderNodeWorker_OverlayFirefoam</workerClass>
+              <overlayLayer>Body</overlayLayer>
+              <useGraphic>false</useGraphic>
+              <baseLayer>10</baseLayer>
+            </li>
+          </children>
+        </li>
+        <li Class="PawnRenderNodeProperties_Carried">
+          <debugLabel>Carried thing</debugLabel>
+          <workerClass>PawnRenderNodeWorker_Carried</workerClass>
+        </li>
+      </children>
+    </root>
+  </PawnRenderTreeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_GlowingMushroom</defName>
+    <label>发光蘑菇</label>
+    <description>从巨型发光蘑菇树上收集的菌体</description>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/GlowingMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>1.2</MarketValue>
+      <Mass>0.03</Mass>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <Flammability>0.4</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+  </ThingDef>
+
+  <!-- Native grazeable ground cover, separate from the harvestable tree/resource. -->
+  <ThingDef ParentName="PlantBase">
+    <defName>RC_MushroomUnderstory</defName>
+    <label>低矮菌丛</label>
+    <description>低矮菌丛</description>
+    <statBases>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Nutrition>0.5</Nutrition>
+      <Flammability>0.3</Flammability>
+      <BeautyOutdoors>1</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/GlowingMushroom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutPlant</shaderType>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <hideAtSnowOrSandDepth>0.5</hideAtSnowOrSandDepth>
+    <ingestible/>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <fertilitySensitivity>0.15</fertilitySensitivity>
+      <growDays>2.5</growDays>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <diesToLight>false</diesToLight>
+      <dieIfLeafless>false</dieIfLeafless>
+      <harvestWork>40</harvestWork>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.35~0.55</visualSizeRange>
+      <topWindExposure>0.02</topWindExposure>
+      <wildOrder>1</wildOrder>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>8</wildClusterWeight>
+      <purpose>Food</purpose>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="PlantBase">
+    <defName>RC_MushroomGrassPlant</defName>
+    <label>mushroom grass</label>
+    <description>Tender blue blades growing through a thin layer of mycelium. Small herbivores graze on the shoots.</description>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Nutrition>0.5</Nutrition>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/Grass</texPath>
+      <graphicClass>Graphic_Random</graphicClass>
+      <shaderType>CutoutPlant</shaderType>
+    </graphicData>
+    <hideAtSnowOrSandDepth>0.5</hideAtSnowOrSandDepth>
+    <ingestible/>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <fertilitySensitivity>0.15</fertilitySensitivity>
+      <growDays>2.5</growDays>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <diesToLight>false</diesToLight>
+      <dieIfLeafless>false</dieIfLeafless>
+      <harvestWork>40</harvestWork>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.5~0.8</visualSizeRange>
+      <topWindExposure>0.13</topWindExposure>
+      <wildOrder>1</wildOrder>
+      <wildClusterRadius>5</wildClusterRadius>
+      <wildClusterWeight>11</wildClusterWeight>
+      <purpose>Food</purpose>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="TreeBase">
+    <defName>RC_GlowingMushroomTree</defName>
+    <label>发光蘑菇树</label>
+    <description>以厚实菌柄支撑巨大菌盖的发光真菌，菌体在幽暗环境中散发青蓝色微光；砍伐成熟菌株可以获得发光蘑菇</description>
+    <graphicData>
+      <texPath>RimCalamity/GlowingMushroom/GlowingMushroomTree</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutPlant</shaderType>
+      <drawSize>1</drawSize>
+      <shadowData IsNull="True"/>
+      <addTopAltitudeBias>true</addTopAltitudeBias>
+    </graphicData>
+    <neverMultiSelect>false</neverMultiSelect>
+    <minifiedDef IsNull="True"/>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+      <Flammability>0.3</Flammability>
+      <Nutrition>1.0</Nutrition>
+    </statBases>
+    <plant>
+      <growDays>8</growDays>
+      <lifespanDaysPerGrowDays>12</lifespanDaysPerGrowDays>
+      <fertilityMin>0.01</fertilityMin>
+      <fertilitySensitivity>0.15</fertilitySensitivity>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <diesToLight>false</diesToLight>
+      <dieIfLeafless>false</dieIfLeafless>
+      <neverBlightable>true</neverBlightable>
+      <harvestTag>Wood</harvestTag>
+      <harvestedThingDef>RC_GlowingMushroom</harvestedThingDef>
+      <harvestYield>10</harvestYield>
+      <harvestMinGrowth>0.65</harvestMinGrowth>
+      <harvestAfterGrowth>0</harvestAfterGrowth>
+      <harvestWork>450</harvestWork>
+      <harvestFailable>false</harvestFailable>
+      <harvestYieldAffectedByDifficulty>false</harvestYieldAffectedByDifficulty>
+      <sowTags Inherit="False"/>
+      <sowResearchPrerequisites Inherit="False"/>
+      <mustBeWildToSow>false</mustBeWildToSow>
+      <treeLoversCareIfChopped>false</treeLoversCareIfChopped>
+      <burnedThingDef IsNull="True"/>
+      <choppedThingDef IsNull="True"/>
+      <smashedThingDef IsNull="True"/>
+      <topWindExposure>0.03</topWindExposure>
+      <visualSizeRange>1.7~2.7</visualSizeRange>
+      <maxMeshCount>1</maxMeshCount>
+      <wildClusterRadius>6</wildClusterRadius>
+      <wildClusterWeight>12</wildClusterWeight>
+      <interferesWithRoof>false</interferesWithRoof>
+      <purpose>Misc</purpose>
+    </plant>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3.8</glowRadius>
+        <glowColor>(15,65,80,0)</glowColor>
+        <overlightRadius>0</overlightRadius>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef Name="RC_MushroomAnimalBase" ParentName="AnimalThingBase" Abstract="True">
+    <statBases>
+      <ComfyTemperatureMin>-10</ComfyTemperatureMin>
+      <ComfyTemperatureMax>40</ComfyTemperatureMax>
+      <Wildness>0.55</Wildness>
+      <FilthRate>2</FilthRate>
+    </statBases>
+    <race>
+      <renderTree>RC_MushroomAnimalRenderTree</renderTree>
+      <body>QuadrupedAnimalWithPawsAndTail</body>
+      <foodType>VegetarianRoughAnimal</foodType>
+      <trainability>None</trainability>
+      <predator>false</predator>
+      <manhunterOnDamageChance>0</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+      <petness>0.2</petness>
+      <herdAnimal>true</herdAnimal>
+      <mateMtbHours>16</mateMtbHours>
+      <gestationPeriodDays>8</gestationPeriodDays>
+      <lifeExpectancy>12</lifeExpectancy>
+      <leatherDef>Leather_Light</leatherDef>
+      <soundEating>Herbivore_Eat</soundEating>
+      <soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+      <lifeStageAges>
+        <li><def>AnimalBaby</def><minAge>0</minAge></li>
+        <li><def>AnimalJuvenile</def><minAge>0.12</minAge></li>
+        <li><def>AnimalAdult</def><minAge>0.35</minAge></li>
+      </lifeStageAges>
+      <headPosPerRotation>
+        <li>(0,0,0.26)</li><li>(0.26,0,0)</li><li>(0,0,-0.26)</li><li>(-0.26,0,0)</li>
+      </headPosPerRotation>
+    </race>
+    <tradeTags><li>AnimalCommon</li></tradeTags>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_MushroomAnimalBase">
+    <defName>RC_MushroomHare</defName>
+    <label>荧菌兔</label>
+    <description>穿行于发光菌丛的小型草食动物</description>
+    <statBases>
+      <MoveSpeed>5.8</MoveSpeed>
+      <MarketValue>65</MarketValue>
+      <LeatherAmount>20</LeatherAmount>
+    </statBases>
+    <tools>
+      <li><label>牙齿</label><capacities><li>Bite</li></capacities><power>3</power><cooldownTime>2</cooldownTime><linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup></li>
+    </tools>
+    <race>
+      <baseBodySize>0.25</baseBodySize>
+      <baseHealthScale>0.5</baseHealthScale>
+      <baseHungerRate>0.11</baseHungerRate>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_MushroomHareKind</defName>
+    <label>荧菌兔</label>
+    <race>RC_MushroomHare</race>
+    <combatPower>22</combatPower>
+    <ecoSystemWeight>0.25</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <wildGroupSize>2~4</wildGroupSize>
+    <lifeStages>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.85</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.35</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomHare</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.35</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="RC_MushroomAnimalBase">
+    <defName>RC_MushroomGrazer</defName>
+    <label>菌背兽</label>
+    <description>背负宽大菌盖的矮壮草食动物</description>
+    <statBases>
+      <MoveSpeed>3.8</MoveSpeed>
+      <MarketValue>130</MarketValue>
+      <LeatherAmount>35</LeatherAmount>
+      <Wildness>0.4</Wildness>
+    </statBases>
+    <tools>
+      <li><label>头部</label><capacities><li>Blunt</li></capacities><power>5</power><cooldownTime>2.3</cooldownTime><linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup><ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable></li>
+    </tools>
+    <race>
+      <baseBodySize>0.8</baseBodySize>
+      <baseHealthScale>0.9</baseHealthScale>
+      <baseHungerRate>0.2</baseHungerRate>
+      <leatherDef>Leather_Plain</leatherDef>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_MushroomGrazerKind</defName>
+    <label>菌背兽</label>
+    <race>RC_MushroomGrazer</race>
+    <combatPower>38</combatPower>
+    <ecoSystemWeight>0.5</ecoSystemWeight>
+    <canArriveManhunter>false</canArriveManhunter>
+    <wildGroupSize>2~5</wildGroupSize>
+    <lifeStages>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.1</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.45</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.45</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+      <li><bodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.8</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>RimCalamity/GlowingMushroom/MushroomGrazer</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.8</drawSize><color>(95,100,110)</color></dessicatedBodyGraphicData></li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="CrateBase">
+    <defName>RC_AncientTreasureChest</defName><label>ancient treasure chest</label>
+    <description>A vine-bound chest hidden in the Murky Waters. Defeating Skeletron breaks the seal. Order a colonist to open it and recover one treasure with a small supply of money, food and medicine. Each chest's contents are fixed when it appears.</description>
+    <thingClass>RimCalamity.AbyssAncientChest</thingClass><size>(1,1)</size><rotatable>false</rotatable><fillPercent>0.4</fillPercent>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/AncientTreasureChest</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.4</drawSize><drawRotated>false</drawRotated></graphicData>
+    <statBases><MaxHitPoints>250</MaxHitPoints><Flammability>0</Flammability><Beauty>3</Beauty><Mass>15</Mass></statBases>
+    <building><claimable>false</claimable><deconstructible>false</deconstructible></building><leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <comps><li Class="CompProperties_EmptyStateGraphic"><graphicData><texPath>RimCalamity/Abyss/Loot/AncientTreasureChestOpen</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.4</drawSize><drawRotated>false</drawRotated></graphicData></li></comps>
+  </ThingDef>
+  <JobDef><defName>RC_OpenAbyssChest</defName><driverClass>RimCalamity.JobDriver_OpenAbyssChest</driverClass><reportString>Opening TargetA.</reportString></JobDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_StrangeOrb</defName><label>strange orb</label><thingClass>RimCalamity.Apparel_OceanSpiritOrb</thingClass>
+    <description>A pale orb that calls an ocean spirit when worn. It illuminates a six-tile radius in the Abyss, Sunken Sea or water, and sleeps on land. Uses one accessory slot; no minion or sentry slots. It neither fights nor removes the Abyss' darkness.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/StrangeOrb</texPath></graphicData>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_TorrentialTear</defName><label>torrential tear</label><thingClass>ThingWithComps</thingClass>
+    <description>A reusable tear that toggles rain on a surface map. Place it on the ground and order a colonist to use it. It cannot change underground or forced weather. Ten-second cooldown.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/TorrentialTear</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.6</drawSize></graphicData>
+    <stackLimit>1</stackLimit><tradeability>None</tradeability><thingCategories><li>Artifacts</li></thingCategories>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Mass>0.2</Mass><MarketValue>300</MarketValue><Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+    <comps><li Class="CompProperties_Usable"><useJob>UseArtifact</useJob><useLabel>Use {0_label}</useLabel><useDuration>90</useDuration><showUseGizmo>true</showUseGizmo></li><li Class="RimCalamity.CompProperties_TorrentialTear"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_Blindfold</defName><label>blindfold</label><thingClass>RimCalamity.Apparel_AbyssProtection</thingClass>
+    <description>An enchanted blindfold that prevents and removes temporary ink blindness. It does not change environmental darkness or heal injured eyes. Uses one accessory slot.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Blindfold</texPath></graphicData>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_Bezoar</defName><label>bezoar</label><thingClass>RimCalamity.Apparel_AbyssProtection</thingClass>
+    <description>A stone that prevents and removes ordinary poison from snapthorn, hornet stingers and fugu spines. It does not protect against abyss venom, irradiation or acid. Uses one accessory slot.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Bezoar</texPath></graphicData>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_InkBomb</defName><label>ink bomb</label><thingClass>RimCalamity.Apparel_AbyssInkBomb</thingClass>
+    <description>A reusable rogue ink sac. Increases maximum rogue stealth by 10 and stealth regeneration speed by 25% without reducing stealth strike damage. After injury, it strikes the actual attacker within seven tiles for six blunt damage and ink blindness for five seconds, and restores 50% rogue stealth if not full, with a twenty-second cooldown. Requires a clear line of sight. Uses one accessory slot.</description>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/InkBomb</texPath></graphicData>
+    <equippedStatOffsets><RC_MaxStealth>10</RC_MaxStealth><RC_StealthRegenFactor>0.25</RC_StealthRegenFactor></equippedStatOffsets>
+    <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>RC_Accessory</li></layers></apparel>
+  </ThingDef>
+  <ThingDef ParentName="StoneBlocksBase">
+    <defName>RC_Voidstone</defName><label>voidstone</label>
+    <description>Dense dark mineral fragments recovered from luminous corvina. Can be used as stone building material.</description>
+    <tradeability>None</tradeability><thingSetMakerTags Inherit="False"/>
+    <graphicData><texPath>RimCalamity/Abyss/Loot/Voidstone</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.75</drawSize></graphicData>
+    <statBases><MarketValue>1.5</MarketValue><Mass>1</Mass></statBases>
+    <stuffProps><stuffAdjective>voidstone</stuffAdjective><commonality>0</commonality><canSuggestUseDefaultStuff>false</canSuggestUseDefaultStuff><color>(45,40,59)</color><statFactors><MaxHitPoints>1.5</MaxHitPoints><Beauty>1</Beauty></statFactors></stuffProps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="RC_GroundSummonWeaponBase" ParentName="BaseMeleeWeapon_Blunt" Abstract="True">
+    <techLevel>Medieval</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <recipeMaker IsNull="True" />
+    <weaponTags Inherit="False" />
+    <thingSetMakerTags Inherit="False" />
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>0.8</Mass>
+    </statBases>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="RC_GroundSummonWeaponBase">
+    <defName>RC_PuffShroom</defName>
+    <label>Puff Shroom</label>
+    <description>Summons a Puff Warrior that follows with small hops, crouches briefly and leaps into a nearby enemy. Each warrior uses one minion slot and stays after changing weapons. Without a whip equipped, its damage is reduced by 75%. Obtained from Crabulon.</description>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Progression/PuffShroom</texPath>
+      <drawSize>(1.1,0.366667)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>320</MarketValue>
+    </statBases>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_PuffWarriorMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+    <equippedAngleOffset>0</equippedAngleOffset>
+  </ThingDef>
+  <ThingDef ParentName="RC_GroundSummonWeaponBase">
+    <defName>RC_StaffOfNecrosteocytes</defName>
+    <label>Staff of Necrosteocytes</label>
+    <description>Summons a small skeleton that accelerates along the ground to chase enemies and strikes them at close range. Each skeleton uses one minion slot and stays after changing weapons. Without a whip equipped, its damage is reduced by 75%. Dark Casters have a 1 in 15 chance to drop this staff.</description>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Progression/StaffOfNecrosteocytes</texPath>
+      <drawSize>(1.35,0.450000)</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>0.95</Mass>
+      <MarketValue>480</MarketValue>
+    </statBases>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_SmallSkeletonMinion</minion>
+        <summonCooldownTicks>60</summonCooldownTicks>
+      </li>
+    </modExtensions>
+    <equippedAngleOffset>0</equippedAngleOffset>
+  </ThingDef>
+  <ThingDef Name="RC_GroundSummonMinionBase" Abstract="True">
+    <thingClass>RimCalamity.SummonedGroundCompanion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+      <allowFlip>true</allowFlip>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_GroundSummonMinionBase">
+    <defName>RC_PuffWarriorMinion</defName>
+    <label>Puff Warrior</label>
+    <description>A mushroom companion that hops after its owner and performs short leaping attacks. Invulnerable and uses one minion slot. It obeys the owner's summon orders and cannot leap through walls or closed doors.</description>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Progression/PuffWarrior</texPath>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.GroundCompanionSettings">
+        <leaps>true</leaps>
+        <speed>4.2</speed>
+        <leapSpeed>9</leapSpeed>
+        <leapRange>3.5</leapRange>
+        <windupTicks>16</windupTicks>
+        <leapTicks>20</leapTicks>
+        <damageDef>Blunt</damageDef>
+        <damage>12</damage>
+        <armorPenetration>0.08</armorPenetration>
+        <attackCooldownTicks>85</attackCooldownTicks>
+        <controlRange>19</controlRange>
+        <autoAcquireRange>11</autoAcquireRange>
+        <recallRange>25</recallRange>
+        <contactRange>1.45</contactRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="RC_GroundSummonMinionBase">
+    <defName>RC_SmallSkeletonMinion</defName>
+    <label>small skeleton</label>
+    <description>An agile skeleton companion that runs after enemies and fights at close range. Invulnerable and uses one minion slot. It obeys the owner's summon orders, follows open ground and leaves no bone projectiles.</description>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/Progression/SmallSkeleton</texPath>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.GroundCompanionSettings">
+        <leaps>false</leaps>
+        <speed>4.8</speed>
+        <acceleration>0.15</acceleration>
+        <damageDef>Blunt</damageDef>
+        <damage>14</damage>
+        <armorPenetration>0.12</armorPenetration>
+        <attackCooldownTicks>75</attackCooldownTicks>
+        <controlRange>21</controlRange>
+        <autoAcquireRange>12</autoAcquireRange>
+        <recallRange>27</recallRange>
+        <contactRange>1.45</contactRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

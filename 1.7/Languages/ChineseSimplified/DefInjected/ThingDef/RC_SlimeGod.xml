@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SlimeGodCore.label>史莱姆之神核心</RC_SlimeGodCore.label>
+  <RC_SlimeGodCore.description>一颗明亮的小核心漂浮在血化圣卫与黑檀圣卫之间，普通难度下双守卫仅进行弹幕与跃击，不会脱落小史莱姆且核心不发射弹幕；复仇难度下守卫会释放猩红地刺与黑檀飞矛，血量降低时会分裂小史莱姆；死亡难度下核心开始发射弹幕并指挥双守卫施放协同夹击，击溃两尊圣卫及其分体后史莱姆之神就会撤退</RC_SlimeGodCore.description>
+  <RC_OverloadedSludge.label>过载淤泥</RC_OverloadedSludge.label>
+  <RC_OverloadedSludge.description>一团掺有邪恶矿粒的厚重凝胶</RC_OverloadedSludge.description>
+  <RC_OverloadedSludge.comps.CompUsable.useLabel>召唤史莱姆之神</RC_OverloadedSludge.comps.CompUsable.useLabel>
+</LanguageData>

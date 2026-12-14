@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_VernalSoil</defName>
+    <label>vernal soil</label>
+    <description>Soft, root-bound soil covering the grove in the Vernal Pass.</description>
+    <texturePath>Terrain/Surfaces/Soil</texturePath>
+    <color>(128,148,85)</color>
+    <edgeType>FadeRough</edgeType>
+    <renderPrecedence>354</renderPrecedence>
+    <pathCost>2</pathCost>
+    <fertility>1.15</fertility>
+    <affordances>
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+      <li>GrowSoil</li>
+      <li>Diggable</li>
+    </affordances>
+  </TerrainDef>
+
+  <ThingDef ParentName="BuildingBase" Name="RC_VernalLandmarkBase" Abstract="True">
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <rotatable>false</rotatable>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>false</destroyable>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <isTargetable>false</isTargetable>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_VernalLandmarkBase">
+    <defName>RC_VernalHollowMahogany</defName>
+    <label>hollow grove mahogany</label>
+    <description>An ancient hollow mahogany that grew around the raised soil at the heart of the Vernal Pass.</description>
+    <size>(5,3)</size>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/LivingMahoganyTree</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(13,13)</drawSize>
+      <drawOffset>(0,0,4)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_VernalLandmarkBase">
+    <defName>RC_VernalGiantBulb</defName>
+    <thingClass>RimCalamity.VernalGiantBulb</thingClass>
+    <label>giant Plantera bulb</label>
+    <description>A giant bulb fed by thick roots spreading into the grove. It remains green and dormant until the Wall of Flesh has been defeated, then ripens to pink.</description>
+    <tickerType>Rare</tickerType>
+    <size>(3,2)</size>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Vernal/BulbDormant</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5.5,5.5)</drawSize>
+      <drawOffset>(0,0,1.65)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>12</glowRadius>
+        <glowColor>(85,166,65,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="CrateBase">
+    <defName>RC_JungleIvyChest</defName>
+    <thingClass>RimCalamity.JungleIvyChest</thingClass>
+    <label>ivy chest</label>
+    <description>An old mahogany chest entwined with ivy. Order a colonist to open it and uncover the supplies inside.</description>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <fillPercent>0.4</fillPercent>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Underground/IvyChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.4,1.4)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+      <Beauty>2</Beauty>
+      <Mass>12</Mass>
+    </statBases>
+    <building>
+      <claimable>false</claimable>
+    </building>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+</Defs>

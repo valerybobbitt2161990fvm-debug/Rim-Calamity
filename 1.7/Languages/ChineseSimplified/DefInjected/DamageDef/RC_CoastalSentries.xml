@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_BeaconRadiationDamage.label>信标辐射</RC_BeaconRadiationDamage.label>
+  <RC_BeaconRadiationDamage.deathMessage>{0}死于辐射灼伤</RC_BeaconRadiationDamage.deathMessage>
+</LanguageData>

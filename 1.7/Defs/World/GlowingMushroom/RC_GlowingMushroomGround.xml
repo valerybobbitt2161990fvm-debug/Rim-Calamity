@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GenStepDef>
+    <defName>RC_GlowingMushroomGround</defName>
+    <order>890</order>
+    <genStep Class="RimCalamity.GenStep_GlowingMushroomGround" />
+  </GenStepDef>
+</Defs>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_TempleWall.label>丛林蜥蜴砖墙</RC_TempleWall.label>
+  <RC_TempleWall.description>丛林蜥蜴砖墙</RC_TempleWall.description>
+  <RC_TempleColumn.label>丛林蜥蜴石柱</RC_TempleColumn.label>
+  <RC_TempleColumn.description>丛林蜥蜴石柱</RC_TempleColumn.description>
+  <RC_TempleGate.label>丛林蜥蜴门</RC_TempleGate.label>
+  <RC_TempleGate.description>击败世纪之花后，使用神庙钥匙才能打开入口</RC_TempleGate.description>
+  <RC_TempleBrazier.label>丛林蜥蜴火盆</RC_TempleBrazier.label>
+  <RC_TempleBrazier.description>丛林蜥蜴火盆</RC_TempleBrazier.description>
+  <RC_TempleChest.label>丛林蜥蜴箱</RC_TempleChest.label>
+  <RC_TempleChest.description>丛林蜥蜴箱</RC_TempleChest.description>
+  <RC_TempleAltar.label>丛林蜥蜴祭坛</RC_TempleAltar.label>
+  <RC_TempleAltar.description>丛林蜥蜴祭坛</RC_TempleAltar.description>
+  <RC_TempleKey.label>神庙钥匙</RC_TempleKey.label>
+  <RC_TempleKey.description>神庙钥匙</RC_TempleKey.description>
+</LanguageData>

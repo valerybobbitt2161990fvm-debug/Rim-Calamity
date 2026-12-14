@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_QueenBee_StatusDormant>The queen is dormant. Breaking this egg will call her out.</RC_QueenBee_StatusDormant>
+  <RC_QueenBee_StatusActive>The queen is already defending this hive.</RC_QueenBee_StatusActive>
+  <RC_QueenBee_StatusDefeated>The queen of this hive has been defeated.</RC_QueenBee_StatusDefeated>
+  <RC_QueenBee_StatusDash>Charging</RC_QueenBee_StatusDash>
+  <RC_QueenBee_StatusStingers>Firing stingers</RC_QueenBee_StatusStingers>
+  <RC_QueenBee_StatusBrood>Calling workers</RC_QueenBee_StatusBrood>
+  <RC_QueenBee_NeedHive>A colonist must be present at the egg inside the giant bee hive.</RC_QueenBee_NeedHive>
+  <RC_QueenBee_NeedViolent>This colonist is incapable of violence.</RC_QueenBee_NeedViolent>
+  <RC_QueenBee_NoArrival>Clear some reachable dry ground around the egg.</RC_QueenBee_NoArrival>
+  <RC_QueenBee_AwakenedTitle>Queen Bee awakened</RC_QueenBee_AwakenedTitle>
+  <RC_QueenBee_AwakenedText>The wax shell breaks. A deep hum rolls through the hall as the queen takes flight to defend her hive.</RC_QueenBee_AwakenedText>
+  <RC_QueenBee_VictoryTitle>Queen Bee defeated</RC_QueenBee_VictoryTitle>
+  <RC_QueenBee_VictoryText>The queen has fallen. The drone of her hive fades into the wax-lined passages.</RC_QueenBee_VictoryText>
+</LanguageData>

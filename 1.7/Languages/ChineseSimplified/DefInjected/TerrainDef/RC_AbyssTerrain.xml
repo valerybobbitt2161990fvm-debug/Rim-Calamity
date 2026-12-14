@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_AbyssUpperBed.label>硫磺深水海床</RC_AbyssUpperBed.label>
+  <RC_AbyssUpperBed.description>深渊第一层的水下通路，探险队可以沿海床穿行</RC_AbyssUpperBed.description>
+  <RC_AbyssLowerBed.label>浑浊深渊海床</RC_AbyssLowerBed.label>
+  <RC_AbyssLowerBed.description>深渊第二层幽暗的水下通路，探险队可以沿海床穿行</RC_AbyssLowerBed.description>
+  <RC_AbyssUpperShelf.label>水下页岩台地</RC_AbyssUpperShelf.label>
+  <RC_AbyssUpperShelf.description>沉积在硫磺深水断裂岩台边缘的砂砾</RC_AbyssUpperShelf.description>
+  <RC_AbyssLowerShelf.label>水下深渊砾石台地</RC_AbyssLowerShelf.label>
+  <RC_AbyssLowerShelf.description>积聚在浑浊水域岩台边缘的暗色粗砾</RC_AbyssLowerShelf.description>
+  <RC_AbyssShaleFloor.label>硫磺页岩基岩</RC_AbyssShaleFloor.label>
+  <RC_AbyssShaleFloor.description>构成上层深渊的灰橄榄色石质海床</RC_AbyssShaleFloor.description>
+  <RC_AbyssGravelFloor.label>深渊砾石基岩</RC_AbyssGravelFloor.label>
+  <RC_AbyssGravelFloor.description>构成浑浊水域的致密蓝灰色石质海床</RC_AbyssGravelFloor.description>
+</LanguageData>

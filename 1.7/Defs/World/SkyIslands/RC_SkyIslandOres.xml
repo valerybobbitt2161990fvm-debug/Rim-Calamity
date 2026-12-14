@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_AerialiteDepositBase" ParentName="RockBase" Abstract="True">
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <linkType>None</linkType>
+    </graphicData>
+    <saveCompressible>false</saveCompressible>
+    <holdsRoof>false</holdsRoof>
+    <statBases><MaxHitPoints>950</MaxHitPoints></statBases>
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <isResourceRock>true</isResourceRock>
+      <claimable>false</claimable>
+      <mineableDropChance>1</mineableDropChance>
+      <mineableScatterCommonality>0</mineableScatterCommonality>
+      <mineablePreventMeteorite>true</mineablePreventMeteorite>
+      <veinMineable>true</veinMineable>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_AerialiteDepositBase">
+    <defName>RC_UnenchantedAerialiteOreRock</defName>
+    <label>unenchanted aerialite ore</label>
+    <description>A dormant brownish-yellow vein found in floating islands. Until the sky is re-enchanted, mining this deposit only yields steel.</description>
+    <graphicData><texPath>RimCalamity/SkyIsland/DormantAerialiteOreRock</texPath></graphicData>
+    <building><mineableThing>Steel</mineableThing><mineableYield>12</mineableYield></building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_AerialiteDepositBase">
+    <defName>RC_AerialiteOreRock</defName>
+    <label>aerialite deposit</label>
+    <description>A vein of cyan crystals in the rock of a floating island. Mining it yields aerialite ore.</description>
+    <graphicData><texPath>RimCalamity/SkyIsland/AerialiteOreRock</texPath></graphicData>
+    <building><mineableThing>RC_AerialiteOre</mineableThing><mineableYield>14</mineableYield></building>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_AerialiteOre</defName>
+    <label>aerialite ore</label>
+    <description>A light, cyan mineral mined from re-enchanted veins on floating islands.</description>
+    <graphicData>
+      <texPath>RimCalamity/SkyIsland/AerialiteOre</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.3</Mass>
+      <MarketValue>5</MarketValue>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+</Defs>

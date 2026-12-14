@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssShaleRock.label>sulphurous shale</RC_AbyssShaleRock.label>
+  <RC_AbyssShaleRock.description>Layered sulphurous stone forming the walls and ledges of the upper Abyss. Mining can recover sulphurous stone chunks for stonecutting.</RC_AbyssShaleRock.description>
+  <RC_AbyssGravelRock.label>abyss gravel formation</RC_AbyssGravelRock.label>
+  <RC_AbyssGravelRock.description>Dense blue-grey gravel compressed into the walls of the second Abyss layer. Mining recovers coarse abyss gravel.</RC_AbyssGravelRock.description>
+  <RC_AbyssGravel.label>abyss gravel</RC_AbyssGravel.label>
+  <RC_AbyssGravel.description>Coarse blue-grey mineral fragments gathered from the Murky Waters.</RC_AbyssGravel.description>
+  <RC_PlantyMush.label>planty mush</RC_PlantyMush.label>
+  <RC_PlantyMush.description>Compacted organic matter from the vegetation-covered ledges of the second Abyss layer.</RC_PlantyMush.description>
+  <RC_PlantyMushPatch.label>planty mush growth</RC_PlantyMushPatch.label>
+  <RC_PlantyMushPatch.description>A low mat of organic material rooted beside an abyss gravel ledge. It can be gathered by mining.</RC_PlantyMushPatch.description>
+  <RC_AbyssCoral.label>sulphur tentacle coral</RC_AbyssCoral.label>
+  <RC_AbyssCoral.description>A small coral colony whose faint blue light outlines a ledge in the Sulphuric Depths.</RC_AbyssCoral.description>
+  <RC_AbyssKelp.label>abyss kelp</RC_AbyssKelp.label>
+  <RC_AbyssKelp.description>Dark kelp with a faint amber glow, growing beside the ledges of the Murky Waters.</RC_AbyssKelp.description>
+</LanguageData>

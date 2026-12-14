@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>RC_SlimeGodCore</defName>
+    <label>Slime God core</label>
+    <description>A small, bright core drifts between the Crimulan and Ebonian Paladins. It fires globs of gel and calls its guardians back before directing their paired charges. Destroy both guardians and their fragments to drive the Slime God away.</description>
+    <thingClass>RimCalamity.Thing_SlimeGodCore</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>true</selectable>
+    <useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>RimCalamity/SlimeGod/SlimeGodCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.SlimeGodWarpSettings">
+        <coreRotationTicks>150</coreRotationTicks>
+        <guardFadeOutTicks>12</guardFadeOutTicks>
+        <guardReformTicks>12</guardReformTicks>
+        <groupReformTicks>16</groupReformTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RC_OverloadedSludge</defName>
+    <label>overloaded sludge</label>
+    <description>A dense mass of gel laced with grains of evil ore. When disturbed, it draws the Slime God and both of its guardians to the current map. The sludge can be used again after the encounter.</description>
+    <graphicData>
+      <texPath>RimCalamity/SlimeGod/OverloadedSludge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <thingCategories><li>Artifacts</li></thingCategories>
+    <tradeability>None</tradeability>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints><MarketValue>120</MarketValue><Mass>0.6</Mass>
+      <Flammability>0</Flammability><DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseArtifact</useJob>
+        <useLabel>Summon the Slime God</useLabel>
+        <useDuration>120</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="RimCalamity.CompProperties_OverloadedSludge" />
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>RC_MakeOverloadedSludge</defName>
+    <label>make overloaded sludge</label>
+    <description>Work 40 pieces of demonite or crimtane ore into 20 units of gel. The two ores can be mixed.</description>
+    <jobString>Making overloaded sludge.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>750</workAmount>
+    <workSkill>Crafting</workSkill>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <recipeUsers><li>CraftingSpot</li><li>TableMachining</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>RC_DemoniteOre</li><li>RC_CrimtaneOre</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>RC_Gel</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>RC_DemoniteOre</li><li>RC_CrimtaneOre</li><li>RC_Gel</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><RC_OverloadedSludge>1</RC_OverloadedSludge></products>
+  </RecipeDef>
+</Defs>

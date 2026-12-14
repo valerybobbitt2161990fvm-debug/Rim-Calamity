@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_JungleUndergroundEntrance.label>地下丛林入口</RC_JungleUndergroundEntrance.label>
+  <RC_JungleUndergroundEntrance.description>长满苔藓的石头间露出一条通道，开启后会通往丛林地下四种区域之一</RC_JungleUndergroundEntrance.description>
+  <RC_JungleUndergroundExit.label>地表通道</RC_JungleUndergroundExit.label>
+  <RC_JungleUndergroundExit.description>沿这段斜坡可以回到雨林地表的入口</RC_JungleUndergroundExit.description>
+</LanguageData>

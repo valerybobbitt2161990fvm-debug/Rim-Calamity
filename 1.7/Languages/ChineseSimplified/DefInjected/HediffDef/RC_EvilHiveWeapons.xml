@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_BrainRot.label>脑腐</RC_BrainRot.label>
+  <RC_BrainRot.description>残留的暗影每秒侵蚀一次身体</RC_BrainRot.description>
+  <RC_BurningBlood.label>血液灼烧</RC_BurningBlood.label>
+  <RC_BurningBlood.description>血液正在灼烧，每秒造成一次伤害</RC_BurningBlood.description>
+</LanguageData>

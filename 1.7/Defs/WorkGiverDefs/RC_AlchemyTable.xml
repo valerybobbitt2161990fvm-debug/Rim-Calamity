@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>RC_DoBillsAlchemyTable</defName>
+    <label>brew beneficial potions</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>97</priorityInType>
+    <verb>brew at</verb>
+    <gerund>brewing at</gerund>
+    <prioritizeSustains>true</prioritizeSustains>
+    <fixedBillGiverDefs>
+      <li>RC_AlchemyTable</li>
+    </fixedBillGiverDefs>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

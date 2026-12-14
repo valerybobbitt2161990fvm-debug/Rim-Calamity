@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MakeDesertProwlerHat.label>制作沙漠巡游者帽</RC_MakeDesertProwlerHat.label>
+  <RC_MakeDesertProwlerHat.description>使用布与任意皮革缝制沙漠巡游者帽</RC_MakeDesertProwlerHat.description>
+  <RC_MakeDesertProwlerHat.jobString>正在制作沙漠巡游者帽</RC_MakeDesertProwlerHat.jobString>
+  <RC_MakeDesertProwlerShirt.label>制作沙漠巡游者衫</RC_MakeDesertProwlerShirt.label>
+  <RC_MakeDesertProwlerShirt.description>使用布与任意皮革缝制沙漠巡游者衫</RC_MakeDesertProwlerShirt.description>
+  <RC_MakeDesertProwlerShirt.jobString>正在制作沙漠巡游者衫</RC_MakeDesertProwlerShirt.jobString>
+  <RC_MakeDesertProwlerPants.label>制作沙漠巡游者裤</RC_MakeDesertProwlerPants.label>
+  <RC_MakeDesertProwlerPants.description>使用布与任意皮革缝制沙漠巡游者裤</RC_MakeDesertProwlerPants.description>
+  <RC_MakeDesertProwlerPants.jobString>正在制作沙漠巡游者裤</RC_MakeDesertProwlerPants.jobString>
+</LanguageData>

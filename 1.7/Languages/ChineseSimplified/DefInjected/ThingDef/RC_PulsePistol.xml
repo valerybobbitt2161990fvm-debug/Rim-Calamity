@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_PulsePistol.label>P-PLS：脉冲手枪</RC_PulsePistol.label>
+  <RC_PulsePistol.description>解读沉沦之海嘉登蓝图后可锻造的嘉登短程魔法手枪，射出一发紫色能量光球并迅速追踪附近敌人，命中后分裂为 2 枚衰减的小光球继续追击敌人；若光球在期间击杀或放倒敌人，会再次分裂出 2 枚更小的追踪光球连环收割</RC_PulsePistol.description>
+  <RC_PulsePistolShot.label>紫色脉冲光球</RC_PulsePistolShot.label>
+  <RC_PulseOrb.label>紫色脉冲光球</RC_PulseOrb.label>
+</LanguageData>

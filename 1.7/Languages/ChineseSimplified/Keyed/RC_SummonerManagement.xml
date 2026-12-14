@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SummonerOpenManagementTip>点击管理召唤队伍、切换行为与指定集火目标</RC_SummonerOpenManagementTip>
+  <RC_SummonerManagementTitle>{0}：召唤管理</RC_SummonerManagementTitle>
+  <RC_SummonerShowSources>查看栏位来源</RC_SummonerShowSources>
+  <RC_SummonerHideSources>收起栏位来源</RC_SummonerHideSources>
+  <RC_SummonerSourcesTip>查看召唤栏位和哨兵栏位的属性明细，包括装备、套装与健康状态提供的加成</RC_SummonerSourcesTip>
+  <RC_SummonerOrders>召唤物行为</RC_SummonerOrders>
+  <RC_SummonerModeAggressive>主动攻击</RC_SummonerModeAggressive>
+  <RC_SummonerModeGuard>近身守卫</RC_SummonerModeGuard>
+  <RC_SummonerModePassive>跟随停火</RC_SummonerModePassive>
+  <RC_SummonerModeAggressiveTip>在各召唤物自身的活动范围内主动攻击敌人，中立目标需要主人明确下达攻击或集火命令</RC_SummonerModeAggressiveTip>
+  <RC_SummonerModeGuardTip>只攻击主人周围 {0} 格内的目标；目标离开此范围后停止追击，专用支援模式仍可独立切换</RC_SummonerModeGuardTip>
+  <RC_SummonerModePassiveTip>跟随主人并停止发起攻击，同时清除集火命令，已射出的弹丸仍会继续飞行，专用支援能力保留</RC_SummonerModePassiveTip>
+  <RC_SummonerModeScope>行为命令控制随行召唤物；已部署的哨兵独立防守原地</RC_SummonerModeScope>
+  <RC_SummonerNoFocus>无</RC_SummonerNoFocus>
+  <RC_SummonerFocusCurrent>手动集火：{0}</RC_SummonerFocusCurrent>
+  <RC_SummonerWhipTarget>鞭击指挥：{0}（剩余 {1} 秒）</RC_SummonerWhipTarget>
+  <RC_SummonerFocusChoose>指定集火目标</RC_SummonerFocusChoose>
+  <RC_SummonerFocusClear>清除集火</RC_SummonerFocusClear>
+  <RC_SummonerFocusTip>关闭面板后，点击需要攻击的敌人或中立目标，不能攻击友军、玩家单位或倒地单位，近身守卫只接受主人周围 {0} 格内的目标；跟随停火时不可指定集火，右键或 Esc 取消选择</RC_SummonerFocusTip>
+  <RC_SummonerFocusClearTip>清除手动集火与鞭击指挥目标，恢复当前行为模式下的目标选择；不移除已有的伤害标记，主人已有的攻击命令仍可引导召唤物，后续鞭击也会重新指定目标</RC_SummonerFocusClearTip>
+  <RC_SummonerFocusCommand>集火指令</RC_SummonerFocusCommand>
+  <RC_SummonerFocusCommandTip>点击打开集火菜单，当前手动集火：{0}，指定后，召唤物优先攻击该目标；清除后恢复自动索敌</RC_SummonerFocusCommandTip>
+  <RC_SummonerFocusClearMenu>清除指定目标</RC_SummonerFocusClearMenu>
+  <RC_SummonerFocusPassive>跟随停火时不可指定集火</RC_SummonerFocusPassive>
+  <RC_SummonerFocusNoSummons>当前没有可指挥的召唤物</RC_SummonerFocusNoSummons>
+  <RC_SummonerTutorialHint>点击此处设置召唤物详细指令</RC_SummonerTutorialHint>
+  <RC_SummonerSpecialMode>{0}：{1}</RC_SummonerSpecialMode>
+  <RC_SummonerEnabled>开启</RC_SummonerEnabled>
+  <RC_SummonerDisabled>关闭</RC_SummonerDisabled>
+  <RC_SummonerTeam>随行队伍与可用法杖</RC_SummonerTeam>
+  <RC_SummonerCooldownSeconds>补召冷却：{0} 秒</RC_SummonerCooldownSeconds>
+  <RC_SummonerReady>补召冷却已就绪</RC_SummonerReady>
+  <RC_SummonerSwapTip>补召使用殖民者装备栏或背包中的法杖，每只占用 1 个召唤栏位，满员时，先收回要替换的种类，再补召新成员</RC_SummonerSwapTip>
+  <RC_SummonerNoTeamOrStaves>当前没有召唤物，也没有携带可用的召唤法杖</RC_SummonerNoTeamOrStaves>
+  <RC_SummonerCarriedStaff>携带法杖：{0}</RC_SummonerCarriedStaff>
+  <RC_SummonerShowUnits>查看单只</RC_SummonerShowUnits>
+  <RC_SummonerHideUnits>收起单只</RC_SummonerHideUnits>
+  <RC_SummonerAddOne>补召 1 只</RC_SummonerAddOne>
+  <RC_SummonerAddOneTip>使用携带的{0}补召 1 只，遵循正常召唤冷却与栏位限制，不需要切换主手武器</RC_SummonerAddOneTip>
+  <RC_SummonerRecallOne>收回 1 只</RC_SummonerRecallOne>
+  <RC_SummonerRecallOneTip>收回这一类中最后召唤的 1 只；也可展开“查看单只”，选择具体成员</RC_SummonerRecallOneTip>
+  <RC_SummonerRecallType>收回此类</RC_SummonerRecallType>
+  <RC_SummonerRecallTypeTip>收回所有{0}，释放它们占用的召唤栏位</RC_SummonerRecallTypeTip>
+  <RC_SummonerUnitNumber>第 {0} 只</RC_SummonerUnitNumber>
+  <RC_SummonerUnitWaiting>等待重新出现</RC_SummonerUnitWaiting>
+  <RC_SummonerLocate>定位</RC_SummonerLocate>
+  <RC_SummonerRecall>收回</RC_SummonerRecall>
+  <RC_SummonerDeployedSentries>已部署哨兵</RC_SummonerDeployedSentries>
+  <RC_SummonerSentryManageTip>可定位或单独收回现有哨兵，部署新哨兵时，请装备对应法杖并选择地面位置</RC_SummonerSentryManageTip>
+  <RC_SummonerNoSentries>当前没有已部署的哨兵</RC_SummonerNoSentries>
+  <RC_SummonStaffNotCarried>殖民者必须实际装备或在背包中携带对应的召唤法杖</RC_SummonStaffNotCarried>
+</LanguageData>

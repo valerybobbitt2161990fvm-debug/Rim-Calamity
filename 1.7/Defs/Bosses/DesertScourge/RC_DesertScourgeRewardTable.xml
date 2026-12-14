@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_DesertScourge</defName>
+    <drops>
+      <li><item>HORG_DesertWormCarapace</item><count>30</count></li>
+      <li><item>Steel</item><count>50</count></li>
+      <li><item>MedicineHerbal</item><count>4</count></li>
+      <li><item>HORG_Tale_DesertWorm</item></li>
+      <li><item>RC_DesertWormRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_BrittleStarStaff</item><count>1</count></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

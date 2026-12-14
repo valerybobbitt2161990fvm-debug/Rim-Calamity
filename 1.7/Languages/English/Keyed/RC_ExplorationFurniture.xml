@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SharpenClaimFirst>Claim the sharpening station first</RC_SharpenClaimFirst>
+  <RC_SharpenGain>Sharpen melee weapons (+12% armor penetration)</RC_SharpenGain>
+  <RC_SharpenRemove>Cancel Sharpened</RC_SharpenRemove>
+</LanguageData>

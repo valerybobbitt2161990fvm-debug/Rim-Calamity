@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_WulfrumHat.label>钨钢帽与护目镜</RC_WulfrumHat.label>
+  <RC_WulfrumHat.description>一顶装有亮绿色钨钢工程师帽，召唤物造成的伤害提高5%</RC_WulfrumHat.description>
+  <RC_WulfrumJacket.label>钨钢夹克</RC_WulfrumJacket.label>
+  <RC_WulfrumJacket.description>以钨钢零件加固的夹克，让穿戴者可以额外维持一个召唤物</RC_WulfrumJacket.description>
+  <RC_WulfrumOveralls.label>钨钢工装裤</RC_WulfrumOveralls.label>
+  <RC_WulfrumOveralls.description>以钨钢零件制造的工作裤，穿戴者的召唤物造成的伤害提高5%</RC_WulfrumOveralls.description>
+</LanguageData>

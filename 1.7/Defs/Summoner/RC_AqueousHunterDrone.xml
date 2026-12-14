@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>RC_AqueousHunterDrone</defName>
+    <label>P-PMA: aqueous hunter drone</label>
+    <description>A Draedon-engineered summoner controller unlocked by the Sunken Sea schematic. Consumes 3 minion slots to deploy a cybernetic shrimp drone that fires homing green plasma missiles with area blast damage. Every 30 seconds, order all active drones to unleash a 6-missile barrage per drone onto a designated area with tighter blast radii.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/AqueousHunterController</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>11000</WorkToMake>
+      <Mass>1.6</Mass>
+      <MarketValue>680</MarketValue>
+    </statBases>
+    <costList>
+      <RC_DubiousPlating>12</RC_DubiousPlating>
+      <RC_MysteriousCircuitry>10</RC_MysteriousCircuitry>
+      <RC_AerialiteOre>10</RC_AerialiteOre>
+      <RC_SeaPrism>10</RC_SeaPrism>
+      <Steel>30</Steel>
+    </costList>
+    <recipeMaker>
+      <unfinishedThingDef>RC_UnfinishedFixedCraft</unfinishedThingDef>
+      <researchPrerequisite>RC_Research_SunkenSeaSchematic</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>casing</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.SummonStaffSettings">
+        <minion>RC_AqueousHunterMinion</minion>
+        <summonCooldownTicks>75</summonCooldownTicks>
+        <slotCost>3</slotCost>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_AqueousHunterMinion</defName>
+    <label>aqueous hunter drone</label>
+    <thingClass>RimCalamity.AqueousHunterMinion</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>PawnUnused</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+    <graphicData>
+      <texPath>RimCalamity/Summoner/AqueousHunterDrone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.45</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="RimCalamity.SummonedMinionSettings">
+        <damageDef>Burn</damageDef>
+        <damage>24</damage>
+        <armorPenetration>0.14</armorPenetration>
+        <attackCooldownTicks>66</attackCooldownTicks>
+        <slotCost>3</slotCost>
+        <controlRange>22</controlRange>
+        <autoAcquireRange>17</autoAcquireRange>
+        <recallRange>28</recallRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_AqueousHomingMissile</defName>
+    <label>aqueous homing missile</label>
+    <thingClass>RimCalamity.AqueousHomingMissile</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>RC_AqueousBlastFx</defName>
+    <label>aqueous plasma blast</label>
+    <thingClass>RimCalamity.AqueousBlastFx</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+</Defs>

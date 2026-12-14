@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_TempleFloor.label>丛林蜥蜴砖地面</RC_TempleFloor.label>
+  <RC_TempleFloor.description>丛林蜥蜴砖地面</RC_TempleFloor.description>
+  <RC_TempleBorderFloor.label>神庙深色镶边砖</RC_TempleBorderFloor.label>
+  <RC_TempleBorderFloor.description>神庙深色镶边砖</RC_TempleBorderFloor.description>
+  <RC_TempleMosaic.label>神庙祭仪地砖</RC_TempleMosaic.label>
+  <RC_TempleMosaic.description>神庙祭仪地砖</RC_TempleMosaic.description>
+  <RC_TemplePressureTile.label>神庙机关标记</RC_TemplePressureTile.label>
+  <RC_TemplePressureTile.description>神庙机关标记</RC_TemplePressureTile.description>
+</LanguageData>

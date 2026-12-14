@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimCalamity.BossRewardTableDef>
+    <defName>RC_Reward_EaterOfWorlds</defName>
+    <drops>
+      <li><item>RC_DemoniteOre</item><count>20</count></li>
+      <li><item>RC_ShadowScale</item><count>45</count></li>
+      <li><item>HORG_Tale_EaterOfWorlds</item></li>
+      <li><item>HORG_Tale_Corruption</item></li>
+      <li><item>RC_EaterRelic</item><minDifficulty>Revengeance</minDifficulty></li>
+      <li><item>RC_WormScarf</item></li>
+    </drops>
+  </RimCalamity.BossRewardTableDef>
+</Defs>

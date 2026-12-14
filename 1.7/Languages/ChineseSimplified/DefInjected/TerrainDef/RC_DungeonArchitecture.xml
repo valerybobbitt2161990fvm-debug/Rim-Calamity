@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_DungeonBlueBrickFloor.label>地牢蓝砖地面</RC_DungeonBlueBrickFloor.label>
+  <RC_DungeonBlueBrickFloor.description>地牢蓝砖地面</RC_DungeonBlueBrickFloor.description>
+  <RC_DungeonFlagstone.label>地牢石板地面</RC_DungeonFlagstone.label>
+  <RC_DungeonFlagstone.description>地牢石板地面</RC_DungeonFlagstone.description>
+  <RC_DungeonArchiveNavyFloor.label>档案室深蓝砖地</RC_DungeonArchiveNavyFloor.label>
+  <RC_DungeonArchiveNavyFloor.description>档案室深蓝砖地</RC_DungeonArchiveNavyFloor.description>
+  <RC_DungeonArchiveVioletInlay.label>档案室紫石镶纹</RC_DungeonArchiveVioletInlay.label>
+  <RC_DungeonArchiveVioletInlay.description>档案室紫石镶纹</RC_DungeonArchiveVioletInlay.description>
+</LanguageData>

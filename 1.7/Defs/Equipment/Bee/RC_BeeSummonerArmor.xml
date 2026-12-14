@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="RC_EvilHelmetBase">
+    <defName>RC_BeeHeadgear</defName>
+    <label>bee headgear</label>
+    <description>Part of the bee summoner outfit. The complete outfit provides 4 minion slots and +40% minion damage, including individual piece bonuses. It fills the late pre-Hardmode summoner role.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/BeeHat_Item</texPath>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>180</MarketValue>
+      <Mass>0.6</Mass>
+      <WorkToMake>3000</WorkToMake>
+      <ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>RimCalamity/SummonerExpansion/BeeHat</wornGraphicPath>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonDamageFactor>0.1</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <costList>
+      <RC_BeeWax>8</RC_BeeWax>
+      <Cloth>10</Cloth>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilScalemailBase">
+    <defName>RC_BeeBreastplate</defName>
+    <label>bee breastplate</label>
+    <description>Part of the bee summoner outfit. The complete outfit provides 4 minion slots and +40% minion damage, including individual piece bonuses. It fills the late pre-Hardmode summoner role.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/BeeCoat_Item</texPath>
+      <drawSize>0.75</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>280</MarketValue>
+      <Mass>1.8</Mass>
+      <WorkToMake>5000</WorkToMake>
+      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>12</Insulation_Cold>
+      <Insulation_Heat>15</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <bodyPartGroups Inherit="False">
+        <li>Torso</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Bee Breastplate</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Body</workerClass>
+          <texPath>RimCalamity/SummonerExpansion/BeeCoat</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>24</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonCapacity>2</RC_SummonCapacity>
+    </equippedStatOffsets>
+    <costList>
+      <RC_BeeWax>12</RC_BeeWax>
+      <Cloth>20</Cloth>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilGreavesBase">
+    <defName>RC_BeeGreaves</defName>
+    <label>bee greaves</label>
+    <description>Part of the bee summoner outfit. The complete outfit provides 4 minion slots and +40% minion damage, including individual piece bonuses. It fills the late pre-Hardmode summoner role.</description>
+    <graphicData>
+      <texPath>RimCalamity/SummonerExpansion/BeePants_Item</texPath>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>200</MarketValue>
+      <Mass>1</Mass>
+      <WorkToMake>3600</WorkToMake>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+    </statBases>
+    <apparel>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Bee Greaves</debugLabel>
+          <nodeClass>RimCalamity.PawnRenderNode_AerialiteArmor</nodeClass>
+          <workerClass>RimCalamity.PawnRenderNodeWorker_AerialiteGreaves</workerClass>
+          <texPath>RimCalamity/SummonerExpansion/BeePants</texPath>
+          <shaderTypeDef>Cutout</shaderTypeDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <drawSize>(1,1)</drawSize>
+          <baseLayer>21.5</baseLayer>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <RC_SummonDamageFactor>0.1</RC_SummonDamageFactor>
+    </equippedStatOffsets>
+    <costList>
+      <RC_BeeWax>10</RC_BeeWax>
+      <Cloth>15</Cloth>
+    </costList>
+  </ThingDef>
+  <RimCalamity.Framework.Equipment.EquipmentSetDef>
+    <defName>RC_BeeSummonerSet</defName>
+    <label>蜜蜂召唤套装</label>
+    <description>蜜蜂套装效果</description>
+    <requiredApparel>
+      <li>RC_BeeHeadgear</li>
+      <li>RC_BeeBreastplate</li>
+      <li>RC_BeeGreaves</li>
+    </requiredApparel>
+    <statOffsets>
+      <RC_SummonCapacity>1</RC_SummonCapacity>
+      <RC_SummonDamageFactor>0.2</RC_SummonDamageFactor>
+    </statOffsets>
+    <statusHediff>RC_BeeSummonerSetStatus</statusHediff>
+  </RimCalamity.Framework.Equipment.EquipmentSetDef>
+  <HediffDef>
+    <defName>RC_BeeSummonerSetStatus</defName>
+    <label>bee summoner set</label>
+    <description>All three bee summoner pieces are worn.\n\nSummon capacity: +1\nSummon damage factor: +20%</description>
+    <hediffClass>RimCalamity.Framework.Equipment.Hediff_EquipmentSetReadout</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+  </HediffDef>
+</Defs>

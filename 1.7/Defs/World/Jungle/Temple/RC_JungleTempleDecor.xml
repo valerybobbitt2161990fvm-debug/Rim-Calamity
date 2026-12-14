@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Natural temple furniture, not the full craftable Lihzahrd furniture set. -->
+  <ThingDef Name="RC_TempleDecorBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <designationCategory IsNull="True"/>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.30</fillPercent>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <claimable>false</claimable>
+      <deconstructible>true</deconstructible>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_TempleDecorBase">
+    <defName>RC_TempleTable</defName>
+    <label>Lihzahrd table</label>
+    <description>A broad ochre stone table carved with stepped Lihzahrd patterns. Its worn surface can still be used for meals.</description>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <surfaceType>Eat</surfaceType>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/Table</texPath>
+      <drawSize>(2.2,1.4)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_TempleDecorBase">
+    <defName>RC_TempleChair</defName>
+    <label>Lihzahrd chair</label>
+    <description>A heavy stone chair with an angular carved back. The seat is hard, but can still be used beside a table.</description>
+    <rotatable>true</rotatable>
+    <passability>Standable</passability>
+    <pathCost>20</pathCost>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/Chair</texPath>
+      <drawSize>(1.15,1.15)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <statBases><Comfort>0.45</Comfort></statBases>
+    <building><isSittable>true</isSittable></building>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_TempleDecorBase">
+    <defName>RC_TempleWorkBench</defName>
+    <label>Lihzahrd work bench</label>
+    <description>An ancient stone work bench, its surface worn by tools and edged with Lihzahrd carvings. Only the abandoned bench remains.</description>
+    <size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <surfaceType>Item</surfaceType>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/WorkBench</texPath>
+      <drawSize>(2.2,1.4)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef Name="RC_TempleStatueBase" ParentName="RC_TempleDecorBase" Abstract="True">
+    <fillPercent>0.4</fillPercent>
+    <graphicData>
+      <drawSize>(1.4,1.8)</drawSize>
+      <drawOffset>(0,0,0.2)</drawOffset>
+    </graphicData>
+    <statBases><MaxHitPoints>350</MaxHitPoints><Beauty>12</Beauty></statBases>
+  </ThingDef>
+  <ThingDef ParentName="RC_TempleStatueBase">
+    <defName>RC_TempleStatue</defName>
+    <label>Lihzahrd statue</label>
+    <description>A weathered, ochre statue depicting one of the temple's reptilian builders. Its carved features are purely ornamental.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Temple/Decor/Statue</texPath><drawSize>(1.5,2)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_TempleStatueBase">
+    <defName>RC_TempleGuardianStatue</defName>
+    <label>Lihzahrd guardian statue</label>
+    <description>A broad, imposing guardian carved from ochre stone. The motionless figure watches over an ancient passage.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Temple/Decor/GuardianStatue</texPath><drawSize>(1,2.18)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_TempleStatueBase">
+    <defName>RC_TempleWatcherStatue</defName>
+    <label>Lihzahrd watcher statue</label>
+    <description>A broad-eyed Lihzahrd watcher mounted on a stepped plinth. It is an ornamental statue, silent beneath the temple roof.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Temple/Decor/WatcherStatue</texPath><drawSize>(1.8,1.725)</drawSize></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_TempleDecorBase">
+    <defName>RC_TemplePot</defName>
+    <label>Lihzahrd pot</label>
+    <description>An empty clay vessel left in a temple alcove. Bands of ochre and jade-colored markings remain on its cracked surface.</description>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>15</pathCost>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/Pot</texPath>
+      <drawSize>(0.8,0.9)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>35</MaxHitPoints><Beauty>2</Beauty></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_TempleDecorBase">
+    <defName>RC_TempleLizardKingMural</defName>
+    <label>Lizard King mural</label>
+    <description>A painted stone panel depicting a regal lizard beneath a golden sun emblem. It stands beside the ancient brickwork, its ochre frame scarred by age.</description>
+    <size>(2,1)</size>
+    <fillPercent>0.2</fillPercent>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Temple/Decor/LizardKingMural</texPath>
+      <drawSize>(2.4,1.6)</drawSize>
+      <drawOffset>(0,0,0.15)</drawOffset>
+    </graphicData>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Beauty>16</Beauty></statBases>
+  </ThingDef>
+</Defs>

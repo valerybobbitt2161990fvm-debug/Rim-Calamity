@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_UnderworldLabWall.label>地狱实验室隔热舱壁</RC_UnderworldLabWall.label>
+  <RC_UnderworldLabWall.description>地狱实验室隔热舱壁</RC_UnderworldLabWall.description>
+  <RC_UnderworldHavocReactor.label>灾劫镀层熔岩核心</RC_UnderworldHavocReactor.label>
+  <RC_UnderworldHavocReactor.description>灾劫镀层熔岩核心</RC_UnderworldHavocReactor.description>
+  <RC_UnderworldLavaReservoir.label>外置熔岩储罐</RC_UnderworldLavaReservoir.label>
+  <RC_UnderworldLavaReservoir.description>外置熔岩储罐</RC_UnderworldLavaReservoir.description>
+  <RC_UnderworldLabBufferTank.label>熔岩缓冲槽</RC_UnderworldLabBufferTank.label>
+  <RC_UnderworldLabBufferTank.description>熔岩缓冲槽</RC_UnderworldLabBufferTank.description>
+  <RC_UnderworldLabLight.label>地狱实验室引导灯</RC_UnderworldLabLight.label>
+  <RC_UnderworldLabLight.description>地狱实验室引导灯</RC_UnderworldLabLight.description>
+</LanguageData>

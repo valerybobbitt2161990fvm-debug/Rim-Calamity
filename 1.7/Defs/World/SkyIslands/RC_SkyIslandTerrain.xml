@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <BiomeDef>
+    <defName>RC_SkyIslandBiome</defName>
+    <label>空岛</label>
+    <description>浮在云海之上的岩台，绵密的积云从矿脉之间铺展开来</description>
+    <generatesNaturally>false</generatesNaturally>
+    <animalDensity>0</animalDensity>
+    <plantDensity>0</plantDensity>
+    <wildAnimalsCanWanderInto>false</wildAnimalsCanWanderInto>
+    <maxFishPopulation>240</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common><Fish_Bass>1</Fish_Bass><Fish_Salmon>1</Fish_Salmon></freshwater_Common>
+      <freshwater_Uncommon><Fish_Catfish>1</Fish_Catfish></freshwater_Uncommon>
+    </fishTypes>
+    <baseWeatherCommonalities><Clear>1</Clear></baseWeatherCommonalities>
+  </BiomeDef>
+
+  <MapGeneratorDef>
+    <defName>RC_SkyIslandPocket</defName>
+    <label>空岛</label>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <disableCallAid>true</disableCallAid>
+    <defaultUnderGridTerrain>RC_SkyIslandCloudFloor</defaultUnderGridTerrain>
+    <pocketMapProperties>
+      <biome>RC_SkyIslandBiome</biome>
+      <temperature>18</temperature>
+      <destroyOnParentMapAbandoned>true</destroyOnParentMapAbandoned>
+      <preventPrisonerEscape>true</preventPrisonerEscape>
+      <canLaunchGravship>false</canLaunchGravship>
+      <canBeCleaned>false</canBeCleaned>
+    </pocketMapProperties>
+    <customMapComponents><li>RimCalamity.SkyIslandLayoutState</li></customMapComponents>
+    <genSteps><li>RC_GenStep_SkyIsland</li></genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>RC_GenStep_SkyIsland</defName>
+    <order>100</order>
+    <genStep Class="RimCalamity.GenStep_SkyIsland"/>
+  </GenStepDef>
+
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>RC_SkyIslandCloudFloor</defName>
+    <label>凝云地面</label>
+    <description>绵密的积云依附在空岛的岩层上，足以承托脚步和建筑</description>
+    <texturePath>RimCalamity/SkyIsland/CloudFloor</texturePath>
+    <edgeType>Hard</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>340</renderPrecedence>
+    <pathCost>2</pathCost>
+    <fertility>1</fertility>
+    <affordances>
+      <li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li>
+    </affordances>
+    <statBases>
+      <Beauty>-3</Beauty><BeautyOutdoors>0</BeautyOutdoors><Cleanliness>-1</Cleanliness>
+    </statBases>
+    <takeFootprints>false</takeFootprints>
+    <spaceEdgeGraphicData IsNull="True"/>
+  </TerrainDef>
+
+  <TerrainDef>
+    <defName>RC_SkyIslandVoid</defName>
+    <label>云海</label>
+    <description>岛屿之外是层层云雾</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <edgeType>Hard</edgeType>
+    <passability>Impassable</passability>
+    <pathCost>10000</pathCost>
+    <dontRender>true</dontRender>
+    <changeable>false</changeable>
+    <forcePassableByFlyingPawns>false</forcePassableByFlyingPawns>
+    <renderPrecedence>40</renderPrecedence>
+    <takeFootprints>false</takeFootprints>
+    <holdSnowOrSand>false</holdSnowOrSand>
+    <canEverTerraform>false</canEverTerraform>
+    <fertility>0</fertility>
+    <filthAcceptanceMask><li>None</li></filthAcceptanceMask>
+  </TerrainDef>
+
+  <!-- Sky-island cliffs use the native bridge-props mesh for their exposed south faces. -->
+  <TerrainDef>
+    <defName>RC_SkyIslandBedrock</defName>
+    <label>空岛基岩</label>
+    <description>支撑岛屿的坚实岩层，风蚀在岩壁上留下了深浅不一的断面</description>
+    <texturePath>RimCalamity/SkyIsland/CloudFloor</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>239</renderPrecedence>
+    <natural>true</natural>
+    <fertility>0</fertility>
+    <isFoundation>true</isFoundation>
+    <bridge>true</bridge>
+    <layerable>false</layerable>
+    <preventCraters>true</preventCraters>
+    <bridgePropsPath>RimCalamity/SkyIsland/CliffEdge</bridgePropsPath>
+    <spaceEdgeGraphicData IsNull="True"/>
+    <affordances>
+      <li>Light</li><li>Medium</li><li>Heavy</li><li>Walkable</li><li>Diggable</li>
+    </affordances>
+  </TerrainDef>
+</Defs>

@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_SharpeningStation</defName>
+    <label>sharpening station</label>
+    <description>Select a colonist and right-click a claimed station to gain or remove Sharpened. It grants +12 percentage points of armor penetration to direct attacks with held melee weapons. It does not stack and remains until canceled. Ranged weapons, whips and minions are unaffected.</description>
+    <thingClass>RimCalamity.Building_SharpeningStation</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>20</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <designationCategory>RC_Architect</designationCategory>
+    <researchPrerequisites>
+      <li>HORG_Research_DesertScourge</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <graphicData>
+      <texPath>RimCalamity/EventRewards/SharpeningStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(1.2,1.066466)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>1800</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Mass>15</Mass>
+      <Beauty>1</Beauty>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+    </building>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <costStuffCount>30</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+    <costList>
+      <WoodLog>40</WoodLog>
+      <Steel>20</Steel>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>RC_HeartLantern</defName>
+    <label>heart lantern</label>
+    <description>A portable life-giving lamp. Colonists within 8 cells and an unobstructed line of sight gain 20% faster natural wound healing. Overlapping lamps do not stack. This does not directly heal wounds or increase medical treatment quality. No electricity or fuel is required. Crafted with blood orbs in place of Terraria life crystals.</description>
+    <thingClass>RimCalamity.Building_HeartLantern</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>20</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <designationCategory>RC_Architect</designationCategory>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <graphicData>
+      <texPath>RimCalamity/EventRewards/HeartLantern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.95,1.039533)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>1600</WorkToBuild>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>3</Mass>
+      <Beauty>6</Beauty>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <building>
+      <isEdifice>false</isEdifice>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+    </building>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <costList>
+      <Steel>30</Steel>
+      <RC_BloodOrb>15</RC_BloodOrb>
+      <MedicineHerbal>5</MedicineHerbal>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(240,110,140,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>RC_Sharpened</defName>
+    <label>sharpened</label>
+    <description>Direct attacks with a held melee weapon gain +12 percentage points of armor penetration. Right-click a claimed sharpening station to cancel. Does not stack.</description>
+    <hediffClass>Hediff</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+  <HediffDef>
+    <defName>RC_HeartLamp</defName>
+    <label>heart lamp</label>
+    <description>A nearby heart lantern increases natural wound healing by 20%. This effect ends outside its 8-cell range or when line of sight is blocked. Multiple heart lanterns do not stack.</description>
+    <hediffClass>RimCalamity.Hediff_HeartLantern</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <stages>
+      <li>
+        <naturalHealingFactor>1.2</naturalHealingFactor>
+      </li>
+    </stages>
+  </HediffDef>
+  <JobDef>
+    <defName>RC_UseSharpeningStation</defName>
+    <driverClass>RimCalamity.JobDriver_UseSharpeningStation</driverClass>
+    <reportString>using the sharpening station.</reportString>
+  </JobDef>
+</Defs>

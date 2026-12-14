@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SummonCompanionLabel>Summon {0} ({1}/{2})</RC_SummonCompanionLabel>
+  <RC_SummonCompanionDescription>Summon one companion. It follows its owner, prioritizes ordered or whip-marked enemies, and remains after changing weapons.</RC_SummonCompanionDescription>
+  <RC_DeploySentry>Deploy {0} ({1}/{2})</RC_DeploySentry>
+  <RC_DeploySentryDesc>Choose a visible, empty cell within {0} tiles. Lasts {1} seconds. Uses separate sentry slots; replaces the oldest at capacity. Leaving the map dismisses sentries.</RC_DeploySentryDesc>
+  <RC_SentryInspect>Owner: {0}
+Remaining: {1} seconds</RC_SentryInspect>
+  <RC_DismissThisSentry>Dismiss sentry</RC_DismissThisSentry>
+  <RC_DismissThisSentryDesc>Remove this sentry and free its sentry slot.</RC_DismissThisSentryDesc>
+  <RC_SentryNoCapacity>No sentry capacity.</RC_SentryNoCapacity>
+  <RC_DismissSentries>Dismiss sentries ({0})</RC_DismissSentries>
+  <RC_DismissSentriesDesc>Dismiss all sentries belonging to this colonist. Minions remain.</RC_DismissSentriesDesc>
+  <RC_DroidSupportMode>Droid support mode</RC_DroidSupportMode>
+  <RC_DroidSupportModeDesc>Toggle all your droids between shooting and nearby armor/healing support. Effects appear in Health.</RC_DroidSupportModeDesc>
+  <RC_StarGuardMode>Brittle star guard mode</RC_StarGuardMode>
+  <RC_StarGuardModeDesc>Toggle all your brittle stars between dashing and orbiting guard mode. Guard grants nearby armor and double contact damage.</RC_StarGuardModeDesc>
+</LanguageData>

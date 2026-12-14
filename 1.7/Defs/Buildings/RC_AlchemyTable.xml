@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>RC_AlchemyTable</defName>
+    <label>alchemy table</label>
+    <description>A compact, hand-operated dungeon brewing table for beneficial potions. No electricity is needed. Claim and uninstall a dungeon table to bring it home; it can be used before defeating Skeletron. Reading Skeletron's lore unlocks construction of new tables.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>RimCalamity/Potions/AlchemyTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(1,1)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <size>(1,1)</size>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <designationCategory>RC_Architect</designationCategory>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <statBases>
+      <WorkToBuild>2200</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Mass>20</Mass>
+      <Flammability>0.5</Flammability>
+      <WorkTableWorkSpeedFactor>1</WorkTableWorkSpeedFactor>
+    </statBases>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Steel>40</Steel>
+    </costList>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>RC_SkeletronTaleResearch</li>
+    </researchPrerequisites>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <claimable>true</claimable>
+      <deconstructible>true</deconstructible>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+    </building>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_MakeToxibow.label>制作毒弓</RC_MakeToxibow.label>
+  <RC_MakeToxibow.description>使用15份酸木与12枚硫磺鳞制作毒弓</RC_MakeToxibow.description>
+  <RC_MakeToxibow.jobString>正在制作毒弓</RC_MakeToxibow.jobString>
+  <RC_MakeParasiticScepter.label>制作寄生权杖</RC_MakeParasiticScepter.label>
+  <RC_MakeParasiticScepter.description>使用15份酸木与12枚硫磺鳞制作寄生权杖</RC_MakeParasiticScepter.description>
+  <RC_MakeParasiticScepter.jobString>正在制作寄生权杖</RC_MakeParasiticScepter.jobString>
+</LanguageData>

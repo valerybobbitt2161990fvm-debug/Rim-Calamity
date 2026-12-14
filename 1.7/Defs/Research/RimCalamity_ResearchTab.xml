@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+      边缘灾厄研究页签（核心层）
+
+      页签自己不装研究项目，各条路线都放在对应种族的条件加载目录里
+      （现在只有 1.6/Races/Raven/Defs/Research/），用 <tab> 指到这里
+
+      加新 boss 的做法就是在新种族的目录里加一条 ResearchProjectDef
+      页签本体不用动，种族 mod 不在场时那条研究也自然不会出现
+    -->
+  <ResearchTabDef>
+    <defName>HuntOfRimGods_ResearchTab</defName>
+    <label>Rim Calamity</label>
+    <generalTitle>Rim Calamity</generalTitle>
+    <generalDescription>View bosses to defeat and unlock their technologies here. Read the corresponding lore item after defeating a boss to unlock its technology.</generalDescription>
+  </ResearchTabDef>
+</Defs>

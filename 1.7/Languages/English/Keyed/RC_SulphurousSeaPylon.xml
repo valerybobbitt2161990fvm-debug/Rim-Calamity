@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_SulphurousSeaPylon_Enter>Enter the sulphurous sea</RC_SulphurousSeaPylon_Enter>
+  <RC_SulphurousSeaPylon_Entering>Entering the sulphurous sea</RC_SulphurousSeaPylon_Entering>
+  <RC_SulphurousSeaPylon_Open>Connected to the sulphurous sea</RC_SulphurousSeaPylon_Open>
+  <RC_SulphurousSeaPylon_Connect>Connect to the sulphurous sea</RC_SulphurousSeaPylon_Connect>
+  <RC_SulphurousSeaPylon_ConnectDesc>Open an expedition map on an unoccupied tile of the world's existing sulphurous coast. The return pylon will be placed on safe dry land.</RC_SulphurousSeaPylon_ConnectDesc>
+  <RC_SulphurousSeaPylon_NoDestination>No free sulphurous coast is available. The pylon requires an existing sulphurous sea tile with an ocean coastline and no map or world site.</RC_SulphurousSeaPylon_NoDestination>
+</LanguageData>

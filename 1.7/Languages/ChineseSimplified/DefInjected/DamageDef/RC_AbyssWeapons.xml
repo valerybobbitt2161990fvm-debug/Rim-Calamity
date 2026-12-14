@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssPressureDamage.label>深渊水压</RC_AbyssPressureDamage.label>
+  <RC_AbyssPressureDamage.deathMessage>{0}死于深渊水压</RC_AbyssPressureDamage.deathMessage>
+</LanguageData>

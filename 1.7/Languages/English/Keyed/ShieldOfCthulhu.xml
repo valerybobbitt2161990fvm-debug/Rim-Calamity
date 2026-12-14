@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_EyeShieldDashLabel>Shield rush</RC_EyeShieldDashLabel>
+  <RC_EyeShieldCooldownLabel>Shield rush ({0}s)</RC_EyeShieldCooldownLabel>
+  <RC_EyeShieldDashDesc>Rush toward a location within 6 cells. Deal 20 blunt damage to the first hostile target struck, then bounce back up to 1.5 cells. Cooldown: 5 seconds. Walls and closed doors block movement.</RC_EyeShieldDashDesc>
+  <RC_EyeShieldCoolingDown>Cooldown: {0} seconds remaining.</RC_EyeShieldCoolingDown>
+  <RC_EyeShieldUnavailable>Cannot rush now: wear the shield, stand upright, be capable of violence and not stunned or performing another movement skill.</RC_EyeShieldUnavailable>
+</LanguageData>

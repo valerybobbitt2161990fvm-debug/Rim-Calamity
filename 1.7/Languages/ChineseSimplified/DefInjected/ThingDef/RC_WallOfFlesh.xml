@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_WallOfFlesh.label>血肉之墙</RC_WallOfFlesh.label>
+  <RC_WallOfFlesh.description>巨大的血肉墙从地图一侧推进，抵达中央后固定，嘴与两只眼睛共享生命；普通难度下眼部间歇发射激光且随血量降低加快频率，复仇难度下双眼累计发射14次激光后会轮替由一只眼睛蓄力释放贯穿全图的3格宽大型激光（持续5秒），死亡难度下激光弹速提高，且血量剩余25%时双眼会脱离墙体各自自由索敌射击（不再释放大激光），脱体眼睛享有50%减伤，仅嘴部承受全额伤害</RC_WallOfFlesh.description>
+  <RC_WallOfFleshEye.label>血肉之墙之眼</RC_WallOfFleshEye.label>
+  <RC_WallOfFleshEye.description>血肉之墙的眼睛，发光蓄力后锁定方向，发射一轮激光</RC_WallOfFleshEye.description>
+  <RC_WofHungry.label>饿鬼</RC_WofHungry.label>
+  <RC_WofHungry.description>由肉质触须连接墙体的饥饿巨口，在触须范围内伸缩扑咬</RC_WofHungry.description>
+  <RC_WofLaser.label>血肉激光</RC_WofLaser.label>
+  <RC_WofLaser.description>红白色激光</RC_WofLaser.description>
+  <RC_WofLaser_Death.label>血肉激光</RC_WofLaser_Death.label>
+  <RC_WofLaser_Death.description>死亡难度下弹速更快的红白色激光</RC_WofLaser_Death.description>
+  <RC_GuideVoodooDoll.label>巫毒娃娃</RC_GuideVoodooDoll.label>
+  <RC_GuideVoodooDoll.description>一个缝合布偶，身上捆着红线，在地狱摧毁它，血肉之墙就会升起</RC_GuideVoodooDoll.description>
+  <RC_GuideVoodooDoll.comps.CompUsable.useLabel>摧毁巫毒娃娃</RC_GuideVoodooDoll.comps.CompUsable.useLabel>
+  <RC_WofFleshPull.label>血肉牵引</RC_WofFleshPull.label>
+  <RC_WofFleshPull.description>血肉之墙从眼睛或嘴伸出血肉绳，将落在后方的玩家方单位拖到正面</RC_WofFleshPull.description>
+</LanguageData>

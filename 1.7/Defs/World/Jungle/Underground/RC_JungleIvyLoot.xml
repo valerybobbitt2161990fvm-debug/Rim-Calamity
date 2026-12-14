@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>RC_Boomstick</defName>
+    <label>boomstick</label>
+    <description>A short hunting gun found in the Underground Jungle. It fires three pellets in a fan. Each pellet deals 7 base damage, and all three can hit the same target up close.</description>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Shotgun</soundInteract>
+    <weaponClasses><li>ShortShots</li></weaponClasses>
+    <graphicData>
+      <texPath>RimCalamity/Jungle/Loot/Boomstick</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.25</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <Mass>2.6</Mass>
+      <MarketValue>240</MarketValue>
+      <AccuracyTouch>0.86</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.59</AccuracyMedium>
+      <AccuracyLong>0.48</AccuracyLong>
+      <RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RC_BoomstickPellet</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>12.9</range>
+        <soundCast>Shot_Shotgun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>7</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RC_BoomstickPellet</defName>
+    <label>boomstick pellet</label>
+    <thingClass>RimCalamity.BoomstickPellet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.10</armorPenetrationBase>
+      <stoppingPower>0.75</stoppingPower>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_FeralClaws</defName>
+    <label>feral claws</label>
+    <description>Clawed gloves found in an Ivy Chest. While worn, they reduce the melee cooldown factor by 12 percentage points. They take up one Rim Calamity accessory slot.</description>
+    <tickerType>Never</tickerType>
+    <graphicData><texPath>RimCalamity/Jungle/Loot/FeralClaws</texPath></graphicData>
+    <statBases><Mass>0.25</Mass><MarketValue>180</MarketValue></statBases>
+    <equippedStatOffsets><MeleeCooldownFactor>-0.12</MeleeCooldownFactor></equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups><li>Hands</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_BossAccessoryBase">
+    <defName>RC_AnkletOfTheWind</defName>
+    <label>anklet of the wind</label>
+    <description>An anklet found in an Ivy Chest. While worn, it adds 0.45 cells per second to move speed before other modifiers. It takes up one Rim Calamity accessory slot.</description>
+    <tickerType>Never</tickerType>
+    <graphicData><texPath>RimCalamity/Jungle/Loot/AnkletOfTheWind</texPath></graphicData>
+    <statBases><Mass>0.1</Mass><MarketValue>180</MarketValue></statBases>
+    <equippedStatOffsets><MoveSpeed>0.45</MoveSpeed></equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups><li>Feet</li></bodyPartGroups>
+      <layers><li>RC_Accessory</li></layers>
+    </apparel>
+  </ThingDef>
+</Defs>

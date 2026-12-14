@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SulphurousSeaPylon.label>硫磺海晶塔</RC_SulphurousSeaPylon.label>
+  <RC_SulphurousSeaPylon.description>将殖民地连接到世界上现有硫磺海的一片空闲海岸</RC_SulphurousSeaPylon.description>
+  <RC_SulphurousSeaPylon.portal.enteredLetterLabel>抵达硫磺海</RC_SulphurousSeaPylon.portal.enteredLetterLabel>
+  <RC_SulphurousSeaPylon.portal.enteredLetterText>队伍已抵达硫磺海，返回晶塔位于干燥海岸，涉入酸性海水或靠近蒸汽喷口会受到伤害；雨天可能出现核蟾</RC_SulphurousSeaPylon.portal.enteredLetterText>
+  <RC_SulphurousSeaPylonExit.label>硫磺海返回晶塔</RC_SulphurousSeaPylonExit.label>
+  <RC_SulphurousSeaPylonExit.description>返回后连接仍保持开启</RC_SulphurousSeaPylonExit.description>
+</LanguageData>

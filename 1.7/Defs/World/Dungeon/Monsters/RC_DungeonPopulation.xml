@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RimCalamity.DungeonPopulationDef>
+    <defName>RC_DungeonPopulation</defName>
+    <label>地牢怪物生态</label>
+    <description>地牢怪物生态</description>
+    <maximumMonsters>24</maximumMonsters>
+    <initialCount>24</initialCount>
+    <replenishCount>6</replenishCount>
+    <replenishIntervalTicks>60000</replenishIntervalTicks>
+    <retryTicks>2500</retryTicks>
+    <minimumPawnDistance>18</minimumPawnDistance>
+    <minimumHomeDistance>8</minimumHomeDistance>
+    <kinds>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_DarkCasterKind</li>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_CursedSkullKind</li>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_DungeonSlimeKind</li>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_DarkCasterKind</li>
+      <li>RC_CursedSkullKind</li>
+      <li>RC_AngryBonesKind</li>
+      <li>RC_DarkCasterKind</li>
+    </kinds>
+  </RimCalamity.DungeonPopulationDef>
+</Defs>

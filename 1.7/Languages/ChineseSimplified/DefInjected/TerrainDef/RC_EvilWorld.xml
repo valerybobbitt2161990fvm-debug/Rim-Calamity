@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_CorruptionSurfaceSoil.label>腐化土</RC_CorruptionSurfaceSoil.label>
+  <RC_CorruptionSurfaceSoil.description>干燥的紫土，缠绕着深色根须</RC_CorruptionSurfaceSoil.description>
+  <RC_CorruptionSurfaceStone.label>风化黑檀石</RC_CorruptionSurfaceStone.label>
+  <RC_CorruptionSurfaceStone.description>黑檀石风化后留下的暗紫碎片</RC_CorruptionSurfaceStone.description>
+  <RC_CrimsonSurfaceSoil.label>猩红土</RC_CrimsonSurfaceSoil.label>
+  <RC_CrimsonSurfaceSoil.description>红色的湿土，粗壮根系在其中盘结</RC_CrimsonSurfaceSoil.description>
+  <RC_CrimsonSurfaceStone.label>风化猩红石</RC_CrimsonSurfaceStone.label>
+  <RC_CrimsonSurfaceStone.description>覆着一层脆薄红屑的猩红石</RC_CrimsonSurfaceStone.description>
+</LanguageData>

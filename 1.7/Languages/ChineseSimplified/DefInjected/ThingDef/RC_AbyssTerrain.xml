@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_AbyssShaleRock.label>硫磺页岩</RC_AbyssShaleRock.label>
+  <RC_AbyssShaleRock.description>构成上层深渊岩壁和台地的层状硫磺石</RC_AbyssShaleRock.description>
+  <RC_AbyssGravelRock.label>深渊砾石岩层</RC_AbyssGravelRock.label>
+  <RC_AbyssGravelRock.description>深渊第二层岩壁中的蓝灰色砾石，开采可获得深渊砾石</RC_AbyssGravelRock.description>
+  <RC_AbyssGravel.label>深渊砾石</RC_AbyssGravel.label>
+  <RC_AbyssGravel.description>从浑浊水域采集的蓝灰色粗矿物碎屑</RC_AbyssGravel.description>
+  <RC_PlantyMush.label>植物混融块</RC_PlantyMush.label>
+  <RC_PlantyMush.description>来自深渊第二层岩台的压实有机质，表面缠绕着水生植物</RC_PlantyMush.description>
+  <RC_PlantyMushPatch.label>植物混融块丛</RC_PlantyMushPatch.label>
+  <RC_PlantyMushPatch.description>扎根在深渊砾石岩台边缘的低矮有机质植被，可开采收集</RC_PlantyMushPatch.description>
+  <RC_AbyssCoral.label>硫磺触手珊瑚</RC_AbyssCoral.label>
+  <RC_AbyssCoral.description>泛着微弱蓝光的珊瑚群，勾勒出硫磺深水中的岩台轮廓</RC_AbyssCoral.description>
+  <RC_AbyssKelp.label>深渊海带</RC_AbyssKelp.label>
+  <RC_AbyssKelp.description>生长在浑浊水域岩台旁的暗色海带，散发微弱的琥珀色光芒</RC_AbyssKelp.description>
+</LanguageData>

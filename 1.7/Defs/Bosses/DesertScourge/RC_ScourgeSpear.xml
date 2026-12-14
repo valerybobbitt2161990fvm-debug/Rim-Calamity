@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseGunWithQuality">
+    <defName>HORG_ScourgeSpear</defName>
+    <label>scourge javelin</label>
+    <description>A barbed carapace javelin. A hit on a living creature triggers two quick return strikes. Each hit deals 6 damage before armor, for 18 total. Misses do not return.</description>
+    <techLevel>Neolithic</techLevel>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>Things/Weapon/ScourgeSpear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>4500</WorkToMake>
+      <Mass>2</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.80</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <HORG_DesertWormCarapace>15</HORG_DesertWormCarapace>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>HORG_Research_DesertScourge</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>HORG_ScourgeSpearProjectile</defaultProjectile>
+        <warmupTime>1.7</warmupTime>
+        <range>30</range>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="RimCalamity.AbyssWeaponSettings">
+        <damageClass>Rogue</damageClass>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>HORG_ScourgeSpearProjectile</defName>
+    <label>scourge javelin</label>
+    <thingClass>RimCalamity.ScourgeSpear</thingClass>
+    <graphicData>
+      <texPath>Things/Weapon/ScourgeSpear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>45</speed>
+      <stoppingPower>0.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+  <ThingDef>
+    <defName>HORG_ScourgeSpearEcho</defName>
+    <label>returning scourge javelin</label>
+    <thingClass>RimCalamity.ScourgeSpearEcho</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>Things/Weapon/ScourgeSpear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

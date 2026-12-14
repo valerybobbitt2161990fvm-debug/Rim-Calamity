@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <StatDef>
+    <defName>RC_WhipDamageFactor</defName><label>鞭子伤害系数</label>
+    <description>乘在持握鞭子的单次抽击伤害上的装备系数，每次挥击开始时计算一次，对主目标和范围命中使用同一系数，鞭子仍使用原有伤害类型与护甲结算</description>
+    <category>PawnCombat</category><defaultBaseValue>1</defaultBaseValue><minValue>0</minValue>
+    <parts><li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets"/></parts>
+    <toStringStyle>PercentZero</toStringStyle><displayPriorityInCategory>5252</displayPriorityInCategory>
+  </StatDef>
+  <StatDef>
+    <defName>RC_SummonCapacity</defName><label>召唤栏位</label>
+    <description>可同时维系的召唤物数量，每只随从占用一个栏位，哨兵使用独立的哨兵栏位，更换武器会保留召唤物；脱下增加栏位的装备时，超出上限的召唤物会收回</description>
+    <category>PawnCombat</category><defaultBaseValue>1</defaultBaseValue><minValue>0</minValue>
+    <toStringStyle>Integer</toStringStyle><displayPriorityInCategory>5250</displayPriorityInCategory>
+    <parts><li Class="RimCalamity.StatPart_SummonerJellySlots"/><li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets"/></parts>
+  </StatDef>
+  <StatDef>
+    <defName>RC_SummonDamageFactor</defName><label>召唤物伤害系数</label>
+    <description>乘在所属召唤物攻击伤害上的装备系数，召唤物仍使用原有伤害类型与护甲结算</description>
+    <category>PawnCombat</category><defaultBaseValue>1</defaultBaseValue><minValue>0</minValue>
+    <parts><li Class="RimCalamity.Framework.Equipment.StatPart_EquipmentSets"/></parts>
+    <toStringStyle>PercentZero</toStringStyle><displayPriorityInCategory>5251</displayPriorityInCategory>
+  </StatDef>
+  <ThingDef>
+    <defName>RC_BabySlimeMinion</defName><label>小史莱姆</label>
+    <description>由史莱姆法杖维系的小史莱姆，会扑击敌人</description>
+    <thingClass>RimCalamity.SummonedSlime</thingClass><category>Ethereal</category>
+    <altitudeLayer>Pawn</altitudeLayer><drawerType>RealtimeOnly</drawerType><tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints><selectable>false</selectable><rotatable>false</rotatable>
+    <graphicData><texPath>RimCalamity/Summoner/BabySlime</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.88</drawSize></graphicData>
+    <modExtensions><li Class="RimCalamity.SummonedMinionSettings">
+      <damageDef>Blunt</damageDef><damage>8</damage><armorPenetration>0.08</armorPenetration>
+      <attackCooldownTicks>75</attackCooldownTicks><hopTicks>22</hopTicks><hopHeight>0.4</hopHeight>
+      <controlRange>18</controlRange><autoAcquireRange>10</autoAcquireRange><recallRange>24</recallRange><contactRange>1.45</contactRange>
+    </li></modExtensions>
+  </ThingDef>
+</Defs>

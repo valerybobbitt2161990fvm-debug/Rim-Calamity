@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SentryCapacity.label>哨兵栏位</RC_SentryCapacity.label>
+  <RC_SentryCapacity.description>可同时部署的哨兵栏位</RC_SentryCapacity.description>
+</LanguageData>

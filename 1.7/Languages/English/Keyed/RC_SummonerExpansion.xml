@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_BewitchClaimFirst>Claim the bewitching table first</RC_BewitchClaimFirst>
+  <RC_BewitchGain>Gain Bewitched (+1 minion slot)</RC_BewitchGain>
+  <RC_BewitchRemove>Remove Bewitched (-1 minion slot)</RC_BewitchRemove>
+</LanguageData>

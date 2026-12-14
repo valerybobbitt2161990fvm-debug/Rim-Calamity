@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RC_JungleMaterialBase" ParentName="ResourceBase" Abstract="True">
+    <stackLimit>75</stackLimit>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><drawSize>0.8</drawSize></graphicData>
+    <statBases><MaxHitPoints>70</MaxHitPoints><MarketValue>3</MarketValue><Mass>0.05</Mass><Flammability>0.3</Flammability><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="RC_JungleMaterialBase">
+    <defName>RC_JungleSpores</defName><label>jungle spores</label>
+    <description>Luminous spores gathered from clusters growing on the Underground Jungle floor.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Materials/JungleSpores</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleMaterialBase">
+    <defName>RC_JungleVine</defName><label>vine</label>
+    <description>A tough length of vine cut from the tangled growth of the Underground Jungle.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Materials/JungleVine</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleMaterialBase">
+    <defName>RC_Stinger</defName><label>stinger</label>
+    <description>A hardened stinger recovered from Queen Bee or a honey chest.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Materials/Stinger</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef Name="RC_JungleGatherablePlantBase" ParentName="PlantBaseNonEdible" Abstract="True">
+    <selectable>true</selectable><pathCost>0</pathCost><fillPercent>0</fillPercent>
+    <graphicData><graphicClass>Graphic_Single</graphicClass><shaderType>CutoutPlant</shaderType><drawSize>1</drawSize></graphicData>
+    <statBases><MaxHitPoints>60</MaxHitPoints><Flammability>0.3</Flammability><Beauty>1</Beauty><BeautyOutdoors>1</BeautyOutdoors></statBases>
+    <plant>
+      <fertilityMin>0</fertilityMin><completelyIgnoreFertility>true</completelyIgnoreFertility>
+      <growDays>4</growDays><growMinGlow>0</growMinGlow><growOptimalGlow>0</growOptimalGlow>
+      <lifespanDaysPerGrowDays>0</lifespanDaysPerGrowDays><canDeteriorate>false</canDeteriorate>
+      <dieIfNoSunlight>false</dieIfNoSunlight><dieIfLeafless>false</dieIfLeafless><neverBlightable>true</neverBlightable>
+      <harvestTag>Standard</harvestTag><harvestMinGrowth>0.1</harvestMinGrowth><harvestAfterGrowth>0</harvestAfterGrowth>
+      <harvestFailable>false</harvestFailable><harvestYieldAffectedByDifficulty>false</harvestYieldAffectedByDifficulty>
+      <harvestWork>100</harvestWork><sowTags Inherit="False" />
+      <maxMeshCount>1</maxMeshCount><visualSizeRange>0.7~1.15</visualSizeRange><topWindExposure>0.05</topWindExposure>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleGatherablePlantBase">
+    <defName>RC_JungleSporeCluster</defName><label>jungle spore cluster</label>
+    <description>A luminous cluster growing close to the cave floor. Cutting or harvesting a mature cluster yields 3 jungle spores before worker yield bonuses and consumes the cluster.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Materials/SporeCluster</texPath></graphicData>
+    <plant><harvestedThingDef>RC_JungleSpores</harvestedThingDef><harvestYield>3</harvestYield></plant>
+    <comps><li Class="CompProperties_Glower"><glowRadius>1.5</glowRadius><glowColor>(140,210,65,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_JungleGatherablePlantBase">
+    <defName>RC_JungleVinePatch</defName><label>jungle vine patch</label>
+    <description>A tangle of tough vines spreading over the cave floor. Cutting or harvesting a mature patch yields 2 vines before worker yield bonuses and consumes the patch.</description>
+    <graphicData><texPath>RimCalamity/Jungle/Materials/VinePatch</texPath></graphicData>
+    <plant><harvestedThingDef>RC_JungleVine</harvestedThingDef><harvestYield>2</harvestYield></plant>
+  </ThingDef>
+</Defs>

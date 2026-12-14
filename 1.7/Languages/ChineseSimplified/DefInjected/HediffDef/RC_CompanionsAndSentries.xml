@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_HornetPoison.label>蜂毒</RC_HornetPoison.label>
+  <RC_HornetPoison.description>每秒造成1点伤害，持续4秒，重复命中刷新持续时间，不重复叠加</RC_HornetPoison.description>
+  <RC_ImpBurn.label>小鬼灼烧</RC_ImpBurn.label>
+  <RC_ImpBurn.description>每秒造成1点伤害，持续4秒</RC_ImpBurn.description>
+  <RC_WulfrumSupport.label>钨钢支援</RC_WulfrumSupport.label>
+  <RC_WulfrumSupport.description>每只位于3格内且视线通畅的支援随从提供2%利器与钝器护甲，上限20%， 每只机器人每秒治疗0.15点伤势，上限0.6点</RC_WulfrumSupport.description>
+  <RC_BrittleStarGuard.label>脆海星护卫</RC_BrittleStarGuard.label>
+  <RC_BrittleStarGuard.description>每只位于3格内且视线通畅的支援随从提供3%利器与钝器护甲，上限30%</RC_BrittleStarGuard.description>
+</LanguageData>

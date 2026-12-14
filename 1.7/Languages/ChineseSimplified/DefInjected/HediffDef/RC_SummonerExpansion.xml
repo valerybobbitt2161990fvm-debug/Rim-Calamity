@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RC_SnapthornPoison.label>草鞭中毒</RC_SnapthornPoison.label>
+  <RC_SnapthornPoison.description>草鞭的丛林毒素，每秒受到1点腐蚀伤害，持续3秒；重复中毒只刷新时间</RC_SnapthornPoison.description>
+  <RC_Bewitched.label>施法桌祝福</RC_Bewitched.label>
+  <RC_Bewitched.description>召唤栏位+1，持续至主动取消</RC_Bewitched.description>
+</LanguageData>

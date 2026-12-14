@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilSurfacePylonBase">
+    <defName>RC_UnderworldExpress</defName>
+    <label>Underworld express</label>
+    <description>A reinforced descent passage unlocked by defeating the Eye of Cthulhu. Activate it to link the colony to the Underworld. Expeditions return through a matching passage, and later visits lead to the same caverns.</description>
+    <thingClass>RimCalamity.UnderworldExpress</thingClass>
+    <researchPrerequisites Inherit="False" />
+    <placeWorkers>
+      <li>RimCalamity.PlaceWorker_EyeOfCthulhuGate</li>
+    </placeWorkers>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/HellExpress</texPath>
+      <drawSize>(2.4,2.4)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <portal>
+      <pocketMapSize>320</pocketMapSize>
+      <pocketMapGenerator>RC_UnderworldMapGenerator</pocketMapGenerator>
+      <exitDef>RC_UnderworldReturn</exitDef>
+      <enteredLetterLabel>Into the Underworld</enteredLetterLabel>
+      <enteredLetterText>Your expedition has descended into the Underworld. The return passage leads back to its origin in the colony.</enteredLetterText>
+    </portal>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(235,117,57,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RC_EvilSurfacePylonExitBase">
+    <defName>RC_UnderworldReturn</defName>
+    <label>passage to the surface</label>
+    <description>Return to the colony's Underworld express with the expedition's supplies. The cavern remains available for later expeditions.</description>
+    <thingClass>RimCalamity.UnderworldReturn</thingClass>
+    <!-- Scripted disconnect destroys this gate; native no-hitpoints/non-targetable/non-deconstructible properties still protect it. -->
+    <destroyable>true</destroyable>
+    <graphicData>
+      <texPath>RimCalamity/Underworld/HellExpress</texPath>
+      <drawSize>(2.4,2.4)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(235,117,57,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+</Defs>
+

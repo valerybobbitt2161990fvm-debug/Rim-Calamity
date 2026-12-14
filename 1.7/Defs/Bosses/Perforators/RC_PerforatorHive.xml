@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_PerforatorHive</defName>
+    <label>perforator hive</label>
+    <description>A floating hive that lobs globs of yellow ichor in all directions. The globs leave puddles that last three seconds. Contact with a glob or puddle causes injury and coats the target with ichor, halving natural and worn armor for five seconds. As the hive takes damage, it releases parasitic worms.</description>
+    <thingClass>RimCalamity.PerforatorHive</thingClass>
+    <statBases><ArmorRating_Sharp>0.22</ArmorRating_Sharp><ArmorRating_Blunt>0.12</ArmorRating_Blunt><ArmorRating_Heat>0.14</ArmorRating_Heat></statBases>
+    <race><baseBodySize>4.6</baseBodySize><baseHealthScale>4</baseHealthScale></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_PerforatorHiveKind</defName><label>perforator hive</label><race>RC_PerforatorHive</race>
+    <combatPower>220</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilWorld/PerforatorHive</texPath><drawSize>5.4</drawSize><drawRotated>false</drawRotated></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilWorld/PerforatorHive</texPath><drawSize>5.4</drawSize><drawRotated>false</drawRotated></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_PerforatorWorm</defName><label>perforator</label><thingClass>RimCalamity.PerforatorWorm</thingClass>
+    <race><baseBodySize>1.4</baseBodySize><baseHealthScale>2</baseHealthScale></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_PerforatorWormKind</defName><label>perforator</label><race>RC_PerforatorWorm</race>
+    <combatPower>45</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterHead</texPath><color>(255,95,120)</color><drawSize>1.7</drawSize></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterHead</texPath><drawSize>1.7</drawSize></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+  <ThingDef ParentName="RC_EvilBossBase">
+    <defName>RC_PerforatorWormPart</defName><label>perforator segment</label><thingClass>RimCalamity.PerforatorWormPart</thingClass>
+    <race><baseBodySize>1.1</baseBodySize><baseHealthScale>2</baseHealthScale></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>RC_PerforatorWormPartKind</defName><label>perforator segment</label><race>RC_PerforatorWormPart</race>
+    <combatPower>20</combatPower><canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight><overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <lifeStages><li>
+      <bodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterBody</texPath><color>(255,95,120)</color><drawSize>1.7</drawSize></bodyGraphicData>
+      <dessicatedBodyGraphicData><graphicClass>Graphic_Single</graphicClass><texPath>RimCalamity/EvilCaverns/EaterBody</texPath><drawSize>1.7</drawSize></dessicatedBodyGraphicData>
+    </li></lifeStages>
+  </PawnKindDef>
+</Defs>

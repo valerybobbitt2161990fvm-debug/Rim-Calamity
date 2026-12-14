@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <StatDef>
+    <defName>RC_MaxStealth</defName>
+    <label>max rogue stealth</label>
+    <description>Increases maximum rogue stealth when wearing a complete rogue armor set. Higher maximum stealth directly increases stealth strike damage without any regeneration penalty.</description>
+    <category>PawnCombat</category>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>500</maxValue>
+    <toStringStyle>Integer</toStringStyle>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4310</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>RC_StealthRegenFactor</defName>
+    <label>rogue stealth regen speed</label>
+    <description>Multiplies rogue stealth regeneration speed while standing or moving. Increasing regeneration speed never reduces stealth strike damage.</description>
+    <category>PawnCombat</category>
+    <defaultBaseValue>1.0</defaultBaseValue>
+    <minValue>0.25</minValue>
+    <maxValue>5.0</maxValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>4311</displayPriorityInCategory>
+  </StatDef>
+
+  <HediffDef>
+    <defName>RC_RogueStealthStatus</defName>
+    <label>rogue stealth</label>
+    <description>Wearing a complete rogue armor set enables stealth buildup beneath the colonist's feet. Standing still charges stealth faster than moving. At full stealth, the next rogue weapon attack executes a stealth strike that scales damage solely with maximum stealth and gains bonus armor penetration.</description>
+    <hediffClass>RimCalamity.Hediff_RogueStealth</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+
+  <RimCalamity.RogueArmorSetDef>
+    <defName>RC_RogueSet_DesertProwler</defName>
+    <label>desert prowler rogue set</label>
+    <description>Complete desert prowler armor unlocks 50 base maximum rogue stealth and grants 5% more rogue weapon damage.</description>
+    <pieces>
+      <li>RC_DesertProwlerHat</li>
+      <li>RC_DesertProwlerShirt</li>
+      <li>RC_DesertProwlerPants</li>
+    </pieces>
+    <baseMaxStealth>50</baseMaxStealth>
+    <standRegenPerSec>22</standRegenPerSec>
+    <moveRegenPerSec>10</moveRegenPerSec>
+    <stealthStrikeArmorPenBonus>0.12</stealthStrikeArmorPenBonus>
+    <rogueDamageBonus>0.05</rogueDamageBonus>
+  </RimCalamity.RogueArmorSetDef>
+
+  <RimCalamity.RogueArmorSetDef>
+    <defName>RC_RogueSet_Sulphurous</defName>
+    <label>sulphurous rogue set</label>
+    <description>Complete sulphurous armor unlocks 70 base maximum rogue stealth, charging rapidly while standing still and moderately while moving.</description>
+    <pieces>
+      <li>RC_SulphurousHelmet</li>
+      <li>RC_SulphurousBreastplate</li>
+      <li>RC_SulphurousLeggings</li>
+    </pieces>
+    <baseMaxStealth>70</baseMaxStealth>
+    <standRegenPerSec>26</standRegenPerSec>
+    <moveRegenPerSec>12</moveRegenPerSec>
+    <stealthStrikeArmorPenBonus>0.15</stealthStrikeArmorPenBonus>
+  </RimCalamity.RogueArmorSetDef>
+
+  <RimCalamity.RogueArmorSetDef>
+    <defName>RC_RogueSet_Aerospec</defName>
+    <label>aerospec rogue set</label>
+    <description>Complete aerospec rogue armor unlocks 85 base maximum rogue stealth, grants 12% more rogue weapon damage, and retains the aerospec retaliatory feathers.</description>
+    <pieces>
+      <li>RC_AerospecHeadgear</li>
+      <li>RC_AerospecBreastplate</li>
+      <li>RC_AerospecLeggings</li>
+    </pieces>
+    <baseMaxStealth>85</baseMaxStealth>
+    <standRegenPerSec>30</standRegenPerSec>
+    <moveRegenPerSec>14</moveRegenPerSec>
+    <stealthStrikeArmorPenBonus>0.15</stealthStrikeArmorPenBonus>
+    <rogueDamageBonus>0.12</rogueDamageBonus>
+  </RimCalamity.RogueArmorSetDef>
+
+  <RimCalamity.RogueArmorSetDef>
+    <defName>RC_RogueSet_Statigel</defName>
+    <label>statigel rogue set</label>
+    <description>Complete statigel rogue armor unlocks 100 base maximum rogue stealth and grants 12% more rogue weapon damage alongside statigel mobility.</description>
+    <pieces>
+      <li>RC_StatigelHeadgear</li>
+      <li>RC_StatigelBreastplate</li>
+      <li>RC_StatigelGreaves</li>
+    </pieces>
+    <baseMaxStealth>100</baseMaxStealth>
+    <standRegenPerSec>34</standRegenPerSec>
+    <moveRegenPerSec>16</moveRegenPerSec>
+    <stealthStrikeArmorPenBonus>0.15</stealthStrikeArmorPenBonus>
+    <rogueDamageBonus>0.12</rogueDamageBonus>
+  </RimCalamity.RogueArmorSetDef>
+
+  <HediffDef>
+    <defName>RC_GelStealthSlow</defName>
+    <label>slimed</label>
+    <description>Coated in dense gel from a stealth-empowered gel dart, reducing movement speed by 20% for 3 seconds.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>180</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>0.80</MoveSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

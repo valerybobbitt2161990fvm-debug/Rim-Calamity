@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RC_LivingHive_Enter>Descend into the giant bee hive</RC_LivingHive_Enter>
+  <RC_LivingHive_CancelEnter>Cancel descent</RC_LivingHive_CancelEnter>
+  <RC_LivingHive_Entering>Descending into the giant bee hive</RC_LivingHive_Entering>
+  <RC_LivingHive_Return>Climb back to the jungle</RC_LivingHive_Return>
+  <RC_LivingHive_CancelReturn>Cancel return to the jungle</RC_LivingHive_CancelReturn>
+  <RC_LivingHive_Returning>Climbing back to the jungle</RC_LivingHive_Returning>
+  <RC_LivingHive_EntranceUnavailable>The mahogany passage is unavailable.</RC_LivingHive_EntranceUnavailable>
+  <RC_LivingHive_OpenFailed>The passage could not open to the giant bee hive.</RC_LivingHive_OpenFailed>
+  <RC_LivingHive_Close>Close the hive map</RC_LivingHive_Close>
+  <RC_LivingHive_CloseDesc>Unload the hive map after everyone has returned to the jungle. Anything left below will be lost.</RC_LivingHive_CloseDesc>
+  <RC_LivingHive_CloseConfirm>Close the hive map? Anything left below will be lost.</RC_LivingHive_CloseConfirm>
+  <RC_LivingHive_TransitBusy>Someone is still crossing the passage.</RC_LivingHive_TransitBusy>
+  <RC_LivingHive_PawnsRemain>Bring everyone back to the jungle first.</RC_LivingHive_PawnsRemain>
+  <RC_LivingHive_Closed>The giant bee hive map has been closed.</RC_LivingHive_Closed>
+  <RC_LivingHive_CloseBeforeJungle>Close the open hive map at the giant living mahogany before disconnecting the jungle.</RC_LivingHive_CloseBeforeJungle>
+</LanguageData>
